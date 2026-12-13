@@ -173,6 +173,8 @@ static constexpr uintptr_t ADDR_DialogTextArea_HitTestEntry  = 0x005D1E70;
 static constexpr uintptr_t ADDR_DialogTextArea_UpdateSelPt   = 0x005D1FC0;
 static constexpr uintptr_t ADDR_SGPExit_CheckErrorMsg        = 0x00401890;
 static constexpr uintptr_t ADDR_SGPExit_CheckErrorMsg_Resume = 0x00401895;
+static constexpr uintptr_t ADDR_WndProc_CallQueueWheel       = 0x0040151B;
+static constexpr uintptr_t ADDR_QueueEvent                   = 0x00401FB0;
 static constexpr uintptr_t ADDR_MouseHandler                 = 0x00401C90;
 static constexpr uintptr_t ADDR_IAT_GetCursorPos             = 0x005EB250;
 static constexpr uintptr_t ADDR_IAT_SetCursorPos             = 0x005EB254;
@@ -2036,11 +2038,13 @@ static __declspec(naked) void Hook_SGPExit_CheckErrorMsg() {
 using GetCursorPos_t = BOOL (WINAPI*)(LPPOINT);
 using SetCursorPos_t = BOOL (WINAPI*)(int, int);
 using MouseHandler_t = LRESULT (CALLBACK*)(int, WPARAM, LPARAM);
+using QueueEvent_t   = void (__cdecl*)(uint16_t, uint32_t, uint32_t);
 
 static GetCursorPos_t g_origGameGetCursorPos = nullptr;
 static SetCursorPos_t g_origGameSetCursorPos = nullptr;
 static MouseHandler_t g_origMouseHandler     = nullptr;
 static uint8_t*       g_mouseTrampoline      = nullptr;
+static auto           GameQueueEvent         = reinterpret_cast<QueueEvent_t>(ADDR_QueueEvent);
 
 static bool GetWindowClientScreenRect(HWND hwnd, RECT* outRect) {
     if (!hwnd || !outRect || !IsWindow(hwnd)) return false;
@@ -2122,7 +2126,7 @@ static BOOL WINAPI Hook_GameSetCursorPos(int x, int y) {
 }
 
 static LRESULT CALLBACK Hook_MouseHandler(int code, WPARAM wParam, LPARAM lParam) {
-    if (code >= 0 && lParam &&
+    if (code >= 0 && lParam && wParam != WM_MOUSEWHEEL &&
         *reinterpret_cast<uint8_t*>(ADDR_gfApplicationActive) != 0 &&
         *reinterpret_cast<uint8_t*>(ADDR_fResizing) == 0) {
         HWND hwnd = *reinterpret_cast<HWND*>(ADDR_ghWindow);
@@ -2149,6 +2153,24 @@ static LRESULT CALLBACK Hook_MouseHandler(int code, WPARAM wParam, LPARAM lParam
         }
     }
     return g_origMouseHandler(code, wParam, lParam);
+}
+
+static void __cdecl Hook_QueueMouseWheelEvent(uint16_t ev, uint32_t usParam, uint32_t uiParam) {
+    HWND hwnd = *reinterpret_cast<HWND*>(ADDR_ghWindow);
+    RECT cr = {};
+    if (hwnd && GetWindowClientScreenRect(hwnd, &cr)) {
+        int W = cr.right - cr.left;
+        int H = cr.bottom - cr.top;
+        if (W > 0 && H > 0) {
+            int sx = static_cast<int16_t>(uiParam & 0xFFFFu);
+            int sy = static_cast<int16_t>((uiParam >> 16) & 0xFFFFu);
+            int gx = ScaleCoordToGame(sx - cr.left, W, 640);
+            int gy = ScaleCoordToGame(sy - cr.top,  H, 480);
+            uiParam = (static_cast<uint32_t>(static_cast<uint16_t>(gy)) << 16) |
+                       static_cast<uint32_t>(static_cast<uint16_t>(gx));
+        }
+    }
+    GameQueueEvent(ev, usParam, uiParam);
 }
 
 static bool WriteJmpHook(uintptr_t targetAddr, void* hookFunc, const char* name);
@@ -2191,6 +2213,24 @@ static void InstallQoLFixes() {
             VirtualProtect(reinterpret_cast<void*>(ADDR_IAT_GetCursorPos), 8, oldProt, &oldProt);
             LogMsg("Hooked IAT GetCursorPos/SetCursorPos at 0x%08X/0x%08X for high-res mouse scaling",
                    ADDR_IAT_GetCursorPos, ADDR_IAT_SetCursorPos);
+        }
+
+        // Scale WM_MOUSEWHEEL screen coordinates into 640x480 game coordinates before QueueEvent
+        const uint8_t* mwSig = reinterpret_cast<const uint8_t*>(ADDR_WndProc_CallQueueWheel);
+        if (mwSig[0] == 0xE8 && mwSig[1] == 0x90 && mwSig[2] == 0x0A && mwSig[3] == 0x00 && mwSig[4] == 0x00) {
+            DWORD oldP = 0;
+            if (VirtualProtect(reinterpret_cast<void*>(ADDR_WndProc_CallQueueWheel), 5, PAGE_EXECUTE_READWRITE, &oldP)) {
+                uint8_t* p = reinterpret_cast<uint8_t*>(ADDR_WndProc_CallQueueWheel);
+                int32_t rel = static_cast<int32_t>(
+                    reinterpret_cast<uintptr_t>(&Hook_QueueMouseWheelEvent) - (ADDR_WndProc_CallQueueWheel + 5));
+                std::memcpy(p + 1, &rel, 4);
+                VirtualProtect(reinterpret_cast<void*>(ADDR_WndProc_CallQueueWheel), 5, oldP, &oldP);
+                FlushInstructionCache(GetCurrentProcess(), p, 5);
+                LogMsg("Hooked WndProc::WM_MOUSEWHEEL->QueueEvent CALL at 0x%08X -> %p",
+                       ADDR_WndProc_CallQueueWheel, &Hook_QueueMouseWheelEvent);
+            }
+        } else {
+            LogMsg("WARNING: WM_MOUSEWHEEL CALL signature mismatch; skipping wheel coordinate hook.");
         }
     }
 }
