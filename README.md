@@ -30,7 +30,7 @@
      - [ModDB - Wizardry 8 Fan-Patch v1.28 (build 6709)](https://www.moddb.com/games/wizardry-8/downloads/wizardry-8-fan-patch-v128-build-6709)（安裝後再用啟動器更新至 build 6735）
      - 或至 [ModDB - Wizardry 8 下載專區](https://www.moddb.com/games/wizardry-8/downloads) 搜尋最新版的 Fan-Patch 1.28。
    - 將下載的 Fan-Patch 1.28 壓縮檔**解壓縮並直接覆蓋**到你的 `Wizardry 8` 遊戲資料夾（也就是有 `Wiz8.exe` 的那一層），確認資料夾內出現 **`Wiz8_v128.exe`** 與 **`Wiz8.dll`**。
-   - **建議先檢查更新到 build 6735**：執行一次 `Wiz8_v128.exe`，若啟動器標題顯示的版本低於 `build 6735`，可按右上角 **Check for updates** 更新到最新版；並可用資料夾內的 **`3DSetup1_28c.exe`** 設定解析度與顯示模式（現代電腦推薦選 `OpenGLa` 與 `Miles Fast 2D Positional Audio`）。
+   - **建議先檢查更新到 build 6735**：執行一次 `Wiz8_v128.exe`，若啟動器標題顯示的版本低於 `build 6735`，可按右上角 **Check for updates** 更新到最新版；詳細的畫面與啟動器勾選建議，請看 **[Fan-Patch 1.28 建議設定指南](docs/fanpatch-setup.md)**。
 
 ---
 
