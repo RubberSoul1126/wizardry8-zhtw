@@ -210,7 +210,7 @@
     {
       "id": 280,
       "en": "When used, its potent energy soothes the wounds and removes all conditions except death or draining from one target.",
-      "zh": "使用時，其強大能量能撫平單一目標的傷勢，並解除除死亡與衰弱以外的所有異常狀態。"
+      "zh": "使用時，其強大能量能撫平單一目標的傷勢，並解除除死亡與生命枯竭以外的所有異常狀態。"
     },
     {
       "id": 282,
@@ -360,7 +360,7 @@
     {
       "id": 339,
       "en": "A potent healing balm soothes wounds and removes all conditions except death or draining.",
-      "zh": "強效的療癒藥膏，能撫平傷勢並解除除死亡與衰弱以外的所有異常狀態。"
+      "zh": "強效的療癒藥膏，能撫平傷勢並解除除死亡與生命枯竭以外的所有異常狀態。"
     },
     {
       "id": 340,
@@ -925,7 +925,7 @@
     {
       "id": 488,
       "en": "This powerful potion does not heal wounds. Instead, it restores hit points drained by mighty monsters. While renewal potions are expensive, they are the only known way to restore drained hit points.",
-      "zh": "這瓶強效藥水無法治療外傷，而是用來恢復被強大怪物吸取的生命值上限。雖然復甦藥水 (Renewal Potion) 價格昂貴，卻是目前已知唯一能恢復被吸取生命值的方法。"
+      "zh": "這瓶強效藥水無法治療外傷，而是用來恢復被強大怪物吸取的生命值上限。雖然再生藥水 (Renewal Potion) 價格昂貴，卻是目前已知唯一能恢復被吸取生命值的方法。"
     },
     {
       "id": 492,
