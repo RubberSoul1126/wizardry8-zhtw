@@ -83,6 +83,13 @@
 1. 你啟動的是 **`Wiz8_v128.exe`**（不是舊版的 `Wiz8.exe`）。
 2. 在 Fan-Patch 啟動器左側有勾選 **On CFAgent**（預設即為勾選）。
 
+**Q：遇到當機、閃退、亂碼或翻譯錯誤該怎麼回報？**
+歡迎直接到本專案的 **[Issues 頁面](https://github.com/RubberSoul1126/wizardry8-zhtw/issues)** 點選 **New issue**，並附上以下資料（可直接把圖片或檔案拖進輸入框上傳）：
+1. **遊戲版本與情境**：例如 GOG / Steam 版、Windows 10 / 11、在什麼地點或操作時發生。
+2. **畫面截圖**：若跳出 `Wizardry 8 Fan-Patch 1.28 Crash Log` 錯誤視窗，請務必截圖。
+3. **紀錄檔（`wiz8_zh_tw.log`）**：位於遊戲資料夾內（與 `Wiz8_v128.exe` 同層），每次啟動會自動產生。
+4. **進階閃退追蹤（僅在找不到原因時需要）**：用記事本打開遊戲資料夾內的 `wiz8_zh_tw.ini`，將 `[Debug]` 底下的 `DiagTrace=0` 改成 `DiagTrace=1`（或自行新增 `[Debug]` 與 `DiagTrace=1`），重現一次問題後，把新產生的 **`wiz8_zh_tw_diag.log`** 一併附上（測試完記得改回 `0`）。
+
 ---
 
 <details>
