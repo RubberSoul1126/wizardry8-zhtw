@@ -1,9 +1,10 @@
 """Extract and repack all Wizardry 8 MESSAGES\\*.MSG files to/from JSON.
 
-Uses the exact GetStringFromStringDatabase() format verified from Strings.cpp:
+Uses the exact Wizardry 8 + Fan-Patch 1.28 StringDatabase (.MSG) format:
   - 5-byte header (header[4] == obfuscation flag: 1 -> ~c + 0x9697, 0 -> plain UTF-16LE)
   - entries: uint32 meta0, uint32 meta1, uint32 wchar_count, wchar_t[wchar_count]
-  - tail: uint32 offsets[count], uint32 count, 4 trailing bytes
+  - sentinel: uint32 0xFFFFFFFF at table_offset (checked by Fan-Patch Wiz8.dll+0x2035C)
+  - tail: uint32 offsets[count], uint32 count, uint32 table_offset
 
 Usage:
   python tools/msg_tool.py extract
@@ -71,7 +72,7 @@ def parse_string_db(raw: bytes) -> tuple[bytes, int, list[dict], bytes]:
     return header, obf, rows, tail4
 
 
-def build_string_db(header: bytes, obf: int, rows: list[dict], tail4: bytes) -> bytes:
+def build_string_db(header: bytes, obf: int, rows: list[dict], _tail4: bytes = b"") -> bytes:
     out = bytearray(header)
     offsets = []
     for r in rows:
@@ -91,10 +92,12 @@ def build_string_db(header: bytes, obf: int, rows: list[dict], tail4: bytes) -> 
             vals = [ord(ch) for ch in payload]
         out += struct.pack("<III", r["m0"], r["m1"], len(vals))
         out += struct.pack(f"<{len(vals)}H", *vals)
+    table_offset = len(out)
+    out += struct.pack("<I", 0xFFFFFFFF)
     for off in offsets:
         out += struct.pack("<I", off)
     out += struct.pack("<I", len(rows))
-    out += tail4
+    out += struct.pack("<I", table_offset)
     return bytes(out)
 
 
