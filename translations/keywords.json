@@ -2967,11 +2967,11 @@
     },
     {
       "en": "Potion of Cure Disease",
-      "zh": "治癒疾病藥水"
+      "zh": "治療疾病藥水"
     },
     {
       "en": "Potion of Cure Light Condition",
-      "zh": "解除輕度異常藥水"
+      "zh": "解除輕微異常藥水"
     },
     {
       "en": "Potion of Cure Poison",
@@ -3607,7 +3607,7 @@
     },
     {
       "en": "Scroll of Rest All",
-      "zh": "群體休憩卷軸"
+      "zh": "全體耐力回復卷軸"
     },
     {
       "en": "Scroll of Resurrect",

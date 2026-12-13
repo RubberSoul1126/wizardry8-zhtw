@@ -400,7 +400,7 @@
     {
       "id": 347,
       "en": "Attempts to cure any of the minor conditions of fear, sleep, blindness, nausea and irritation.",
-      "zh": "嘗試治療恐懼、睡眠、失明、噁心與焦躁等任何輕微異常狀態。"
+      "zh": "嘗試解除恐懼、睡眠、失明、噁心與搔癢等任何輕微異常狀態。"
     },
     {
       "id": 348,
@@ -505,7 +505,7 @@
     {
       "id": 368,
       "en": "For those who study from Divine spellbook, this tome communicates all knowledge required to cast the Rest All spell and adds spell points to the Water realm.  Using Rest All, the caster gives a boost of rejuvenating energy which restores a portion of stamina to all members of the party.",
-      "zh": "對於研習神術法書的施法者而言，這本典籍傳授施放「全體恢復 (Rest All)」法術所需的全部知識，並增加水系領域的法力點數。使用「全體恢復 (Rest All)」時，施法者會釋放一股提振精力的能量，為全體隊員回復部分耐力。"
+      "zh": "對於研習神術法書的施法者而言，這本典籍傳授施放「全體耐力回復 (Rest All)」法術所需的全部知識，並增加水系領域的法力點數。使用「全體耐力回復 (Rest All)」時，施法者會釋放一股提振精力的能量，為全體隊員回復部分耐力。"
     },
     {
       "id": 369,
@@ -760,7 +760,7 @@
     {
       "id": 438,
       "en": "For those who study from Divine, Psionic or Alchemy spellbooks, this tome communicates all knowledge required to cast the Cure Lesser Condition spell and adds spell points to the Water realm.  Using Cure Lesser Condition, the caster attempts to cure one character from any of the minor conditions of fear, sleep, blindness, nausea and irritation.",
-      "zh": "對於研習神術、靈能或鍊金術法書的施法者而言，這本典籍傳授施放「治療輕微狀態 (Cure Lesser Condition)」法術所需的全部知識，並增加水系領域的法力點數。使用「治療輕微狀態 (Cure Lesser Condition)」時，施法者會嘗試替單一角色解除恐懼、睡眠、失明、噁心與焦躁等任何輕微異常狀態。"
+      "zh": "對於研習神術、靈能或鍊金術法書的施法者而言，這本典籍傳授施放「解除輕微異常 (Cure Lesser Condition)」法術所需的全部知識，並增加水系領域的法力點數。使用「解除輕微異常 (Cure Lesser Condition)」時，施法者會嘗試替單一角色解除恐懼、睡眠、失明、噁心與搔癢等任何輕微異常狀態。"
     },
     {
       "id": 439,
@@ -1135,7 +1135,7 @@
     {
       "id": 551,
       "en": "For those who study from the Psionic or Wizardry spellbooks, this tome communicates all knowledge required to cast the Hex spell and adds points to the Mental realm.  Using Hex, A dark cloud of bad luck descends over opponents in the affected area, cursing every aspect of their performance.",
-      "zh": "對研習靈能或奧術法術書的人而言，這本典籍能傳授施展「厄運詛咒 (Hex)」法術所需的全部知識，並增加心靈領域的法術點數。施展「厄運詛咒」時，一團代表厄運的黑雲會籠罩在受影響區域的敵人頭頂，詛咒其各方面的戰鬥表現。"
+      "zh": "對研習靈能或奧術法術書的人而言，這本典籍能傳授施展「厄咒 (Hex)」法術所需的全部知識，並增加心靈領域的法術點數。施展「厄咒」時，一團代表厄運的黑雲會籠罩在受影響區域的敵人頭頂，詛咒其各方面的戰鬥表現。"
     },
     {
       "id": 552,

@@ -2820,7 +2820,7 @@
     {
       "id": 469,
       "en": "has been swallowed!",
-      "zh": "被吞下去了！",
+      "zh": "被吞入肚了！",
       "nulls": 1
     },
     {
@@ -5118,25 +5118,25 @@
     {
       "id": 852,
       "en": "Irritated",
-      "zh": "焦躁",
+      "zh": "搔癢",
       "nulls": 1
     },
     {
       "id": 853,
       "en": "becomes irritated",
-      "zh": "變得焦躁",
+      "zh": "感到搔癢",
       "nulls": 1
     },
     {
       "id": 854,
       "en": "become irritated",
-      "zh": "變得焦躁",
+      "zh": "感到搔癢",
       "nulls": 1
     },
     {
       "id": 855,
       "en": "irritation",
-      "zh": "焦躁",
+      "zh": "搔癢",
       "nulls": 1
     },
     {
@@ -5262,49 +5262,49 @@
     {
       "id": 876,
       "en": "Hexed",
-      "zh": "受咒",
+      "zh": "厄咒",
       "nulls": 1
     },
     {
       "id": 877,
       "en": "is hexed",
-      "zh": "受到詛咒",
+      "zh": "中了厄咒",
       "nulls": 1
     },
     {
       "id": 878,
       "en": "are hexed",
-      "zh": "受到詛咒",
+      "zh": "中了厄咒",
       "nulls": 1
     },
     {
       "id": 879,
       "en": "hex",
-      "zh": "詛咒",
+      "zh": "厄咒",
       "nulls": 1
     },
     {
       "id": 880,
       "en": "Enthralled",
-      "zh": "魅惑",
+      "zh": "迷魂",
       "nulls": 1
     },
     {
       "id": 881,
       "en": "becomes enthralled",
-      "zh": "被魅惑了",
+      "zh": "遭到迷魂",
       "nulls": 1
     },
     {
       "id": 882,
       "en": "become enthralled",
-      "zh": "被魅惑了",
+      "zh": "遭到迷魂",
       "nulls": 1
     },
     {
       "id": 883,
       "en": "enthrallment",
-      "zh": "魅惑",
+      "zh": "迷魂",
       "nulls": 1
     },
     {
@@ -8046,7 +8046,7 @@
     {
       "id": 1340,
       "en": "Possess",
-      "zh": "附身",
+      "zh": "奪魂",
       "nulls": 1
     },
     {
