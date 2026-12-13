@@ -1,109 +1,138 @@
-# Wizardry 8 繁體中文化專案（wizardry8-zhtw）
+# 《巫術 8》（Wizardry 8）繁體中文補丁
 
-針對經典 CRPG《巫術 8》（*Wizardry 8*）**Fan-Patch 1.28 build 6735** 所打造的繁體中文（台灣慣用語）在地化與引擎掛鉤專案。
+本專案為經典角色扮演遊戲《巫術 8》（*Wizardry 8*）**Fan-Patch 1.28 (build 6735)** 的**繁體中文（台灣慣用語）中文化補丁**。
 
-本專案採**非破壞性覆寫**設計：不修改原版 `DATA.SLF`、`ENG.SLF` 或 `Wiz8_v128.exe`，透過代理載入 `cfagent1.28.dll`（並串接原本的 `cfagent1.28_orig.dll`）與 `Data\` 下的鬆散檔案覆寫，安全實現完整的繁體中文顯示與現代 Windows 體驗修正。
-
----
-
-## 主要特色
-
-### 完整繁體中文化內容
-- **系統介面與 UI**（`STRINGDATA.DAT`）：選單、創角、職業、種族、屬性、技能、戰鬥與設定介面。
-- **資料庫**（`DATABASES\*.DBS`）：道具名稱與說明、法術名稱與說明、怪物名稱、任務與冒險事件日誌（`FACT.DBS`）。
-- **訊息與語音字幕**（`MESSAGES\*.MSG`）：全區域事件訊息、戰鬥記錄與角色性格語音字幕。
-- **全 NPC 對話腳本**（`NPC SCRIPTS\*.NSF`）：共 165 個腳本、6,968 筆對話完整翻譯，並保留原版腳本指令、英文關鍵字觸發邏輯與 Fan-Patch `NPC_ZANT.NSF` 修正。
-- **NPC 對話關鍵字清單**（`keywords_zh_tw.txt`）：共 1,143 筆雙語對照（`中文 原英文`），僅改變右側清單顯示與自動換行，底層排序、存檔、分類與下方輸入框維持純英文，不影響任何 NPC 對話判定。
-- **專有名詞一致性**：種族、陣營與純音譯地名採用「中文（English）」對照策略，方便搭配英文攻略查閱，詳見 [translations/glossary.md](translations/glossary.md)。
-
-### 引擎渲染與現代 Windows 修正（`cfagent1.28.dll`）
-- **原位點陣中文渲染**：攔截 SGP 字型量測與繪製函式，英文與數字保留原版 `.sti` 美術字型，中文以 GDI 點陣快取精準對齊原版行高與動態 16BPP 調色盤顏色（含羊皮紙任務日誌雙色區分已完成／進行中任務）。
-- **完整 CJK 自動斷行**：修正一般文字框（`W8TextBuffer`）、下方訊息通知列（`ShowNotice`）、畫面上方 NPC 對話氣泡（`PortraitQuote`）與右側對話關鍵字清單的中文斷行、捲動與滑鼠點選判定。
-- **高解析度視窗／全螢幕滑鼠比例縮放**（`[Fixes] ScaleMouseCursor=1`）：修正 OpenGLa 高解析視窗（如 2K 視窗）或全螢幕下，游標被鎖在左上 `640×480`、其餘區域成為隱形死區導致進遊戲後要晃動十幾秒才看到游標的問題。
-- **消除離開遊戲錯誤提示音**（`[Fixes] SuppressExitErrorBeep=1`）：修正 Fan-Patch 1.28 啟動器借用 `gzErrorMsg` 緩衝區儲存設定後未清空，導致每次正常離開遊戲都會靜默呼叫 `MessageBoxA(..., "0", "Error", MB_ICONERROR)` 發出 Windows 錯誤音效的 bug。
-- **Windows 11 啟動亂碼彈窗修正工具**（[tools/fix_wiz8dll_win11_popup.py](tools/fix_wiz8dll_win11_popup.py)）：選用補丁，修正 Fan-Patch 1.28 的 `Wiz8.dll` 在 Windows 11 下誤判 `CreateThread(DialogLanguageBox2)` 失敗而跳出俄文亂碼彈窗的問題（會自動備份 `Wiz8.dll.orig`）。
+安裝過程不修改任何原版遊戲封裝檔（`DATA.SLF`／`ENG.SLF`），提供一鍵安裝與一鍵還原工具，並完全相容原本的英文存檔。
 
 ---
 
-## 系統需求
+## 一、開始之前：請先準備好遊戲本體與 Fan-Patch 1.28
 
-- 正版 *Wizardry 8*（GOG / Steam 皆可）
-- **Wizardry 8 Fan-Patch 1.28 build 6735**（以 `Wiz8_v128.exe` 啟動）
-- Windows 10 / 11（預設使用繁體 Windows 內建 **新細明體 `PMingLiU`**，免額外安裝字型）
-- 若要自行從原始碼編譯：
-  - Visual Studio 2022（含 C++ 桌面開發 / x86 MSVC 工具組）
-  - Python 3.10+
+在安裝繁體中文之前，請先完成以下兩步：
 
----
-
-## 快速安裝（從原始碼建置並套用）
-
-1. 先確認你的遊戲目錄已經安裝好 **Wizardry 8 + Fan-Patch 1.28 build 6735**（內含 `Wiz8_v128.exe`、`Wiz8.dll`、`cfagent1.28.dll`、`Data\DATA.SLF`）。
-2. 下載本專案並執行一鍵編譯與安裝腳本：
-
-```powershell
-git clone https://github.com/<your-username>/wizardry8-zhtw.git
-cd wizardry8-zhtw
-python tools\build_release.py install --game-dir "C:\GOG Games\Wizardry 8"
-```
-
-若在 Windows 11 啟動 `Wiz8_v128.exe` 會跳出俄文亂碼彈窗，可加上 `--fix-win11-popup`：
-
-```powershell
-python tools\build_release.py install --game-dir "C:\GOG Games\Wizardry 8" --fix-win11-popup
-```
-
-> 腳本會自動將原本的 `cfagent1.28.dll` 備份為 `cfagent1.28_orig.dll`，部署新的繁中掛鉤 DLL 與 `wiz8_zh_tw.ini`，並從你本機的 `DATA.SLF` / `ENG.SLF` 產生鬆散繁中覆寫檔到 `Data\` 目錄。
+1. **安裝正版《巫術 8》（Wizardry 8）**
+   - GOG 版或 Steam 版皆可。
+2. **下載並安裝「Wizardry 8 Fan-Patch 1.28 (build 6735)」**
+   - 可至官方社群討論串或社群鏡像站下載 Fan-Patch 1.28：
+     - 官方討論串：[PostCount - Wizardry 8 Fan-Patch 1.28](https://www.postcount.net/forum/showthread.php?243014-Wizardry-8-Fan-Patch-1-28-(20th-anniversary))
+     - 亦可搜尋 ModDB / NexusMods 上的「Wizardry 8 Fan-Patch 1.28」。
+   - 將下載的 Fan-Patch 1.28 壓縮檔**解壓縮並直接覆蓋**到你的 `Wizardry 8` 遊戲資料夾（也就是有 `Wiz8.exe` 的那一層），確認資料夾內出現 **`Wiz8_v128.exe`** 與 **`Wiz8.dll`**。
+   - **建議先檢查更新到 build 6735**：執行一次 `Wiz8_v128.exe`，若啟動器標題顯示的版本低於 `build 6735`，可按右上角 **Check for updates** 更新到最新版；並可用資料夾內的 **`3DSetup1_28c.exe`** 設定解析度與顯示模式（現代電腦推薦選 `OpenGLa` 與 `Miles Fast 2D Positional Audio`）。
 
 ---
 
-## 設定檔說明（`wiz8_zh_tw.ini`）
+## 二、安裝繁體中文（只要 3 步驟）
 
-安裝後可在遊戲目錄的 `wiz8_zh_tw.ini`（範本見 [config/wiz8_zh_tw.ini](config/wiz8_zh_tw.ini)）調整以下選項：
-
-- **`[Font]` / `[Journal]`**：預設使用系統內建 `PMingLiU`（新細明體）；也支援免安裝直接讀取自訂 `.ttf` 字型（例如開源點陣字 [俐方體 Cubic 11](https://github.com/ACh-K/Cubic-11)，將 `Cubic_11.ttf` 放到 `Data\FONTS\` 並取消 INI 內對應兩行註解即可切換）。
-- **`[Journal]` 配色**：可自訂 `DoneColor`（已完成任務／標題，預設 `1C120A` 濃墨黑褐）與 `ActiveColor`（進行中任務，預設 `A51212` 朱砂紅）。
-- **`[Fixes]`**：
-  - `SuppressExitErrorBeep=1`：消除離開遊戲時的系統錯誤音效。
-  - `ScaleMouseCursor=1`：啟用高解析視窗／全螢幕滑鼠比例縮放。
+1. **下載繁體中文一鍵安裝包**
+   - 到本頁右側的 **Releases** 下載最新版的 **`Wizardry8-zhtw-v1.0.zip`**。
+2. **解壓縮並執行一鍵安裝**
+   - 把 ZIP 檔解壓縮到**桌面**或**遊戲資料夾**都可以。
+   - 打開解壓後的資料夾，點兩下執行 **`install_zhtw.bat`**。
+   - 安裝程式會自動偵測（或跳出視窗讓你點選）你的 `Wizardry 8` 遊戲資料夾，自動備份原檔並把所有繁中檔案放到對應位置。
+   - 過程中若你是 **Windows 11**，系統會詢問是否一併修正「啟動時跳出俄文亂碼視窗」的問題，直接輸入 `Y` 即可自動修好。
+3. **啟動遊戲**
+   - 打開遊戲資料夾裡的 **`Wiz8_v128.exe`**。
+   - 在啟動器裡選好你要的**全螢幕**或**視窗模式**，按下 **Play**，就可以直接玩繁體中文版了！
 
 ---
 
-## 專案目錄結構
+## 三、這個中文化包含什麼？
+
+### 完整的繁體中文內容
+- **介面與選單**：主選單、創角、職業、種族、屬性、技能、戰鬥、商店與系統設定。
+- **裝備、法術、怪物與任務日誌**：所有道具名稱與說明、法術名稱與效果、怪物名稱、冒險事件日誌（並以濃墨黑褐／朱砂紅雙色區分已完成與進行中的任務，比原版更好閱讀）。
+- **全部訊息與語音字幕**：探索提示、戰鬥紀錄、全 36 組隊員個性語音字幕。
+- **全 165 位 NPC 對話與關鍵字清單**：完整翻譯 6,968 句 NPC 對話，右側對話關鍵字清單以「**中文 原英文**」並列顯示並自動換行（種族、陣營與純音譯地名亦採中英對照），方便搭配網路英文攻略查詢，且不影響原版關鍵字判定與存檔。
+
+### 順手修好的 3 個現代電腦老毛病
+- **滑鼠游標立刻出現**：修正高解析度（例如 2K 視窗或全螢幕）進遊戲後，滑鼠要亂晃 5～15 秒才找得到游標的問題，現在開遊戲第一秒就精準對應全視窗範圍。
+- **離開遊戲不再「叮」一聲**：修正 Fan-Patch 1.28 啟動器殘留數值導致每次正常關遊戲都會發出 Windows 錯誤提示音的 bug。
+- **Windows 11 啟動不跳亂碼視窗**：安裝程式可一鍵修正 Fan-Patch 1.28 在 Windows 11 誤報俄文亂碼彈窗的問題。
+
+---
+
+## 四、常見問題（Q&A）
+
+**Q：原本玩到一半的英文版存檔可以繼續玩嗎？**
+可以！本補丁完全相容原版與 Fan-Patch 1.28 存檔，隨時安裝或還原都不會影響存檔。
+
+**Q：如果想換回英文原版怎麼辦？**
+點兩下安裝包裡的 **`uninstall_zhtw.bat`**，選擇你的遊戲資料夾，就會自動移除所有繁中覆寫檔並還原原本的 `cfagent1.28.dll`（與 `Wiz8.dll`）。
+
+**Q：可以更換中文字型或調整任務日誌顏色嗎？**
+可以！用記事本打開遊戲資料夾裡的 `wiz8_zh_tw.ini`：
+- 預設使用 Windows 內建的**新細明體（`PMingLiU`）**，免安裝任何字型即可清晰顯示。
+- 如果你想改用開源點陣字 **[俐方體 Cubic 11](https://github.com/ACh-K/Cubic-11)**，只要把下載的 `Cubic_11.ttf` 放到遊戲目錄的 `Data\FONTS\`，再把 `wiz8_zh_tw.ini` 裡方案 B 的分號 `;` 拿掉即可切換。
+- 任務日誌的已完成／進行中顏色（`DoneColor` / `ActiveColor`）也可直接在 `wiz8_zh_tw.ini` 裡調整。
+
+**Q：安裝完啟動還是英文，怎麼辦？**
+請確認兩件事：
+1. 你啟動的是 **`Wiz8_v128.exe`**（不是舊版的 `Wiz8.exe`）。
+2. 在 Fan-Patch 啟動器左側有勾選 **On CFAgent**（預設即為勾選）。
+
+---
+
+<details>
+<summary><strong>給開發者與想幫忙修錯字的朋友（點擊展開）</strong></summary>
+
+### 專案目錄結構
 
 ```text
 wizardry8-zhtw/
 ├── config/
 │   └── wiz8_zh_tw.ini              # 預設設定檔範本
+├── installer/                      # 一鍵安裝／還原腳本（打包進 Release ZIP）
+│   ├── install_zhtw.bat
+│   ├── uninstall_zhtw.bat
+│   ├── 使用說明.txt
+│   └── scripts/
+│       ├── install_zhtw.ps1
+│       └── uninstall_zhtw.ps1
 ├── src/
-│   ├── wiz8_zh_tw.cpp              # 繁中字型渲染、CJK 斷行、關鍵字對照與引擎修正 DLL
+│   ├── wiz8_zh_tw.cpp              # 繁中字型渲染、CJK 斷行、關鍵字顯示與引擎修正 DLL
 │   └── build.bat                   # MSVC x86 一鍵編譯腳本
 ├── tools/
-│   ├── build_release.py            # 一鍵編譯並安裝中文化補丁到指定遊戲目錄
+│   ├── build_release.py            # 從原始碼直接編譯並套用到指定遊戲目錄
+│   ├── make_release_zip.py         # 打包可發布至 GitHub Releases 的一鍵安裝 ZIP
 │   ├── stringdata_tool.py          # STRINGDATA.DAT 拆解／打包
 │   ├── dbs_tool.py                 # *.DBS 資料庫拆解／打包
-│   ├── msg_tool.py                 # MESSAGES\*.MSG 拆解／打包
+│   ├── msg_tool.py                 # MESSAGES\*.MSG 與 QUOTES\*.MSG 拆解／打包
 │   ├── nsf_tool.py                 # NPC SCRIPTS\*.NSF 拆解／打包
-│   ├── keywords_tool.py            # 產生 NPC 對話關鍵字雙語對照表
-│   └── fix_wiz8dll_win11_popup.py  # Fan-Patch 1.28 Win11 啟動亂碼彈窗修正工具
-├── translations/
-│   ├── glossary.md                 # 專有名詞譯名規範
-│   ├── stringdata.json             # UI 介面字串譯稿
-│   ├── messages.json               # 系統訊息與語音字幕譯稿
-│   ├── npc_scripts.json            # 全 165 個 NPC 對話譯稿（6,968 筆）
-│   ├── keywords.json               # NPC 對話關鍵字清單譯稿（1,143 筆）
-│   └── dbs/                        # 道具、法術、怪物、任務日誌資料庫譯稿
-├── LICENSE                         # MIT License
-└── README.md
+│   ├── keywords_tool.py            # 產生 NPC 對話關鍵字對照表 keywords_zh_tw.txt
+│   └── fix_wiz8dll_win11_popup.py  # Fan-Patch 1.28 Win11 啟動彈窗修正工具
+└── translations/
+    ├── glossary.md                 # 專有名詞譯名規範
+    ├── stringdata.json             # UI 介面字串譯稿
+    ├── messages.json               # 系統訊息與語音字幕譯稿
+    ├── npc_scripts.json            # 全 165 個 NPC 對話譯稿（6,968 筆）
+    ├── keywords.json               # NPC 對話關鍵字清單譯稿（1,143 筆）
+    └── dbs/                        # 道具、法術、怪物、任務日誌資料庫譯稿
 ```
+
+### 從原始碼自行編譯與打包
+
+需求：Visual Studio 2022（C++ x86 工具組）、Python 3.10+、本機正版 Wizardry 8 + Fan-Patch 1.28 build 6735。
+
+```powershell
+# 直接編譯並安裝到本機遊戲目錄
+python tools\build_release.py install --game-dir "C:\GOG Games\Wizardry 8"
+
+# 打包可供發布的一鍵安裝 ZIP（輸出至 dist\）
+python tools\make_release_zip.py --version 1.0 --game-dir "C:\GOG Games\Wizardry 8"
+```
+
+### 協助修正譯文
+歡迎直接修改 `translations/` 底下的 JSON 檔或 [translations/glossary.md](translations/glossary.md) 提交 Pull Request，請留意保留原文字串中的格式化佔位符（如 `%s`、`%d`、`%S`）與專有名詞一致性。
+
+</details>
 
 ---
 
-## 致謝與版權聲明
+## 致謝與聲明
 
-- 本專案之引擎分析與中文化技術參考了以下優秀社群專案，謹致謝忱：
+- 感謝以下社群專案讓本中文化成為可能：
   - **Wizardry 8 Fan-Patch 1.28**
-  - [munument1/Wizardry8-KR](https://github.com/munument1/Wizardry8-KR)（韓文化 DLL 掛鉤架構啟發）
-  - [agluszak/wizardry-8-decomp](https://github.com/agluszak/wizardry-8-decomp)（反編譯原始碼參考，協助精準定位 UI、斷行與輸入處理函式）
-- *Wizardry 8* 原版遊戲與所有遊戲資產版權皆屬原權利人所有；本儲存庫**不包含**任何原版遊戲執行檔、`.SLF` 封裝檔或二進位資產，需搭配正版遊戲本體使用。
-- 本專案原創之原始碼與工具以 [MIT License](LICENSE) 釋出。
+  - [munument1/Wizardry8-KR](https://github.com/munument1/Wizardry8-KR)（DLL 掛鉤與字型渲染架構啟發）
+  - [agluszak/wizardry-8-decomp](https://github.com/agluszak/wizardry-8-decomp)（反編譯原始碼參考，協助精準修正斷行、對話關鍵字與高解析滑鼠縮放）
+- *Wizardry 8* 原版遊戲與資產版權皆屬原權利人所有，本專案僅提供中文化補丁與開源工具，不含任何原版遊戲執行檔或封裝資產，請支持正版遊戲。
+- 本專案原創原始碼與工具以 [MIT License](LICENSE) 釋出。
