@@ -1,0 +1,4914 @@
+{
+  "file": "ITEMS.DBS",
+  "count": 819,
+  "entries": [
+    {
+      "id": 0,
+      "max_len": 29,
+      "en": "Dagger",
+      "zh": "匕首"
+    },
+    {
+      "id": 1,
+      "max_len": 29,
+      "en": "Main Gauche",
+      "zh": "左手格檔匕首"
+    },
+    {
+      "id": 2,
+      "max_len": 29,
+      "en": "Poignard",
+      "zh": "短刺匕首"
+    },
+    {
+      "id": 3,
+      "max_len": 29,
+      "en": "Stiletto",
+      "zh": "細刃短劍"
+    },
+    {
+      "id": 4,
+      "max_len": 29,
+      "en": "Poison Dagger",
+      "zh": "劇毒匕首"
+    },
+    {
+      "id": 5,
+      "max_len": 29,
+      "en": "Thieves Dagger",
+      "zh": "盜賊匕首"
+    },
+    {
+      "id": 6,
+      "max_len": 29,
+      "en": "Tarnished Sword",
+      "zh": "鏽蝕長劍"
+    },
+    {
+      "id": 7,
+      "max_len": 29,
+      "en": "Longsword",
+      "zh": "長劍"
+    },
+    {
+      "id": 8,
+      "max_len": 29,
+      "en": "Broadsword",
+      "zh": "闊劍"
+    },
+    {
+      "id": 9,
+      "max_len": 29,
+      "en": "Bastard Sword",
+      "zh": "手半劍"
+    },
+    {
+      "id": 10,
+      "max_len": 29,
+      "en": "Walriblade",
+      "zh": "沃爾里之刃"
+    },
+    {
+      "id": 11,
+      "max_len": 29,
+      "en": "Enchanted Broadsword",
+      "zh": "附魔闊劍"
+    },
+    {
+      "id": 12,
+      "max_len": 29,
+      "en": "Saint Bastard",
+      "zh": "聖潔手半劍"
+    },
+    {
+      "id": 13,
+      "max_len": 29,
+      "en": "Bipennis",
+      "zh": "雙刃戰斧"
+    },
+    {
+      "id": 14,
+      "max_len": 29,
+      "en": "Crusader's 2H Axe +1",
+      "zh": "十字軍雙手斧+1"
+    },
+    {
+      "id": 15,
+      "max_len": 29,
+      "en": "Axe of Many Runes",
+      "zh": "多符文戰斧"
+    },
+    {
+      "id": 16,
+      "max_len": 29,
+      "en": "Blades of Aesir",
+      "zh": "阿薩神刃"
+    },
+    {
+      "id": 17,
+      "max_len": 29,
+      "en": "Bearded War Axe",
+      "zh": "鉤刃戰斧"
+    },
+    {
+      "id": 18,
+      "max_len": 29,
+      "en": "Battle Axe",
+      "zh": "戰斧"
+    },
+    {
+      "id": 19,
+      "max_len": 29,
+      "en": "Anointed Flail",
+      "zh": "聖油連枷"
+    },
+    {
+      "id": 20,
+      "max_len": 29,
+      "en": "Zizka Star",
+      "zh": "齊茲卡之星"
+    },
+    {
+      "id": 21,
+      "max_len": 29,
+      "en": "War Scepter",
+      "zh": "戰爭權杖"
+    },
+    {
+      "id": 22,
+      "max_len": 29,
+      "en": "Mace",
+      "zh": "釘頭錘"
+    },
+    {
+      "id": 23,
+      "max_len": 29,
+      "en": "Morning Star",
+      "zh": "晨星錘"
+    },
+    {
+      "id": 24,
+      "max_len": 29,
+      "en": "Maiden Head",
+      "zh": "少女首戰錘"
+    },
+    {
+      "id": 25,
+      "max_len": 29,
+      "en": "Diamond Eyes",
+      "zh": "鑽石之眼"
+    },
+    {
+      "id": 26,
+      "max_len": 29,
+      "en": "Hammer",
+      "zh": "戰錘"
+    },
+    {
+      "id": 27,
+      "max_len": 29,
+      "en": "Vulcan Hammer",
+      "zh": "火神戰錘"
+    },
+    {
+      "id": 28,
+      "max_len": 29,
+      "en": "Short Staff",
+      "zh": "短法杖"
+    },
+    {
+      "id": 29,
+      "max_len": 29,
+      "en": "Cane of Corpus",
+      "zh": "屍骸手杖"
+    },
+    {
+      "id": 30,
+      "max_len": 29,
+      "en": "Claymore",
+      "zh": "蘇格蘭大劍"
+    },
+    {
+      "id": 31,
+      "max_len": 29,
+      "en": "Zweihander",
+      "zh": "雙手巨劍"
+    },
+    {
+      "id": 32,
+      "max_len": 29,
+      "en": "Dragon Slayer",
+      "zh": "屠龍劍"
+    },
+    {
+      "id": 33,
+      "max_len": 29,
+      "en": "Sword of 4 Winds",
+      "zh": "四風之劍"
+    },
+    {
+      "id": 34,
+      "max_len": 29,
+      "en": "Excaliber",
+      "zh": "王者之劍"
+    },
+    {
+      "id": 35,
+      "max_len": 29,
+      "en": "Rapier",
+      "zh": "細劍"
+    },
+    {
+      "id": 36,
+      "max_len": 29,
+      "en": "Sword of Hearts",
+      "zh": "心靈之劍"
+    },
+    {
+      "id": 37,
+      "max_len": 29,
+      "en": "Estoc De Olivia",
+      "zh": "奧莉薇亞刺劍"
+    },
+    {
+      "id": 38,
+      "max_len": 29,
+      "en": "Katana",
+      "zh": "武士刀"
+    },
+    {
+      "id": 39,
+      "max_len": 29,
+      "en": "No-Dachi",
+      "zh": "野太刀"
+    },
+    {
+      "id": 40,
+      "max_len": 29,
+      "en": "Bushido Blade",
+      "zh": "武士道之刃"
+    },
+    {
+      "id": 41,
+      "max_len": 29,
+      "en": "Muramasa Blade",
+      "zh": "村正妖刀"
+    },
+    {
+      "id": 42,
+      "max_len": 29,
+      "en": "Wand of Winds",
+      "zh": "狂風魔杖"
+    },
+    {
+      "id": 43,
+      "max_len": 29,
+      "en": "Stave of 12 Stars",
+      "zh": "十二星辰法杖"
+    },
+    {
+      "id": 44,
+      "max_len": 29,
+      "en": "Stave of Silence",
+      "zh": "沉默法杖"
+    },
+    {
+      "id": 45,
+      "max_len": 29,
+      "en": "Staff Pro Paralysis",
+      "zh": "抗麻痺法杖"
+    },
+    {
+      "id": 46,
+      "max_len": 29,
+      "en": "Potion of Dracon Breath",
+      "zh": "龍裔吐息藥水"
+    },
+    {
+      "id": 47,
+      "max_len": 29,
+      "en": "Potion of Razor Cloak",
+      "zh": "利刃斗篷藥水"
+    },
+    {
+      "id": 48,
+      "max_len": 29,
+      "en": "Coil of The Serpent",
+      "zh": "巨蛇之環"
+    },
+    {
+      "id": 49,
+      "max_len": 29,
+      "en": "Wakizashi",
+      "zh": "脅差"
+    },
+    {
+      "id": 50,
+      "max_len": 29,
+      "en": "Ninjato",
+      "zh": "忍者刀"
+    },
+    {
+      "id": 51,
+      "max_len": 29,
+      "en": "Enchanted Wakizashi",
+      "zh": "附魔脅差"
+    },
+    {
+      "id": 52,
+      "max_len": 29,
+      "en": "War Hammer",
+      "zh": "重戰錘"
+    },
+    {
+      "id": 53,
+      "max_len": 29,
+      "en": "Bec De Corbin",
+      "zh": "鴉喙戰錘"
+    },
+    {
+      "id": 54,
+      "max_len": 29,
+      "en": "Flamberge",
+      "zh": "焰形巨劍"
+    },
+    {
+      "id": 55,
+      "max_len": 29,
+      "en": "Sai",
+      "zh": "鐵尺"
+    },
+    {
+      "id": 56,
+      "max_len": 29,
+      "en": "Nunchaka",
+      "zh": "雙節棍"
+    },
+    {
+      "id": 57,
+      "max_len": 29,
+      "en": "Vorpal Blade",
+      "zh": "斬首利刃"
+    },
+    {
+      "id": 58,
+      "max_len": 29,
+      "en": "Blade Cuisinart",
+      "zh": "奎辛納名刃"
+    },
+    {
+      "id": 59,
+      "max_len": 29,
+      "en": "Fang",
+      "zh": "利牙"
+    },
+    {
+      "id": 60,
+      "max_len": 29,
+      "en": "Sword of Fire",
+      "zh": "烈焰之劍"
+    },
+    {
+      "id": 61,
+      "max_len": 29,
+      "en": "The Avenger",
+      "zh": "復仇者之劍"
+    },
+    {
+      "id": 62,
+      "max_len": 29,
+      "en": "*Light* *Sword*",
+      "zh": "*光劍*"
+    },
+    {
+      "id": 63,
+      "max_len": 29,
+      "en": "Faerie Stick",
+      "zh": "妖精短棍"
+    },
+    {
+      "id": 64,
+      "max_len": 29,
+      "en": "Wooden Dowel",
+      "zh": "木銷棍"
+    },
+    {
+      "id": 65,
+      "max_len": 29,
+      "en": "Notched Shaft",
+      "zh": "刻槽木桿"
+    },
+    {
+      "id": 66,
+      "max_len": 29,
+      "en": "Baselard",
+      "zh": "巴塞拉德短劍"
+    },
+    {
+      "id": 67,
+      "max_len": 29,
+      "en": "Cutlass",
+      "zh": "彎刀"
+    },
+    {
+      "id": 68,
+      "max_len": 29,
+      "en": "Winterwand",
+      "zh": "寒冬魔杖"
+    },
+    {
+      "id": 69,
+      "max_len": 29,
+      "en": "Eye for an Eye Potion",
+      "zh": "以眼還眼藥水"
+    },
+    {
+      "id": 70,
+      "max_len": 29,
+      "en": "Rod of Sprites",
+      "zh": "小精靈魔杖"
+    },
+    {
+      "id": 71,
+      "max_len": 29,
+      "en": "Ymmu's Paw",
+      "zh": "亞穆之爪"
+    },
+    {
+      "id": 72,
+      "max_len": 29,
+      "en": "Halberd",
+      "zh": "戰戟"
+    },
+    {
+      "id": 73,
+      "max_len": 29,
+      "en": "Raven's Bill",
+      "zh": "渡鴉喙戟"
+    },
+    {
+      "id": 74,
+      "max_len": 29,
+      "en": "Faust Halberd",
+      "zh": "浮士德戰戟"
+    },
+    {
+      "id": 75,
+      "max_len": 29,
+      "en": "Spear",
+      "zh": "長矛"
+    },
+    {
+      "id": 76,
+      "max_len": 29,
+      "en": "Awl Pike",
+      "zh": "錐頭長槍"
+    },
+    {
+      "id": 77,
+      "max_len": 29,
+      "en": "Mystic Spear",
+      "zh": "秘法長矛"
+    },
+    {
+      "id": 78,
+      "max_len": 29,
+      "en": "Spear of Death",
+      "zh": "死亡之矛"
+    },
+    {
+      "id": 79,
+      "max_len": 29,
+      "en": "Bo",
+      "zh": "長棍"
+    },
+    {
+      "id": 80,
+      "max_len": 29,
+      "en": "Hayai Bo",
+      "zh": "疾風長棍"
+    },
+    {
+      "id": 81,
+      "max_len": 29,
+      "en": "Zatoichi Bo",
+      "zh": "座頭市長棍"
+    },
+    {
+      "id": 82,
+      "max_len": 29,
+      "en": "Quarter Staff",
+      "zh": "木長杖"
+    },
+    {
+      "id": 83,
+      "max_len": 29,
+      "en": "Monstrance",
+      "zh": "聖顯法杖"
+    },
+    {
+      "id": 84,
+      "max_len": 29,
+      "en": "Holy Basher",
+      "zh": "神聖重擊杖"
+    },
+    {
+      "id": 85,
+      "max_len": 29,
+      "en": "Rammbus Staff",
+      "zh": "藍巴斯法杖"
+    },
+    {
+      "id": 86,
+      "max_len": 29,
+      "en": "Staff of Doom",
+      "zh": "末日法杖"
+    },
+    {
+      "id": 87,
+      "max_len": 29,
+      "en": "Staff of Charming",
+      "zh": "魅惑法杖"
+    },
+    {
+      "id": 88,
+      "max_len": 29,
+      "en": "Staff of Blessing",
+      "zh": "祝福法杖"
+    },
+    {
+      "id": 89,
+      "max_len": 29,
+      "en": "Crux of Crossing",
+      "zh": "渡厄十字杖"
+    },
+    {
+      "id": 90,
+      "max_len": 29,
+      "en": "Bullwhip",
+      "zh": "長皮鞭"
+    },
+    {
+      "id": 91,
+      "max_len": 29,
+      "en": "Fauchard",
+      "zh": "長柄大刀"
+    },
+    {
+      "id": 92,
+      "max_len": 29,
+      "en": "Naginata",
+      "zh": "薙刀"
+    },
+    {
+      "id": 93,
+      "max_len": 29,
+      "en": "Longstem Spade",
+      "zh": "長柄月牙鏟"
+    },
+    {
+      "id": 94,
+      "max_len": 29,
+      "en": "Cat'o Nine Tails",
+      "zh": "九尾鞭"
+    },
+    {
+      "id": 95,
+      "max_len": 29,
+      "en": "Lance",
+      "zh": "騎槍"
+    },
+    {
+      "id": 96,
+      "max_len": 29,
+      "en": "Maenad's Lance",
+      "zh": "酒神狂女騎槍"
+    },
+    {
+      "id": 97,
+      "max_len": 29,
+      "en": "Stun Rod",
+      "zh": "電擊暈眩棒"
+    },
+    {
+      "id": 98,
+      "max_len": 29,
+      "en": "Shock Rod",
+      "zh": "高壓電擊棒"
+    },
+    {
+      "id": 99,
+      "max_len": 29,
+      "en": "Throwing Knife",
+      "zh": "飛刀"
+    },
+    {
+      "id": 100,
+      "max_len": 29,
+      "en": "Icicle Stix",
+      "zh": "冰柱棒"
+    },
+    {
+      "id": 101,
+      "max_len": 29,
+      "en": "Fire Stix",
+      "zh": "火焰棒"
+    },
+    {
+      "id": 102,
+      "max_len": 29,
+      "en": "Rocket Stix",
+      "zh": "火箭棒"
+    },
+    {
+      "id": 103,
+      "max_len": 29,
+      "en": "Feather Darts",
+      "zh": "羽翼飛鏢"
+    },
+    {
+      "id": 104,
+      "max_len": 29,
+      "en": "Poison Dart",
+      "zh": "劇毒飛鏢"
+    },
+    {
+      "id": 105,
+      "max_len": 29,
+      "en": "Shuriken",
+      "zh": "手裡劍"
+    },
+    {
+      "id": 106,
+      "max_len": 29,
+      "en": "Death Star",
+      "zh": "死星手裡劍"
+    },
+    {
+      "id": 107,
+      "max_len": 29,
+      "en": "Thermal Pineapple",
+      "zh": "熱能鳳梨彈"
+    },
+    {
+      "id": 108,
+      "max_len": 29,
+      "en": "Sparkle Stix",
+      "zh": "電花棒"
+    },
+    {
+      "id": 109,
+      "max_len": 29,
+      "en": "Cracker Stix",
+      "zh": "霹靂棒"
+    },
+    {
+      "id": 110,
+      "max_len": 29,
+      "en": "Short Bow",
+      "zh": "短弓"
+    },
+    {
+      "id": 111,
+      "max_len": 29,
+      "en": "Long Bow",
+      "zh": "長弓"
+    },
+    {
+      "id": 112,
+      "max_len": 29,
+      "en": "Enchanted Bow",
+      "zh": "附魔長弓"
+    },
+    {
+      "id": 113,
+      "max_len": 29,
+      "en": "Light Crossbow",
+      "zh": "輕型十字弓"
+    },
+    {
+      "id": 114,
+      "max_len": 29,
+      "en": "Heavy Crossbow",
+      "zh": "重型十字弓"
+    },
+    {
+      "id": 115,
+      "max_len": 29,
+      "en": "Seige Arbalest",
+      "zh": "攻城重弩"
+    },
+    {
+      "id": 116,
+      "max_len": 29,
+      "en": "Sling",
+      "zh": "投石索"
+    },
+    {
+      "id": 117,
+      "max_len": 29,
+      "en": "Wrist Rocket",
+      "zh": "腕力彈弓"
+    },
+    {
+      "id": 118,
+      "max_len": 29,
+      "en": "Great Bow",
+      "zh": "巨弓"
+    },
+    {
+      "id": 119,
+      "max_len": 29,
+      "en": "Elven Bow",
+      "zh": "精靈長弓"
+    },
+    {
+      "id": 120,
+      "max_len": 29,
+      "en": "Cobaltine Powerglove",
+      "zh": "鈷藍動力手套"
+    },
+    {
+      "id": 121,
+      "max_len": 29,
+      "en": "Frontier Phaser",
+      "zh": "拓荒者相位槍"
+    },
+    {
+      "id": 122,
+      "max_len": 29,
+      "en": "Mystery Ray",
+      "zh": "神秘射線槍"
+    },
+    {
+      "id": 123,
+      "max_len": 29,
+      "en": "Musket",
+      "zh": "火繩槍"
+    },
+    {
+      "id": 124,
+      "max_len": 29,
+      "en": "Blunder Buss",
+      "zh": "大口徑喇叭槍"
+    },
+    {
+      "id": 125,
+      "max_len": 29,
+      "en": "Bundle of Arrows",
+      "zh": "羽箭束"
+    },
+    {
+      "id": 126,
+      "max_len": 29,
+      "en": "Bundle of Shrike Arrows",
+      "zh": "伯勞箭束"
+    },
+    {
+      "id": 127,
+      "max_len": 29,
+      "en": "Bundle of Barbed Arrows",
+      "zh": "倒鉤箭束"
+    },
+    {
+      "id": 128,
+      "max_len": 29,
+      "en": "Bundle of Armor Piercers",
+      "zh": "破甲箭束"
+    },
+    {
+      "id": 129,
+      "max_len": 29,
+      "en": "Bundle of Viper Arrows",
+      "zh": "毒蛇箭束"
+    },
+    {
+      "id": 130,
+      "max_len": 29,
+      "en": "Bundle of Mystic Arrows",
+      "zh": "秘法箭束"
+    },
+    {
+      "id": 131,
+      "max_len": 29,
+      "en": "Bundle of Peacemakers",
+      "zh": "和平使者箭束"
+    },
+    {
+      "id": 132,
+      "max_len": 29,
+      "en": "Bullet Stones",
+      "zh": "圓石彈"
+    },
+    {
+      "id": 133,
+      "max_len": 29,
+      "en": "Spike Stones",
+      "zh": "尖刺石彈"
+    },
+    {
+      "id": 134,
+      "max_len": 29,
+      "en": "Impaling Stones",
+      "zh": "穿刺石彈"
+    },
+    {
+      "id": 135,
+      "max_len": 29,
+      "en": "Ta-Li Stones",
+      "zh": "塔利石彈"
+    },
+    {
+      "id": 136,
+      "max_len": 29,
+      "en": "Medusa Stones",
+      "zh": "梅杜莎石彈"
+    },
+    {
+      "id": 137,
+      "max_len": 29,
+      "en": "Bundle of Quarrels",
+      "zh": "弩箭束"
+    },
+    {
+      "id": 138,
+      "max_len": 29,
+      "en": "Bundle of Hunter Quarrels",
+      "zh": "獵人弩箭束"
+    },
+    {
+      "id": 139,
+      "max_len": 29,
+      "en": "Bundle of Lightning Bolts",
+      "zh": "閃電弩箭束"
+    },
+    {
+      "id": 140,
+      "max_len": 29,
+      "en": "Powerpaks",
+      "zh": "能量電池組"
+    },
+    {
+      "id": 141,
+      "max_len": 29,
+      "en": "Musket Balls",
+      "zh": "火槍鉛彈"
+    },
+    {
+      "id": 142,
+      "max_len": 29,
+      "en": "Dragon Kite",
+      "zh": "龍紋鳶盾"
+    },
+    {
+      "id": 143,
+      "max_len": 29,
+      "en": "Buckler Shield",
+      "zh": "小圓盾"
+    },
+    {
+      "id": 144,
+      "max_len": 29,
+      "en": "Round Shield",
+      "zh": "圓盾"
+    },
+    {
+      "id": 145,
+      "max_len": 29,
+      "en": "Shield of Soaring",
+      "zh": "翱翔之盾"
+    },
+    {
+      "id": 146,
+      "max_len": 29,
+      "en": "*Light* *Shield*",
+      "zh": "*光盾*"
+    },
+    {
+      "id": 147,
+      "max_len": 29,
+      "en": "Heater Shield",
+      "zh": "鳶形盾"
+    },
+    {
+      "id": 148,
+      "max_len": 29,
+      "en": "Plate Mail (U)",
+      "zh": "板甲(上)"
+    },
+    {
+      "id": 149,
+      "max_len": 29,
+      "en": "Deathmail",
+      "zh": "死亡鎖甲"
+    },
+    {
+      "id": 150,
+      "max_len": 29,
+      "en": "Plate Mail+2 (U)",
+      "zh": "板甲+2(上)"
+    },
+    {
+      "id": 151,
+      "max_len": 29,
+      "en": "Plate Mail+3 (U)",
+      "zh": "板甲+3(上)"
+    },
+    {
+      "id": 152,
+      "max_len": 29,
+      "en": "Ebony Plate (U)",
+      "zh": "黑檀板甲(上)"
+    },
+    {
+      "id": 153,
+      "max_len": 29,
+      "en": "Leather Cuirass",
+      "zh": "皮革胸甲"
+    },
+    {
+      "id": 154,
+      "max_len": 29,
+      "en": "Bronze Cuirass",
+      "zh": "青銅胸甲"
+    },
+    {
+      "id": 155,
+      "max_len": 29,
+      "en": "Flak Vest",
+      "zh": "防彈背心"
+    },
+    {
+      "id": 156,
+      "max_len": 29,
+      "en": "Cloth Shirt",
+      "zh": "布襯衫"
+    },
+    {
+      "id": 157,
+      "max_len": 29,
+      "en": "Suede Doublet",
+      "zh": "麂皮緊身衣"
+    },
+    {
+      "id": 158,
+      "max_len": 29,
+      "en": "Quilt Tunic",
+      "zh": "棉墊外衣"
+    },
+    {
+      "id": 159,
+      "max_len": 29,
+      "en": "Leather Hauberk",
+      "zh": "皮革鎖甲衣"
+    },
+    {
+      "id": 160,
+      "max_len": 29,
+      "en": "Oliveskin Doublet",
+      "zh": "橄欖皮緊身衣"
+    },
+    {
+      "id": 161,
+      "max_len": 29,
+      "en": "Studded Hauberk",
+      "zh": "鉚釘鎖甲衣"
+    },
+    {
+      "id": 162,
+      "max_len": 29,
+      "en": "Jazeraint Tunic",
+      "zh": "鱗甲外衣"
+    },
+    {
+      "id": 163,
+      "max_len": 29,
+      "en": "Chamail Doublet+2",
+      "zh": "鎖鏈緊身衣+2"
+    },
+    {
+      "id": 164,
+      "max_len": 29,
+      "en": "Flak Jacket",
+      "zh": "防彈夾克"
+    },
+    {
+      "id": 165,
+      "max_len": 29,
+      "en": "Robes (U)",
+      "zh": "法袍(上)"
+    },
+    {
+      "id": 166,
+      "max_len": 29,
+      "en": "Robes (U) +1",
+      "zh": "法袍+1(上)"
+    },
+    {
+      "id": 167,
+      "max_len": 29,
+      "en": "Robes of Enchant(U)",
+      "zh": "附魔法袍(上)"
+    },
+    {
+      "id": 168,
+      "max_len": 29,
+      "en": "Black Gown of Death(U)",
+      "zh": "死亡黑袍(上)"
+    },
+    {
+      "id": 169,
+      "max_len": 29,
+      "en": "Gossamer Gown (U)",
+      "zh": "薄紗長袍(上)"
+    },
+    {
+      "id": 170,
+      "max_len": 29,
+      "en": "Fur Halter",
+      "zh": "毛皮胸衣"
+    },
+    {
+      "id": 171,
+      "max_len": 29,
+      "en": "Stud-Cuir Bra+2",
+      "zh": "鉚釘皮胸衣+2"
+    },
+    {
+      "id": 172,
+      "max_len": 29,
+      "en": "Breast Plate",
+      "zh": "精鋼胸甲"
+    },
+    {
+      "id": 173,
+      "max_len": 29,
+      "en": "Do-Maru (U)",
+      "zh": "胴丸(上)"
+    },
+    {
+      "id": 174,
+      "max_len": 29,
+      "en": "Tosei-Do (U)",
+      "zh": "當世胴(上)"
+    },
+    {
+      "id": 175,
+      "max_len": 29,
+      "en": "Hi-Kane-Do (U)",
+      "zh": "緋金胴(上)"
+    },
+    {
+      "id": 176,
+      "max_len": 29,
+      "en": "Tarnished Mail",
+      "zh": "鏽蝕鎖甲"
+    },
+    {
+      "id": 177,
+      "max_len": 29,
+      "en": "Chain Hauberk",
+      "zh": "鎖鏈甲衣"
+    },
+    {
+      "id": 178,
+      "max_len": 29,
+      "en": "Chain Mail+1 (U)",
+      "zh": "鎖子甲+1(上)"
+    },
+    {
+      "id": 179,
+      "max_len": 29,
+      "en": "Gown(U) of Divinemail",
+      "zh": "神甲長袍(上)"
+    },
+    {
+      "id": 180,
+      "max_len": 29,
+      "en": "Ninja Garb (U)",
+      "zh": "忍者服(上)"
+    },
+    {
+      "id": 181,
+      "max_len": 29,
+      "en": "Plate Mail (L)",
+      "zh": "板甲(下)"
+    },
+    {
+      "id": 182,
+      "max_len": 29,
+      "en": "Plate Mail+2 (L)",
+      "zh": "板甲+2(下)"
+    },
+    {
+      "id": 183,
+      "max_len": 29,
+      "en": "Plate Mail+3 (L)",
+      "zh": "板甲+3(下)"
+    },
+    {
+      "id": 184,
+      "max_len": 29,
+      "en": "Ebony Plate (L)",
+      "zh": "黑檀板甲(下)"
+    },
+    {
+      "id": 185,
+      "max_len": 29,
+      "en": "Leather Greaves",
+      "zh": "皮革護脛"
+    },
+    {
+      "id": 186,
+      "max_len": 29,
+      "en": "Bronze Greaves",
+      "zh": "青銅護脛"
+    },
+    {
+      "id": 187,
+      "max_len": 29,
+      "en": "Cloth Pants",
+      "zh": "布長褲"
+    },
+    {
+      "id": 188,
+      "max_len": 29,
+      "en": "Suede Pants",
+      "zh": "麂皮長褲"
+    },
+    {
+      "id": 189,
+      "max_len": 29,
+      "en": "Leather Legging",
+      "zh": "皮革護腿"
+    },
+    {
+      "id": 190,
+      "max_len": 29,
+      "en": "Stud Chausses",
+      "zh": "鉚釘腿甲"
+    },
+    {
+      "id": 191,
+      "max_len": 29,
+      "en": "Chamail Pants+2",
+      "zh": "鎖鏈長褲+2"
+    },
+    {
+      "id": 192,
+      "max_len": 29,
+      "en": "Robes (L)",
+      "zh": "法袍(下)"
+    },
+    {
+      "id": 193,
+      "max_len": 29,
+      "en": "Robes (L) +1",
+      "zh": "法袍+1(下)"
+    },
+    {
+      "id": 194,
+      "max_len": 29,
+      "en": "Robes of Enchant(L)",
+      "zh": "附魔法袍(下)"
+    },
+    {
+      "id": 195,
+      "max_len": 29,
+      "en": "Black Gown of Death(L)",
+      "zh": "死亡黑袍(下)"
+    },
+    {
+      "id": 196,
+      "max_len": 29,
+      "en": "Gossamer Gown (L)",
+      "zh": "薄紗長袍(下)"
+    },
+    {
+      "id": 197,
+      "max_len": 29,
+      "en": "Chamois Skirt",
+      "zh": "麂皮戰裙"
+    },
+    {
+      "id": 198,
+      "max_len": 29,
+      "en": "Jazeraint Skirt",
+      "zh": "鱗甲戰裙"
+    },
+    {
+      "id": 199,
+      "max_len": 29,
+      "en": "Stud-Cuir Skirt+2",
+      "zh": "鉚釘皮戰裙+2"
+    },
+    {
+      "id": 200,
+      "max_len": 29,
+      "en": "Do-Maru (L)",
+      "zh": "胴丸(下)"
+    },
+    {
+      "id": 201,
+      "max_len": 29,
+      "en": "Tosei-Do (L)",
+      "zh": "當世胴(下)"
+    },
+    {
+      "id": 202,
+      "max_len": 29,
+      "en": "Hi-Kane-Do (L)",
+      "zh": "緋金胴(下)"
+    },
+    {
+      "id": 203,
+      "max_len": 29,
+      "en": "Fur Legging",
+      "zh": "毛皮護腿"
+    },
+    {
+      "id": 204,
+      "max_len": 29,
+      "en": "Quilt Legging",
+      "zh": "棉墊護腿"
+    },
+    {
+      "id": 205,
+      "max_len": 29,
+      "en": "Oliveskin Leggings",
+      "zh": "橄欖皮護腿"
+    },
+    {
+      "id": 206,
+      "max_len": 29,
+      "en": "Chain Chausses",
+      "zh": "鎖鏈腿甲"
+    },
+    {
+      "id": 207,
+      "max_len": 29,
+      "en": "Chain Mail+1 (L)",
+      "zh": "鎖子甲+1(下)"
+    },
+    {
+      "id": 208,
+      "max_len": 29,
+      "en": "Gown(L) of Divinemail",
+      "zh": "神甲長袍(下)"
+    },
+    {
+      "id": 209,
+      "max_len": 29,
+      "en": "Ninja Garb (L)",
+      "zh": "忍者服(下)"
+    },
+    {
+      "id": 210,
+      "max_len": 29,
+      "en": "Steel Helm",
+      "zh": "鋼鐵頭盔"
+    },
+    {
+      "id": 211,
+      "max_len": 29,
+      "en": "Bascinet",
+      "zh": "輕鐵盔"
+    },
+    {
+      "id": 212,
+      "max_len": 29,
+      "en": "Helm & Coif",
+      "zh": "鎖巾鐵盔"
+    },
+    {
+      "id": 213,
+      "max_len": 29,
+      "en": "Bascinet & Camail",
+      "zh": "護頸輕鐵盔"
+    },
+    {
+      "id": 214,
+      "max_len": 29,
+      "en": "Wizard's Cone",
+      "zh": "巫師尖頂帽"
+    },
+    {
+      "id": 215,
+      "max_len": 29,
+      "en": "Leather Helm",
+      "zh": "皮革頭盔"
+    },
+    {
+      "id": 216,
+      "max_len": 29,
+      "en": "Skullcap",
+      "zh": "圓頂小鐵帽"
+    },
+    {
+      "id": 217,
+      "max_len": 29,
+      "en": "Cap of Wiles",
+      "zh": "狡智之帽"
+    },
+    {
+      "id": 218,
+      "max_len": 29,
+      "en": "Faerie Cap",
+      "zh": "妖精帽"
+    },
+    {
+      "id": 219,
+      "max_len": 29,
+      "en": "Beanie",
+      "zh": "無檐便帽"
+    },
+    {
+      "id": 220,
+      "max_len": 29,
+      "en": "Feathered Hat",
+      "zh": "羽毛帽"
+    },
+    {
+      "id": 221,
+      "max_len": 29,
+      "en": "Phrygian Cap",
+      "zh": "弗里吉亞帽"
+    },
+    {
+      "id": 222,
+      "max_len": 29,
+      "en": "Flynn's Cap",
+      "zh": "弗林之帽"
+    },
+    {
+      "id": 223,
+      "max_len": 29,
+      "en": "Mitre",
+      "zh": "主教冠"
+    },
+    {
+      "id": 224,
+      "max_len": 29,
+      "en": "Mitre De Sanct",
+      "zh": "聖潔主教冠"
+    },
+    {
+      "id": 225,
+      "max_len": 29,
+      "en": "Kabuto",
+      "zh": "武士兜盔"
+    },
+    {
+      "id": 226,
+      "max_len": 29,
+      "en": "Burgonet Helm",
+      "zh": "勃艮第盔"
+    },
+    {
+      "id": 227,
+      "max_len": 29,
+      "en": "Mail Coif",
+      "zh": "鎖甲頭巾"
+    },
+    {
+      "id": 228,
+      "max_len": 29,
+      "en": "Coif of Divinemail",
+      "zh": "神甲頭巾"
+    },
+    {
+      "id": 229,
+      "max_len": 29,
+      "en": "Armet",
+      "zh": "全罩頭盔"
+    },
+    {
+      "id": 230,
+      "max_len": 29,
+      "en": "Ninja Cowl",
+      "zh": "忍者頭罩"
+    },
+    {
+      "id": 231,
+      "max_len": 29,
+      "en": "Heaume",
+      "zh": "桶形大盔"
+    },
+    {
+      "id": 232,
+      "max_len": 29,
+      "en": "Ebony Heaume",
+      "zh": "黑檀大盔"
+    },
+    {
+      "id": 233,
+      "max_len": 29,
+      "en": "Crusader Helm",
+      "zh": "十字軍頭盔"
+    },
+    {
+      "id": 234,
+      "max_len": 29,
+      "en": "Necromatic Helm",
+      "zh": "死靈頭盔"
+    },
+    {
+      "id": 235,
+      "max_len": 29,
+      "en": "Steel Gauntlets",
+      "zh": "鋼鐵護手"
+    },
+    {
+      "id": 236,
+      "max_len": 29,
+      "en": "Silver Gloves",
+      "zh": "銀製手套"
+    },
+    {
+      "id": 237,
+      "max_len": 29,
+      "en": "Cuir Gauntlets",
+      "zh": "硬皮護手"
+    },
+    {
+      "id": 238,
+      "max_len": 29,
+      "en": "Silken Gloves",
+      "zh": "絲綢手套"
+    },
+    {
+      "id": 239,
+      "max_len": 29,
+      "en": "Chamois Gloves",
+      "zh": "麂皮手套"
+    },
+    {
+      "id": 240,
+      "max_len": 29,
+      "en": "Mantis Gloves",
+      "zh": "螳螂護手"
+    },
+    {
+      "id": 241,
+      "max_len": 29,
+      "en": "Mail Mittens",
+      "zh": "鎖鏈手套"
+    },
+    {
+      "id": 242,
+      "max_len": 29,
+      "en": "Copper Gloves",
+      "zh": "紅銅手套"
+    },
+    {
+      "id": 243,
+      "max_len": 29,
+      "en": "Sollerets",
+      "zh": "鋼甲戰靴"
+    },
+    {
+      "id": 244,
+      "max_len": 29,
+      "en": "Silver Sollerets",
+      "zh": "銀甲戰靴"
+    },
+    {
+      "id": 245,
+      "max_len": 29,
+      "en": "Magnetic Boots",
+      "zh": "磁力靴"
+    },
+    {
+      "id": 246,
+      "max_len": 29,
+      "en": "Sandals",
+      "zh": "涼鞋"
+    },
+    {
+      "id": 247,
+      "max_len": 29,
+      "en": "Buskins",
+      "zh": "長筒軟靴"
+    },
+    {
+      "id": 248,
+      "max_len": 29,
+      "en": "Rubber Shoe (1)",
+      "zh": "橡膠鞋(1)"
+    },
+    {
+      "id": 249,
+      "max_len": 29,
+      "en": "Leather Boots",
+      "zh": "皮靴"
+    },
+    {
+      "id": 250,
+      "max_len": 29,
+      "en": "Goatfoot Boots",
+      "zh": "羊蹄靴"
+    },
+    {
+      "id": 251,
+      "max_len": 29,
+      "en": "Mantis Boots",
+      "zh": "螳螂戰靴"
+    },
+    {
+      "id": 252,
+      "max_len": 29,
+      "en": "Chain Hosen",
+      "zh": "鎖甲長靴"
+    },
+    {
+      "id": 253,
+      "max_len": 29,
+      "en": "Tabi Boots",
+      "zh": "忍者足袋靴"
+    },
+    {
+      "id": 254,
+      "max_len": 29,
+      "en": "Amulet of Healing",
+      "zh": "治療護身符"
+    },
+    {
+      "id": 255,
+      "max_len": 29,
+      "en": "Amulet of Spiders",
+      "zh": "蜘蛛護身符"
+    },
+    {
+      "id": 256,
+      "max_len": 29,
+      "en": "Amulet of Stillness",
+      "zh": "靜止護身符"
+    },
+    {
+      "id": 257,
+      "max_len": 29,
+      "en": "Amulet of Airs",
+      "zh": "風系護身符"
+    },
+    {
+      "id": 258,
+      "max_len": 29,
+      "en": "Canned Elemental",
+      "zh": "罐裝元素"
+    },
+    {
+      "id": 259,
+      "max_len": 29,
+      "en": "Amulet of Life",
+      "zh": "生命護身符"
+    },
+    {
+      "id": 260,
+      "max_len": 29,
+      "en": "Granite Potion",
+      "zh": "花崗岩藥水"
+    },
+    {
+      "id": 261,
+      "max_len": 29,
+      "en": "Ring of Stars",
+      "zh": "星辰戒指"
+    },
+    {
+      "id": 262,
+      "max_len": 29,
+      "en": "Ring of Sanity",
+      "zh": "理智戒指"
+    },
+    {
+      "id": 263,
+      "max_len": 29,
+      "en": "Ring of Resounding",
+      "zh": "迴響戒指"
+    },
+    {
+      "id": 264,
+      "max_len": 29,
+      "en": "Magic Nectar",
+      "zh": "魔法甘露"
+    },
+    {
+      "id": 265,
+      "max_len": 29,
+      "en": "Mystic's Ring",
+      "zh": "秘法師戒指"
+    },
+    {
+      "id": 266,
+      "max_len": 29,
+      "en": "Ring Pro Frost",
+      "zh": "抗寒戒指"
+    },
+    {
+      "id": 267,
+      "max_len": 29,
+      "en": "Ring Pro Magic",
+      "zh": "抗魔戒指"
+    },
+    {
+      "id": 268,
+      "max_len": 29,
+      "en": "Ring of Reflextion",
+      "zh": "反射閃避戒指"
+    },
+    {
+      "id": 269,
+      "max_len": 29,
+      "en": "Smelling Salts",
+      "zh": "嗅鹽"
+    },
+    {
+      "id": 270,
+      "max_len": 29,
+      "en": "Cameo Locket",
+      "zh": "浮雕墜盒"
+    },
+    {
+      "id": 271,
+      "max_len": 29,
+      "en": "Ankh of Might",
+      "zh": "力量安卡"
+    },
+    {
+      "id": 272,
+      "max_len": 29,
+      "en": "Ankh of Youth",
+      "zh": "青春安卡"
+    },
+    {
+      "id": 273,
+      "max_len": 29,
+      "en": "Ankh of Speed",
+      "zh": "速度安卡"
+    },
+    {
+      "id": 274,
+      "max_len": 29,
+      "en": "Ankh of Dexterity",
+      "zh": "敏捷安卡"
+    },
+    {
+      "id": 275,
+      "max_len": 29,
+      "en": "Ankh of Sanctity",
+      "zh": "神聖安卡"
+    },
+    {
+      "id": 276,
+      "max_len": 29,
+      "en": "Ankh of Life",
+      "zh": "生命安卡"
+    },
+    {
+      "id": 277,
+      "max_len": 29,
+      "en": "Ankh of Death",
+      "zh": "死亡安卡"
+    },
+    {
+      "id": 278,
+      "max_len": 29,
+      "en": "Ankh of Healing",
+      "zh": "治療安卡"
+    },
+    {
+      "id": 279,
+      "max_len": 29,
+      "en": "Blackbelt of 5 Flowers",
+      "zh": "五花黑帶"
+    },
+    {
+      "id": 280,
+      "max_len": 29,
+      "en": "Garland of Roses",
+      "zh": "玫瑰花環"
+    },
+    {
+      "id": 281,
+      "max_len": 29,
+      "en": "Silver Cross",
+      "zh": "銀十字架"
+    },
+    {
+      "id": 282,
+      "max_len": 29,
+      "en": "Dust of Dessication",
+      "zh": "枯竭之塵"
+    },
+    {
+      "id": 283,
+      "max_len": 29,
+      "en": "Cross of Protection",
+      "zh": "防護十字架"
+    },
+    {
+      "id": 284,
+      "max_len": 29,
+      "en": "Valentine Necklace",
+      "zh": "情人節項鍊"
+    },
+    {
+      "id": 285,
+      "max_len": 29,
+      "en": "Amulet of Asphyxiate",
+      "zh": "窒息護身符"
+    },
+    {
+      "id": 286,
+      "max_len": 29,
+      "en": "Amulet Pro Magic",
+      "zh": "抗魔護身符"
+    },
+    {
+      "id": 287,
+      "max_len": 29,
+      "en": "Amulet of Rainbows",
+      "zh": "彩虹護身符"
+    },
+    {
+      "id": 288,
+      "max_len": 29,
+      "en": "Golden Medallion",
+      "zh": "黃金勳章"
+    },
+    {
+      "id": 289,
+      "max_len": 29,
+      "en": "Emerald Talisman",
+      "zh": "翡翠護符"
+    },
+    {
+      "id": 290,
+      "max_len": 29,
+      "en": "Helazoid Pendant",
+      "zh": "海拉佐伊吊墜"
+    },
+    {
+      "id": 291,
+      "max_len": 29,
+      "en": "Scarab Necklace",
+      "zh": "聖甲蟲項鍊"
+    },
+    {
+      "id": 292,
+      "max_len": 29,
+      "en": "Pk Crystal",
+      "zh": "念動水晶"
+    },
+    {
+      "id": 293,
+      "max_len": 29,
+      "en": "Bat Necklace",
+      "zh": "蝙蝠項鍊"
+    },
+    {
+      "id": 294,
+      "max_len": 29,
+      "en": "Gem of Power",
+      "zh": "力量寶石"
+    },
+    {
+      "id": 295,
+      "max_len": 29,
+      "en": "Vitriolic Warder",
+      "zh": "強酸防護符"
+    },
+    {
+      "id": 296,
+      "max_len": 29,
+      "en": "Diamond Ring",
+      "zh": "鑽石戒指"
+    },
+    {
+      "id": 297,
+      "max_len": 29,
+      "en": "Rock Crystals",
+      "zh": "天然水晶"
+    },
+    {
+      "id": 298,
+      "max_len": 29,
+      "en": "Brimstone Nuggets",
+      "zh": "硫磺塊"
+    },
+    {
+      "id": 299,
+      "max_len": 29,
+      "en": "Aromatic Salts",
+      "zh": "芳香鹽"
+    },
+    {
+      "id": 300,
+      "max_len": 29,
+      "en": "Manta Roots",
+      "zh": "曼塔樹根"
+    },
+    {
+      "id": 301,
+      "max_len": 29,
+      "en": "Lion's Claws",
+      "zh": "獅爪"
+    },
+    {
+      "id": 302,
+      "max_len": 29,
+      "en": "Ju-Ju Stones",
+      "zh": "巫毒符石"
+    },
+    {
+      "id": 303,
+      "max_len": 29,
+      "en": "Dragon's Teeth",
+      "zh": "龍牙"
+    },
+    {
+      "id": 304,
+      "max_len": 29,
+      "en": "Medicine Bag",
+      "zh": "藥草袋"
+    },
+    {
+      "id": 305,
+      "max_len": 29,
+      "en": "Bag of Death",
+      "zh": "死亡之袋"
+    },
+    {
+      "id": 306,
+      "max_len": 29,
+      "en": "Boom Bomb",
+      "zh": "轟隆炸彈"
+    },
+    {
+      "id": 307,
+      "max_len": 29,
+      "en": "Skull Bones",
+      "zh": "骸骨碎塊"
+    },
+    {
+      "id": 308,
+      "max_len": 29,
+      "en": "Deadman's Hair",
+      "zh": "亡者之髮"
+    },
+    {
+      "id": 309,
+      "max_len": 29,
+      "en": "Stone Pro Airs",
+      "zh": "抗風魔石"
+    },
+    {
+      "id": 310,
+      "max_len": 29,
+      "en": "Stone of New Life",
+      "zh": "新生之石"
+    },
+    {
+      "id": 311,
+      "max_len": 29,
+      "en": "Bracers of Defense",
+      "zh": "防禦護腕"
+    },
+    {
+      "id": 312,
+      "max_len": 29,
+      "en": "Filcher's Band",
+      "zh": "妙手腕帶"
+    },
+    {
+      "id": 313,
+      "max_len": 29,
+      "en": "Death Shroud",
+      "zh": "死亡裹屍布"
+    },
+    {
+      "id": 314,
+      "max_len": 29,
+      "en": "Anointed Cloak",
+      "zh": "聖油斗篷"
+    },
+    {
+      "id": 315,
+      "max_len": 29,
+      "en": "Cloak of Perception",
+      "zh": "感知斗篷"
+    },
+    {
+      "id": 316,
+      "max_len": 29,
+      "en": "Forest Cape",
+      "zh": "森林披風"
+    },
+    {
+      "id": 317,
+      "max_len": 29,
+      "en": "Pickmeup Potion",
+      "zh": "提神藥水"
+    },
+    {
+      "id": 318,
+      "max_len": 29,
+      "en": "Shadow Cloak",
+      "zh": "暗影斗篷"
+    },
+    {
+      "id": 319,
+      "max_len": 29,
+      "en": "Midnight Cloak",
+      "zh": "午夜斗篷"
+    },
+    {
+      "id": 320,
+      "max_len": 29,
+      "en": "Pipes of Doom",
+      "zh": "末日排笛"
+    },
+    {
+      "id": 321,
+      "max_len": 29,
+      "en": "Chromatic Lyre",
+      "zh": "彩光豎琴"
+    },
+    {
+      "id": 322,
+      "max_len": 29,
+      "en": "Silent Lyre",
+      "zh": "寂靜豎琴"
+    },
+    {
+      "id": 323,
+      "max_len": 29,
+      "en": "Lyre of Cakes",
+      "zh": "糕餅豎琴"
+    },
+    {
+      "id": 324,
+      "max_len": 29,
+      "en": "Poet's Lute",
+      "zh": "詩人魯特琴"
+    },
+    {
+      "id": 325,
+      "max_len": 29,
+      "en": "Lute of Sloth",
+      "zh": "怠惰魯特琴"
+    },
+    {
+      "id": 326,
+      "max_len": 29,
+      "en": "Angel's Tongue",
+      "zh": "天使之舌"
+    },
+    {
+      "id": 327,
+      "max_len": 29,
+      "en": "Siren's Wail",
+      "zh": "海妖哀號"
+    },
+    {
+      "id": 328,
+      "max_len": 29,
+      "en": "Horn of Prometheus",
+      "zh": "普羅米修斯號角"
+    },
+    {
+      "id": 329,
+      "max_len": 29,
+      "en": "Potion of Haste",
+      "zh": "加速藥水"
+    },
+    {
+      "id": 330,
+      "max_len": 29,
+      "en": "Cornu of Demonspawn",
+      "zh": "魔裔號角"
+    },
+    {
+      "id": 331,
+      "max_len": 29,
+      "en": "Knock Picks",
+      "zh": "魔力撬鎖器"
+    },
+    {
+      "id": 332,
+      "max_len": 29,
+      "en": "Mana Stone",
+      "zh": "魔力石"
+    },
+    {
+      "id": 333,
+      "max_len": 29,
+      "en": "Helazoid Banner",
+      "zh": "海拉佐伊戰旗"
+    },
+    {
+      "id": 334,
+      "max_len": 29,
+      "en": "Potion of Poison Reduction",
+      "zh": "減毒藥水"
+    },
+    {
+      "id": 335,
+      "max_len": 29,
+      "en": "Potion of Light Heal",
+      "zh": "輕度治療藥水"
+    },
+    {
+      "id": 336,
+      "max_len": 29,
+      "en": "Potion of Mod. Heal",
+      "zh": "中度治療藥水"
+    },
+    {
+      "id": 337,
+      "max_len": 29,
+      "en": "Potion of Hv. Heal",
+      "zh": "重度治療藥水"
+    },
+    {
+      "id": 338,
+      "max_len": 29,
+      "en": "Potion of Superman",
+      "zh": "超人藥水"
+    },
+    {
+      "id": 339,
+      "max_len": 29,
+      "en": "Potion of Restoration",
+      "zh": "復原藥水"
+    },
+    {
+      "id": 340,
+      "max_len": 29,
+      "en": "Fuzzfas Fizzer",
+      "zh": "法茲法斯氣泡酒"
+    },
+    {
+      "id": 341,
+      "max_len": 29,
+      "en": "Potion of Cure Poison",
+      "zh": "解毒藥水"
+    },
+    {
+      "id": 342,
+      "max_len": 29,
+      "en": "Cure Paralysis Powder",
+      "zh": "解除麻痺粉"
+    },
+    {
+      "id": 343,
+      "max_len": 29,
+      "en": "Napalm Bomb",
+      "zh": "凝固汽油彈"
+    },
+    {
+      "id": 344,
+      "max_len": 29,
+      "en": "Chief's Swamp Malt",
+      "zh": "酋長沼澤麥酒"
+    },
+    {
+      "id": 345,
+      "max_len": 29,
+      "en": "Potion of Hv. Stamina",
+      "zh": "重度耐力藥水"
+    },
+    {
+      "id": 346,
+      "max_len": 29,
+      "en": "Potion of Mod. Stamina",
+      "zh": "中度耐力藥水"
+    },
+    {
+      "id": 347,
+      "max_len": 29,
+      "en": "Potion of Cure Light Condition",
+      "zh": "解除輕度異常藥水"
+    },
+    {
+      "id": 348,
+      "max_len": 29,
+      "en": "Potion of Cure Disease",
+      "zh": "治癒疾病藥水"
+    },
+    {
+      "id": 349,
+      "max_len": 29,
+      "en": "Holy Water",
+      "zh": "聖水"
+    },
+    {
+      "id": 350,
+      "max_len": 29,
+      "en": "Cherry Bomb",
+      "zh": "櫻桃炸彈"
+    },
+    {
+      "id": 351,
+      "max_len": 29,
+      "en": "Fire Bomb",
+      "zh": "火焰炸彈"
+    },
+    {
+      "id": 352,
+      "max_len": 29,
+      "en": "Acid Bomb",
+      "zh": "強酸炸彈"
+    },
+    {
+      "id": 353,
+      "max_len": 29,
+      "en": "Stink Bomb",
+      "zh": "臭氣彈"
+    },
+    {
+      "id": 354,
+      "max_len": 29,
+      "en": "Ice Bomb",
+      "zh": "寒冰炸彈"
+    },
+    {
+      "id": 355,
+      "max_len": 29,
+      "en": "Skeleton Powder",
+      "zh": "骷髏粉"
+    },
+    {
+      "id": 356,
+      "max_len": 29,
+      "en": "Death Bomb",
+      "zh": "死亡炸彈"
+    },
+    {
+      "id": 357,
+      "max_len": 29,
+      "en": "Devil Dust",
+      "zh": "惡魔之塵"
+    },
+    {
+      "id": 358,
+      "max_len": 29,
+      "en": "Faerie Dust",
+      "zh": "妖精之塵"
+    },
+    {
+      "id": 359,
+      "max_len": 29,
+      "en": "Sneeze Powder",
+      "zh": "噴嚏粉"
+    },
+    {
+      "id": 360,
+      "max_len": 29,
+      "en": "Flash Powder",
+      "zh": "閃光粉"
+    },
+    {
+      "id": 361,
+      "max_len": 29,
+      "en": "Dust of Defection",
+      "zh": "叛離之塵"
+    },
+    {
+      "id": 362,
+      "max_len": 29,
+      "en": "Dust of Banishment",
+      "zh": "放逐之塵"
+    },
+    {
+      "id": 363,
+      "max_len": 29,
+      "en": "Pandemonium Powder",
+      "zh": "混亂魔粉"
+    },
+    {
+      "id": 364,
+      "max_len": 29,
+      "en": "Concussion Powder",
+      "zh": "震盪火藥"
+    },
+    {
+      "id": 365,
+      "max_len": 29,
+      "en": "Short Gooda Vine",
+      "zh": "短古達藤 (Gooda Vine)"
+    },
+    {
+      "id": 366,
+      "max_len": 29,
+      "en": "Short Gooda Vine",
+      "zh": "短古達藤 (Gooda Vine)"
+    },
+    {
+      "id": 367,
+      "max_len": 29,
+      "en": "Gooda Vine Rope",
+      "zh": "古達藤繩 (Gooda Vine Rope)"
+    },
+    {
+      "id": 368,
+      "max_len": 29,
+      "en": "Book of Resting",
+      "zh": "休憩之書"
+    },
+    {
+      "id": 369,
+      "max_len": 29,
+      "en": "Book of Barriers",
+      "zh": "屏障之書"
+    },
+    {
+      "id": 370,
+      "max_len": 29,
+      "en": "Book of Knocks",
+      "zh": "開鎖之書"
+    },
+    {
+      "id": 371,
+      "max_len": 29,
+      "en": "Book of Detection",
+      "zh": "偵測之書"
+    },
+    {
+      "id": 372,
+      "max_len": 29,
+      "en": "Book of Haste",
+      "zh": "加速之書"
+    },
+    {
+      "id": 373,
+      "max_len": 29,
+      "en": "Mandolin of the Magus",
+      "zh": "魔導士曼陀林"
+    },
+    {
+      "id": 374,
+      "max_len": 29,
+      "en": "Book of Blessings",
+      "zh": "祝福之書"
+    },
+    {
+      "id": 375,
+      "max_len": 29,
+      "en": "Book of Charming",
+      "zh": "魅惑之書"
+    },
+    {
+      "id": 376,
+      "max_len": 29,
+      "en": "Dulcimer of Mending",
+      "zh": "治癒揚琴"
+    },
+    {
+      "id": 377,
+      "max_len": 29,
+      "en": "Renaissance Lute",
+      "zh": "文藝復興魯特琴"
+    },
+    {
+      "id": 378,
+      "max_len": 29,
+      "en": "Book of Removal",
+      "zh": "驅咒之書"
+    },
+    {
+      "id": 379,
+      "max_len": 29,
+      "en": "Book of Banishing",
+      "zh": "放逐之書"
+    },
+    {
+      "id": 380,
+      "max_len": 29,
+      "en": "Jericho Horn",
+      "zh": "耶利哥號角"
+    },
+    {
+      "id": 381,
+      "max_len": 29,
+      "en": "Infernal Horn",
+      "zh": "地獄號角"
+    },
+    {
+      "id": 382,
+      "max_len": 29,
+      "en": "Book of Relics",
+      "zh": "聖物之書"
+    },
+    {
+      "id": 383,
+      "max_len": 29,
+      "en": "Frigid Fiddle",
+      "zh": "極寒提琴"
+    },
+    {
+      "id": 384,
+      "max_len": 29,
+      "en": "Scroll of Magic Screen",
+      "zh": "魔法屏障卷軸"
+    },
+    {
+      "id": 385,
+      "max_len": 29,
+      "en": "Scroll of Magic Missiles",
+      "zh": "魔法飛彈卷軸"
+    },
+    {
+      "id": 386,
+      "max_len": 29,
+      "en": "Scroll of Terror",
+      "zh": "恐懼術卷軸"
+    },
+    {
+      "id": 387,
+      "max_len": 29,
+      "en": "Arresting Aria",
+      "zh": "定身詠嘆調"
+    },
+    {
+      "id": 388,
+      "max_len": 29,
+      "en": "Scroll of Slow",
+      "zh": "緩速術卷軸"
+    },
+    {
+      "id": 389,
+      "max_len": 29,
+      "en": "Scroll of Knock Knock",
+      "zh": "敲門開鎖卷軸"
+    },
+    {
+      "id": 390,
+      "max_len": 29,
+      "en": "Scroll of Freeze Flesh",
+      "zh": "凍結血肉卷軸"
+    },
+    {
+      "id": 391,
+      "max_len": 29,
+      "en": "Scroll of Whipping Rocks",
+      "zh": "飛石鞭擊卷軸"
+    },
+    {
+      "id": 392,
+      "max_len": 29,
+      "en": "Scroll of Missile Shield",
+      "zh": "飛彈護盾卷軸"
+    },
+    {
+      "id": 393,
+      "max_len": 29,
+      "en": "Scroll of Armorplate",
+      "zh": "護甲術卷軸"
+    },
+    {
+      "id": 394,
+      "max_len": 29,
+      "en": "Scroll of Enchanted Blade",
+      "zh": "附魔利刃卷軸"
+    },
+    {
+      "id": 395,
+      "max_len": 29,
+      "en": "Scroll of Haste",
+      "zh": "加速術卷軸"
+    },
+    {
+      "id": 396,
+      "max_len": 29,
+      "en": "Scroll of Fireball",
+      "zh": "火球術卷軸"
+    },
+    {
+      "id": 397,
+      "max_len": 29,
+      "en": "Strings of Seduction",
+      "zh": "魅惑琴弦"
+    },
+    {
+      "id": 398,
+      "max_len": 29,
+      "en": "Banshee's Howl",
+      "zh": "女妖哀號"
+    },
+    {
+      "id": 399,
+      "max_len": 29,
+      "en": "Chaos Drone",
+      "zh": "混沌風笛"
+    },
+    {
+      "id": 400,
+      "max_len": 29,
+      "en": "Succubus Song",
+      "zh": "魅魔之歌"
+    },
+    {
+      "id": 401,
+      "max_len": 29,
+      "en": "Hades Harp",
+      "zh": "冥王豎琴"
+    },
+    {
+      "id": 402,
+      "max_len": 29,
+      "en": "Scroll of Resurrect",
+      "zh": "復活術卷軸"
+    },
+    {
+      "id": 403,
+      "max_len": 29,
+      "en": "Scroll of Armormelt",
+      "zh": "融甲術卷軸"
+    },
+    {
+      "id": 404,
+      "max_len": 29,
+      "en": "Scroll of Crush",
+      "zh": "碾碎術卷軸"
+    },
+    {
+      "id": 405,
+      "max_len": 29,
+      "en": "Scroll of Insanity",
+      "zh": "瘋狂術卷軸"
+    },
+    {
+      "id": 406,
+      "max_len": 29,
+      "en": "Scroll of Remove Curse",
+      "zh": "解除詛咒卷軸"
+    },
+    {
+      "id": 407,
+      "max_len": 29,
+      "en": "Scroll of Rest All",
+      "zh": "群體休憩卷軸"
+    },
+    {
+      "id": 408,
+      "max_len": 29,
+      "en": "Scroll of Heal All",
+      "zh": "群體治療卷軸"
+    },
+    {
+      "id": 409,
+      "max_len": 29,
+      "en": "Scroll of Ego Whip",
+      "zh": "自我鞭笞卷軸"
+    },
+    {
+      "id": 410,
+      "max_len": 29,
+      "en": "Bread Rolls",
+      "zh": "麵包捲"
+    },
+    {
+      "id": 411,
+      "max_len": 29,
+      "en": "Golden Apples",
+      "zh": "金蘋果"
+    },
+    {
+      "id": 412,
+      "max_len": 29,
+      "en": "Bunch of Bananas",
+      "zh": "一串香蕉"
+    },
+    {
+      "id": 413,
+      "max_len": 29,
+      "en": "Salted Munkmeat",
+      "zh": "鹽漬蒙克肉"
+    },
+    {
+      "id": 414,
+      "max_len": 29,
+      "en": "Moser's Mojo Tea",
+      "zh": "莫瑟魔力茶"
+    },
+    {
+      "id": 416,
+      "max_len": 29,
+      "en": "Milk of Magmanasia",
+      "zh": "岩漿鎂乳"
+    },
+    {
+      "id": 417,
+      "max_len": 29,
+      "en": "Dungore's Malt Ale",
+      "zh": "鄧戈爾麥芽酒"
+    },
+    {
+      "id": 418,
+      "max_len": 29,
+      "en": "Bottle of Old Jake's",
+      "zh": "老傑克陳釀酒"
+    },
+    {
+      "id": 419,
+      "max_len": 29,
+      "en": "Helm of Insight",
+      "zh": "洞察頭盔"
+    },
+    {
+      "id": 420,
+      "max_len": 29,
+      "en": "Hunter's Cape",
+      "zh": "獵人披風"
+    },
+    {
+      "id": 421,
+      "max_len": 29,
+      "en": "Key of Serenity",
+      "zh": "寧靜之鑰 (Key of Serenity)"
+    },
+    {
+      "id": 422,
+      "max_len": 29,
+      "en": "Fellowship Pass",
+      "zh": "兄弟會通行證 (Fellowship Pass)"
+    },
+    {
+      "id": 423,
+      "max_len": 29,
+      "en": "Ratt Key",
+      "zh": "鼠人鑰匙"
+    },
+    {
+      "id": 424,
+      "max_len": 29,
+      "en": "Zip Gun",
+      "zh": "土製手槍"
+    },
+    {
+      "id": 425,
+      "max_len": 29,
+      "en": "Scroll of Identify",
+      "zh": "鑑定卷軸"
+    },
+    {
+      "id": 426,
+      "max_len": 29,
+      "en": "Book of Traps",
+      "zh": "陷阱法書 (Traps)"
+    },
+    {
+      "id": 427,
+      "max_len": 29,
+      "en": "Poseur's Cap",
+      "zh": "冒牌竊賊帽"
+    },
+    {
+      "id": 428,
+      "max_len": 29,
+      "en": "Scroll of Cure Poison",
+      "zh": "解毒卷軸"
+    },
+    {
+      "id": 429,
+      "max_len": 29,
+      "en": "Resurrection Powder",
+      "zh": "復活之粉"
+    },
+    {
+      "id": 430,
+      "max_len": 29,
+      "en": "Sprite's Dagger",
+      "zh": "小仙子匕首"
+    },
+    {
+      "id": 431,
+      "max_len": 29,
+      "en": "Ring of Felix",
+      "zh": "菲力克斯之戒"
+    },
+    {
+      "id": 432,
+      "max_len": 29,
+      "en": "Earthshaker Bomb",
+      "zh": "震地炸彈"
+    },
+    {
+      "id": 433,
+      "max_len": 29,
+      "en": "Tarnished Brass Key",
+      "zh": "斑駁黃銅鑰匙"
+    },
+    {
+      "id": 434,
+      "max_len": 29,
+      "en": "Blue Marble",
+      "zh": "藍色彈珠"
+    },
+    {
+      "id": 435,
+      "max_len": 29,
+      "en": "Zuzu Petals",
+      "zh": "祖祖花瓣"
+    },
+    {
+      "id": 436,
+      "max_len": 29,
+      "en": "Rotten Meat",
+      "zh": "腐肉"
+    },
+    {
+      "id": 437,
+      "max_len": 29,
+      "en": "Book of Light",
+      "zh": "照明法書 (Light)"
+    },
+    {
+      "id": 438,
+      "max_len": 29,
+      "en": "Book of Lesser Cures",
+      "zh": "輕度治癒法書 (Lesser Cures)"
+    },
+    {
+      "id": 439,
+      "max_len": 29,
+      "en": "Book of Corrosion",
+      "zh": "腐蝕法書 (Corrosion)"
+    },
+    {
+      "id": 440,
+      "max_len": 29,
+      "en": "Book of Healing",
+      "zh": "治療法書 (Healing)"
+    },
+    {
+      "id": 441,
+      "max_len": 29,
+      "en": "Book of Itching",
+      "zh": "搔癢法書 (Itching)"
+    },
+    {
+      "id": 442,
+      "max_len": 29,
+      "en": "Book of Sleep",
+      "zh": "睡眠法書 (Sleep)"
+    },
+    {
+      "id": 443,
+      "max_len": 29,
+      "en": "Book of Stamina",
+      "zh": "耐力法書 (Stamina)"
+    },
+    {
+      "id": 444,
+      "max_len": 29,
+      "en": "Book of Energy",
+      "zh": "能量法書 (Energy)"
+    },
+    {
+      "id": 445,
+      "max_len": 29,
+      "en": "Book of Frost",
+      "zh": "冰霜法書 (Frost)"
+    },
+    {
+      "id": 446,
+      "max_len": 29,
+      "en": "Storage Key",
+      "zh": "儲藏室鑰匙"
+    },
+    {
+      "id": 447,
+      "max_len": 29,
+      "en": "Book of Terror",
+      "zh": "恐懼法書 (Terror)"
+    },
+    {
+      "id": 448,
+      "max_len": 29,
+      "en": "Book of Wounding",
+      "zh": "創傷法書 (Wounding)"
+    },
+    {
+      "id": 449,
+      "max_len": 29,
+      "en": "Book of Holding",
+      "zh": "定身法書 (Holding)"
+    },
+    {
+      "id": 450,
+      "max_len": 29,
+      "en": "Drugged Meat",
+      "zh": "下藥的肉"
+    },
+    {
+      "id": 451,
+      "max_len": 29,
+      "en": "Mystery Potion",
+      "zh": "神秘藥水"
+    },
+    {
+      "id": 452,
+      "max_len": 29,
+      "en": "Covert Flag",
+      "zh": "密探旗幟"
+    },
+    {
+      "id": 453,
+      "max_len": 29,
+      "en": "King's Apartment Key",
+      "zh": "國王寢宮鑰匙"
+    },
+    {
+      "id": 454,
+      "max_len": 29,
+      "en": "Portcullis Key",
+      "zh": "吊閘鑰匙"
+    },
+    {
+      "id": 455,
+      "max_len": 29,
+      "en": "Queen's Key",
+      "zh": "王后鑰匙"
+    },
+    {
+      "id": 456,
+      "max_len": 29,
+      "en": "Constable's Key",
+      "zh": "治安官鑰匙"
+    },
+    {
+      "id": 457,
+      "max_len": 29,
+      "en": "Ornate Metal Rod",
+      "zh": "雕花金屬棒"
+    },
+    {
+      "id": 458,
+      "max_len": 29,
+      "en": "Assassin's Cap",
+      "zh": "刺客之帽"
+    },
+    {
+      "id": 459,
+      "max_len": 29,
+      "en": "Queen's Deposit Slip",
+      "zh": "王后存款單"
+    },
+    {
+      "id": 460,
+      "max_len": 29,
+      "en": "Ragged Deposit Slip",
+      "zh": "破爛存款單"
+    },
+    {
+      "id": 461,
+      "max_len": 29,
+      "en": "Folded Deposit Slip",
+      "zh": "摺疊存款單"
+    },
+    {
+      "id": 462,
+      "max_len": 29,
+      "en": "Smudged Deposit Slip",
+      "zh": "污漬存款單"
+    },
+    {
+      "id": 463,
+      "max_len": 29,
+      "en": "Red Silk Gown",
+      "zh": "紅絲長裙"
+    },
+    {
+      "id": 464,
+      "max_len": 29,
+      "en": "Flamethrower",
+      "zh": "火焰噴射器"
+    },
+    {
+      "id": 465,
+      "max_len": 29,
+      "en": "FlameQuencher Wand",
+      "zh": "滅焰魔杖"
+    },
+    {
+      "id": 466,
+      "max_len": 29,
+      "en": "Burning Spear",
+      "zh": "燃燒長矛"
+    },
+    {
+      "id": 467,
+      "max_len": 29,
+      "en": "Fuel Tank",
+      "zh": "燃料槽"
+    },
+    {
+      "id": 468,
+      "max_len": 29,
+      "en": "Sacred Tome",
+      "zh": "神聖典籍 (Sacred Tome)"
+    },
+    {
+      "id": 469,
+      "max_len": 29,
+      "en": "Bonebasher Staff",
+      "zh": "碎骨法杖"
+    },
+    {
+      "id": 470,
+      "max_len": 29,
+      "en": "Chieftan's Sceptre",
+      "zh": "酋長權杖"
+    },
+    {
+      "id": 471,
+      "max_len": 29,
+      "en": "Dead Frog",
+      "zh": "死青蛙"
+    },
+    {
+      "id": 472,
+      "max_len": 29,
+      "en": "Incense",
+      "zh": "薰香"
+    },
+    {
+      "id": 473,
+      "max_len": 29,
+      "en": "Hunter's Bow",
+      "zh": "獵人之弓"
+    },
+    {
+      "id": 474,
+      "max_len": 29,
+      "en": "Bonecrusher Brew",
+      "zh": "碎骨烈酒"
+    },
+    {
+      "id": 475,
+      "max_len": 29,
+      "en": "Book of Blinding",
+      "zh": "致盲法書 (Blinding)"
+    },
+    {
+      "id": 476,
+      "max_len": 29,
+      "en": "Book of Mind Stab",
+      "zh": "心靈突刺法書 (Mind Stab)"
+    },
+    {
+      "id": 477,
+      "max_len": 29,
+      "en": "Book of Breath",
+      "zh": "吐息法書 (Breath)"
+    },
+    {
+      "id": 478,
+      "max_len": 29,
+      "en": "Book of Enchantment",
+      "zh": "附魔法書 (Enchantment)"
+    },
+    {
+      "id": 479,
+      "max_len": 29,
+      "en": "Book of Angels",
+      "zh": "天使法書 (Angels)"
+    },
+    {
+      "id": 480,
+      "max_len": 29,
+      "en": "Book of Holy Water",
+      "zh": "聖水法書 (Holy Water)"
+    },
+    {
+      "id": 481,
+      "max_len": 29,
+      "en": "Book of Insanity",
+      "zh": "瘋狂法書 (Insanity)"
+    },
+    {
+      "id": 482,
+      "max_len": 29,
+      "en": "Book of Missiles",
+      "zh": "飛彈法書 (Missiles)"
+    },
+    {
+      "id": 483,
+      "max_len": 29,
+      "en": "Book of Razors",
+      "zh": "剃刀法書 (Razors)"
+    },
+    {
+      "id": 484,
+      "max_len": 29,
+      "en": "Book of Sound",
+      "zh": "音波法書 (Sound)"
+    },
+    {
+      "id": 485,
+      "max_len": 29,
+      "en": "Scuba Gear",
+      "zh": "潛水裝備"
+    },
+    {
+      "id": 486,
+      "max_len": 29,
+      "en": "Glumph's Identity Tag",
+      "zh": "葛蘭夫軍籍牌"
+    },
+    {
+      "id": 487,
+      "max_len": 29,
+      "en": "Initiate's Badge",
+      "zh": "見習徽章"
+    },
+    {
+      "id": 488,
+      "max_len": 29,
+      "en": "Renewal Potion",
+      "zh": "再生藥水"
+    },
+    {
+      "id": 489,
+      "max_len": 29,
+      "en": "Instakiller",
+      "zh": "瞬殺者"
+    },
+    {
+      "id": 490,
+      "max_len": 29,
+      "en": "Blue Feather",
+      "zh": "藍色羽毛"
+    },
+    {
+      "id": 491,
+      "max_len": 29,
+      "en": "Tinker's Carryall Bracers",
+      "zh": "巧匠萬用護腕"
+    },
+    {
+      "id": 492,
+      "max_len": 29,
+      "en": "Ring of the Road",
+      "zh": "旅途之戒"
+    },
+    {
+      "id": 493,
+      "max_len": 29,
+      "en": "Aqua Ring",
+      "zh": "碧水之戒"
+    },
+    {
+      "id": 494,
+      "max_len": 29,
+      "en": "Brimstone Ring",
+      "zh": "硫磺之戒"
+    },
+    {
+      "id": 495,
+      "max_len": 29,
+      "en": "Granite Ring",
+      "zh": "花崗岩之戒"
+    },
+    {
+      "id": 496,
+      "max_len": 29,
+      "en": "Ring of Breezes",
+      "zh": "微風之戒"
+    },
+    {
+      "id": 497,
+      "max_len": 29,
+      "en": "Giant Silver Nugget",
+      "zh": "巨型銀塊"
+    },
+    {
+      "id": 498,
+      "max_len": 29,
+      "en": "Piece of Obsidian",
+      "zh": "黑曜石碎片"
+    },
+    {
+      "id": 499,
+      "max_len": 29,
+      "en": "Locket of Reflection",
+      "zh": "反射墜飾"
+    },
+    {
+      "id": 500,
+      "max_len": 29,
+      "en": "Mirror Armor",
+      "zh": "鏡面護甲"
+    },
+    {
+      "id": 501,
+      "max_len": 29,
+      "en": "Ivory Blade",
+      "zh": "象牙之刃"
+    },
+    {
+      "id": 502,
+      "max_len": 29,
+      "en": "Hogar Tusk",
+      "zh": "霍加獸獠牙"
+    },
+    {
+      "id": 503,
+      "max_len": 29,
+      "en": "Piece of Coral",
+      "zh": "珊瑚碎片"
+    },
+    {
+      "id": 504,
+      "max_len": 29,
+      "en": "Vampire Chain",
+      "zh": "吸血鬼鎖鏈"
+    },
+    {
+      "id": 505,
+      "max_len": 29,
+      "en": "Vampire Bat Wing",
+      "zh": "吸血蝙蝠翼"
+    },
+    {
+      "id": 506,
+      "max_len": 29,
+      "en": "Chain",
+      "zh": "鎖鏈"
+    },
+    {
+      "id": 507,
+      "max_len": 29,
+      "en": "Heart of the Sorceress",
+      "zh": "女巫之心"
+    },
+    {
+      "id": 508,
+      "max_len": 29,
+      "en": "Dark Nectar",
+      "zh": "暗黑花蜜"
+    },
+    {
+      "id": 509,
+      "max_len": 29,
+      "en": "Canezou Robe",
+      "zh": "卡內祖長袍"
+    },
+    {
+      "id": 510,
+      "max_len": 29,
+      "en": "Canezou Helm",
+      "zh": "卡內祖頭盔"
+    },
+    {
+      "id": 511,
+      "max_len": 29,
+      "en": "Canezou Dagger",
+      "zh": "卡內祖匕首"
+    },
+    {
+      "id": 512,
+      "max_len": 29,
+      "en": "Demonsting",
+      "zh": "惡魔之刺"
+    },
+    {
+      "id": 513,
+      "max_len": 29,
+      "en": "Demonsbane",
+      "zh": "屠魔之刃"
+    },
+    {
+      "id": 514,
+      "max_len": 29,
+      "en": "Tattered Note",
+      "zh": "破爛紙條"
+    },
+    {
+      "id": 515,
+      "max_len": 29,
+      "en": "Book of Slowness",
+      "zh": "遲緩法書 (Slowness)"
+    },
+    {
+      "id": 516,
+      "max_len": 29,
+      "en": "Book of Booms",
+      "zh": "音爆法書 (Booms)"
+    },
+    {
+      "id": 517,
+      "max_len": 29,
+      "en": "Book of Webs",
+      "zh": "蛛網法書 (Webs)"
+    },
+    {
+      "id": 518,
+      "max_len": 29,
+      "en": "Book of Armorplate",
+      "zh": "護甲板法書 (Armorplate)"
+    },
+    {
+      "id": 519,
+      "max_len": 29,
+      "en": "Book of Chameleons",
+      "zh": "變色龍法書 (Chameleons)"
+    },
+    {
+      "id": 520,
+      "max_len": 29,
+      "en": "Book of Paralysis Cures",
+      "zh": "解麻法書 (Paralysis Cures)"
+    },
+    {
+      "id": 521,
+      "max_len": 29,
+      "en": "Book of Poison Cures",
+      "zh": "解毒法書 (Poison Cures)"
+    },
+    {
+      "id": 522,
+      "max_len": 29,
+      "en": "Book of Fireballs",
+      "zh": "火球法書 (Fireballs)"
+    },
+    {
+      "id": 523,
+      "max_len": 29,
+      "en": "Book of Freezing",
+      "zh": "冰凍法書 (Freezing)"
+    },
+    {
+      "id": 524,
+      "max_len": 29,
+      "en": "Book of Lures",
+      "zh": "誘惑法書 (Lures)"
+    },
+    {
+      "id": 525,
+      "max_len": 29,
+      "en": "Book of Screens",
+      "zh": "護盾法書 (Screens)"
+    },
+    {
+      "id": 526,
+      "max_len": 29,
+      "en": "Book of Mindread",
+      "zh": "讀心法書 (Mindread)"
+    },
+    {
+      "id": 527,
+      "max_len": 29,
+      "en": "Book of Fumes",
+      "zh": "毒煙法書 (Fumes)"
+    },
+    {
+      "id": 528,
+      "max_len": 29,
+      "en": "Book of Burning Thoughts",
+      "zh": "灼念法書 (Burning Thoughts)"
+    },
+    {
+      "id": 529,
+      "max_len": 29,
+      "en": "Book of the Dark Hound",
+      "zh": "暗影獵犬法書 (Dark Hound)"
+    },
+    {
+      "id": 530,
+      "max_len": 29,
+      "en": "Book of Silence",
+      "zh": "沉默法書 (Silence)"
+    },
+    {
+      "id": 531,
+      "max_len": 29,
+      "en": "Book of Rocks",
+      "zh": "落石法書 (Rocks)"
+    },
+    {
+      "id": 532,
+      "max_len": 29,
+      "en": "Book of Acid",
+      "zh": "強酸法書 (Acid)"
+    },
+    {
+      "id": 533,
+      "max_len": 29,
+      "en": "Book of Armormelt",
+      "zh": "融甲法書 (Armormelt)"
+    },
+    {
+      "id": 534,
+      "max_len": 29,
+      "en": "Book of Crushing",
+      "zh": "粉碎法書 (Crushing)"
+    },
+    {
+      "id": 535,
+      "max_len": 29,
+      "en": "Book of Disease Cures",
+      "zh": "祛病法書 (Disease Cures)"
+    },
+    {
+      "id": 536,
+      "max_len": 29,
+      "en": "Book of Ego Whip",
+      "zh": "自我鞭笞法書 (Ego Whip)"
+    },
+    {
+      "id": 537,
+      "max_len": 29,
+      "en": "Book of Elements",
+      "zh": "元素法書 (Elements)"
+    },
+    {
+      "id": 538,
+      "max_len": 29,
+      "en": "Book of Retaliation",
+      "zh": "反擊法書 (Retaliation)"
+    },
+    {
+      "id": 539,
+      "max_len": 29,
+      "en": "Book of Fire",
+      "zh": "烈焰法書 (Fire)"
+    },
+    {
+      "id": 540,
+      "max_len": 29,
+      "en": "Book of Ice",
+      "zh": "寒冰法書 (Ice)"
+    },
+    {
+      "id": 541,
+      "max_len": 29,
+      "en": "Book of Souls",
+      "zh": "靈魂法書 (Souls)"
+    },
+    {
+      "id": 542,
+      "max_len": 29,
+      "en": "Book of Summoning",
+      "zh": "召喚法書 (Summoning)"
+    },
+    {
+      "id": 543,
+      "max_len": 29,
+      "en": "Book of Superman",
+      "zh": "超人法書 (Superman)"
+    },
+    {
+      "id": 544,
+      "max_len": 29,
+      "en": "Book of Fiery Rings",
+      "zh": "火環法書 (Fiery Rings)"
+    },
+    {
+      "id": 545,
+      "max_len": 29,
+      "en": "Book of Whirlwinds",
+      "zh": "旋風法書 (Whirlwinds)"
+    },
+    {
+      "id": 546,
+      "max_len": 29,
+      "en": "Book of Insight",
+      "zh": "洞察法書 (Insight)"
+    },
+    {
+      "id": 547,
+      "max_len": 29,
+      "en": "Book of Statues",
+      "zh": "石化法書 (Statues)"
+    },
+    {
+      "id": 548,
+      "max_len": 29,
+      "en": "Book of Dessication",
+      "zh": "乾涸法書 (Dessication)"
+    },
+    {
+      "id": 549,
+      "max_len": 29,
+      "en": "Book of Freeze All",
+      "zh": "全體冰凍法書 (Freeze All)"
+    },
+    {
+      "id": 550,
+      "max_len": 29,
+      "en": "Book of Heal All",
+      "zh": "全體治療法書 (Heal All)"
+    },
+    {
+      "id": 551,
+      "max_len": 29,
+      "en": "Book of Hexes",
+      "zh": "厄咒法書 (Hexes)"
+    },
+    {
+      "id": 552,
+      "max_len": 29,
+      "en": "Book of Death",
+      "zh": "死亡法書 (Death)"
+    },
+    {
+      "id": 553,
+      "max_len": 29,
+      "en": "Book of Psionic Blast",
+      "zh": "靈能震爆法書 (Psionic Blast)"
+    },
+    {
+      "id": 554,
+      "max_len": 29,
+      "en": "Book of Purification",
+      "zh": "淨化法書 (Purification)"
+    },
+    {
+      "id": 555,
+      "max_len": 29,
+      "en": "Book of Return",
+      "zh": "回歸法書 (Return)"
+    },
+    {
+      "id": 556,
+      "max_len": 29,
+      "en": "Book of Sanity",
+      "zh": "神智法書 (Sanity)"
+    },
+    {
+      "id": 557,
+      "max_len": 29,
+      "en": "Book of Portals",
+      "zh": "傳送門法書 (Portals)"
+    },
+    {
+      "id": 558,
+      "max_len": 29,
+      "en": "Book of Toxic Cloud",
+      "zh": "劇毒雲霧法書 (Toxic Cloud)"
+    },
+    {
+      "id": 559,
+      "max_len": 29,
+      "en": "Rapax Breastplate",
+      "zh": "拉帕克斯胸甲"
+    },
+    {
+      "id": 560,
+      "max_len": 29,
+      "en": "Kunar's Key",
+      "zh": "庫納爾鑰匙"
+    },
+    {
+      "id": 561,
+      "max_len": 29,
+      "en": "Ring of Life",
+      "zh": "生命之戒"
+    },
+    {
+      "id": 562,
+      "max_len": 29,
+      "en": "Staff of Ash",
+      "zh": "灰燼法杖"
+    },
+    {
+      "id": 563,
+      "max_len": 29,
+      "en": "Rift Key",
+      "zh": "裂谷鑰匙"
+    },
+    {
+      "id": 564,
+      "max_len": 29,
+      "en": "Beckoning Stone",
+      "zh": "召喚石 (Beckoning Stone)"
+    },
+    {
+      "id": 565,
+      "max_len": 29,
+      "en": "Piercing Pipes",
+      "zh": "穿耳排笛"
+    },
+    {
+      "id": 566,
+      "max_len": 29,
+      "en": "Wooden Plank",
+      "zh": "木板"
+    },
+    {
+      "id": 567,
+      "max_len": 29,
+      "en": "Sledgehammer",
+      "zh": "長柄大錘"
+    },
+    {
+      "id": 568,
+      "max_len": 29,
+      "en": "Hook and Line",
+      "zh": "釣鉤與釣線"
+    },
+    {
+      "id": 569,
+      "max_len": 29,
+      "en": "Helm of Serenity",
+      "zh": "寧靜頭盔"
+    },
+    {
+      "id": 570,
+      "max_len": 29,
+      "en": "Key to Marten's Tomb",
+      "zh": "馬丁墓穴鑰匙"
+    },
+    {
+      "id": 571,
+      "max_len": 29,
+      "en": "Sea Cave Gate Key",
+      "zh": "海蝕洞大門鑰匙"
+    },
+    {
+      "id": 572,
+      "max_len": 29,
+      "en": "Bag of Items",
+      "zh": "物品袋"
+    },
+    {
+      "id": 573,
+      "max_len": 29,
+      "en": "Bela Powder #trynton",
+      "zh": "貝拉之粉 (Bela Powder)"
+    },
+    {
+      "id": 574,
+      "max_len": 29,
+      "en": "Cape of Stealth",
+      "zh": "潛行披風"
+    },
+    {
+      "id": 575,
+      "max_len": 29,
+      "en": "Skull",
+      "zh": "骷髏頭"
+    },
+    {
+      "id": 576,
+      "max_len": 29,
+      "en": "Shiny Metal Ball",
+      "zh": "閃亮金屬球"
+    },
+    {
+      "id": 577,
+      "max_len": 29,
+      "en": "Damaged Black Box",
+      "zh": "受損黑盒子 (Black Box)"
+    },
+    {
+      "id": 578,
+      "max_len": 29,
+      "en": "Astral Dominae",
+      "zh": "星界主宰 (Astral Dominae)"
+    },
+    {
+      "id": 579,
+      "max_len": 29,
+      "en": "Destinae Dominus",
+      "zh": "命運主宰 (Destinae Dominus)"
+    },
+    {
+      "id": 580,
+      "max_len": 29,
+      "en": "Chaos Moliri",
+      "zh": "混沌造物 (Chaos Moliri)"
+    },
+    {
+      "id": 581,
+      "max_len": 29,
+      "en": "Anna's Keycard",
+      "zh": "安娜的鑰匙卡"
+    },
+    {
+      "id": 582,
+      "max_len": 29,
+      "en": "Antone's Keycard",
+      "zh": "安東的鑰匙卡"
+    },
+    {
+      "id": 583,
+      "max_len": 29,
+      "en": "He'Li's Keycard",
+      "zh": "赫莉的鑰匙卡"
+    },
+    {
+      "id": 584,
+      "max_len": 29,
+      "en": "Snare of Delay",
+      "zh": "遲緩小鼓"
+    },
+    {
+      "id": 585,
+      "max_len": 29,
+      "en": "Soulful Sax",
+      "zh": "深情薩克斯風"
+    },
+    {
+      "id": 586,
+      "max_len": 29,
+      "en": "Viola D'Amore",
+      "zh": "柔音中提琴"
+    },
+    {
+      "id": 587,
+      "max_len": 29,
+      "en": "Bullroarer",
+      "zh": "呼嘯響木"
+    },
+    {
+      "id": 588,
+      "max_len": 29,
+      "en": "Wheel Key",
+      "zh": "轉輪鑰匙"
+    },
+    {
+      "id": 589,
+      "max_len": 29,
+      "en": "Safe Key",
+      "zh": "保險箱鑰匙"
+    },
+    {
+      "id": 590,
+      "max_len": 29,
+      "en": "Horn of Fear",
+      "zh": "恐懼號角"
+    },
+    {
+      "id": 591,
+      "max_len": 29,
+      "en": "Thunder Stick",
+      "zh": "雷鳴杖"
+    },
+    {
+      "id": 592,
+      "max_len": 29,
+      "en": "Wand of Static",
+      "zh": "靜電魔杖"
+    },
+    {
+      "id": 593,
+      "max_len": 29,
+      "en": "Amulet of Static",
+      "zh": "靜電護符"
+    },
+    {
+      "id": 594,
+      "max_len": 29,
+      "en": "Crude Iron Key",
+      "zh": "粗糙鐵鑰匙"
+    },
+    {
+      "id": 595,
+      "max_len": 29,
+      "en": "Black Box",
+      "zh": "黑盒子 (Black Box)"
+    },
+    {
+      "id": 596,
+      "max_len": 29,
+      "en": "Spiked Boots",
+      "zh": "尖刺戰靴"
+    },
+    {
+      "id": 597,
+      "max_len": 29,
+      "en": "Potion of Bless",
+      "zh": "祝福藥水"
+    },
+    {
+      "id": 598,
+      "max_len": 29,
+      "en": "Potion of Guardian Angel",
+      "zh": "守護天使藥水"
+    },
+    {
+      "id": 599,
+      "max_len": 29,
+      "en": "Omnigun Mk 1",
+      "zh": "萬能槍 Mk 1"
+    },
+    {
+      "id": 600,
+      "max_len": 29,
+      "en": "Omnigun Mk 2",
+      "zh": "萬能槍 Mk 2"
+    },
+    {
+      "id": 601,
+      "max_len": 29,
+      "en": "Omnigun Mk 3",
+      "zh": "萬能槍 Mk 3"
+    },
+    {
+      "id": 602,
+      "max_len": 29,
+      "en": "Omnigun Mk 4",
+      "zh": "萬能槍 Mk 4"
+    },
+    {
+      "id": 603,
+      "max_len": 29,
+      "en": "Omnigun Mk 5",
+      "zh": "萬能槍 Mk 5"
+    },
+    {
+      "id": 604,
+      "max_len": 29,
+      "en": "Omnigun Mk 6",
+      "zh": "萬能槍 Mk 6"
+    },
+    {
+      "id": 605,
+      "max_len": 29,
+      "en": "Omnigun Mk 7",
+      "zh": "萬能槍 Mk 7"
+    },
+    {
+      "id": 606,
+      "max_len": 29,
+      "en": "Omnigun Mk 8",
+      "zh": "萬能槍 Mk 8"
+    },
+    {
+      "id": 607,
+      "max_len": 29,
+      "en": "Omnigun Mk 9",
+      "zh": "萬能槍 Mk 9"
+    },
+    {
+      "id": 608,
+      "max_len": 29,
+      "en": "Omnigun Mk 10",
+      "zh": "萬能槍 Mk 10"
+    },
+    {
+      "id": 609,
+      "max_len": 29,
+      "en": "Omnigun Mk 11",
+      "zh": "萬能槍 Mk 11"
+    },
+    {
+      "id": 610,
+      "max_len": 29,
+      "en": "Omnigun Mk 12",
+      "zh": "萬能槍 Mk 12"
+    },
+    {
+      "id": 611,
+      "max_len": 29,
+      "en": "Sanctum Key",
+      "zh": "聖殿鑰匙"
+    },
+    {
+      "id": 612,
+      "max_len": 29,
+      "en": "Astral Dominae (fake)",
+      "zh": "星界主宰(偽) (Astral Dominae)"
+    },
+    {
+      "id": 613,
+      "max_len": 29,
+      "en": "Screg's Key",
+      "zh": "斯克雷格鑰匙"
+    },
+    {
+      "id": 614,
+      "max_len": 29,
+      "en": "Solar Powerpaks",
+      "zh": "太陽能電池組"
+    },
+    {
+      "id": 615,
+      "max_len": 29,
+      "en": "IUF Level 1 Security Pass",
+      "zh": "IUF 1級安全通行證"
+    },
+    {
+      "id": 616,
+      "max_len": 29,
+      "en": "IUF Level 2 Security Pass",
+      "zh": "IUF 2級安全通行證"
+    },
+    {
+      "id": 617,
+      "max_len": 29,
+      "en": "IUF Level 3 Security Pass",
+      "zh": "IUF 3級安全通行證"
+    },
+    {
+      "id": 618,
+      "max_len": 29,
+      "en": "IUF Level 4 Security Pass",
+      "zh": "IUF 4級安全通行證"
+    },
+    {
+      "id": 619,
+      "max_len": 29,
+      "en": "IUF Level 5 Security Pass",
+      "zh": "IUF 5級安全通行證"
+    },
+    {
+      "id": 620,
+      "max_len": 29,
+      "en": "IUF Level 6 Security Pass",
+      "zh": "IUF 6級安全通行證"
+    },
+    {
+      "id": 621,
+      "max_len": 29,
+      "en": "IUF Top Security Pass",
+      "zh": "IUF 最高安全通行證"
+    },
+    {
+      "id": 622,
+      "max_len": 29,
+      "en": "IUF Top Security Pass (fake)",
+      "zh": "IUF 最高安全通行證(偽)"
+    },
+    {
+      "id": 623,
+      "max_len": 29,
+      "en": "T'Rang Arm",
+      "zh": "泰朗斷臂"
+    },
+    {
+      "id": 624,
+      "max_len": 29,
+      "en": "Armory Key",
+      "zh": "軍械庫鑰匙"
+    },
+    {
+      "id": 625,
+      "max_len": 29,
+      "en": "Rockets",
+      "zh": "火箭彈"
+    },
+    {
+      "id": 626,
+      "max_len": 29,
+      "en": "Rocket Launcher",
+      "zh": "火箭發射器"
+    },
+    {
+      "id": 627,
+      "max_len": 29,
+      "en": "Z'Ant Alliance",
+      "zh": "贊特結盟書 (Z'Ant Alliance)"
+    },
+    {
+      "id": 628,
+      "max_len": 29,
+      "en": "Yamir Alliance",
+      "zh": "亞米爾結盟書 (Yamir Alliance)"
+    },
+    {
+      "id": 629,
+      "max_len": 29,
+      "en": "Z'Ant Reciprocal Alliance",
+      "zh": "贊特互惠同盟書"
+    },
+    {
+      "id": 630,
+      "max_len": 29,
+      "en": "Mook Alliance Offer",
+      "zh": "穆克結盟提案"
+    },
+    {
+      "id": 631,
+      "max_len": 29,
+      "en": "Mook Alliance Acceptance",
+      "zh": "穆克結盟承諾書"
+    },
+    {
+      "id": 632,
+      "max_len": 29,
+      "en": "Pulse Pick",
+      "zh": "脈衝解鎖器"
+    },
+    {
+      "id": 633,
+      "max_len": 29,
+      "en": "T'Rang Tracking Device",
+      "zh": "泰朗追蹤器"
+    },
+    {
+      "id": 634,
+      "max_len": 29,
+      "en": "IUF Identity Tags",
+      "zh": "IUF 軍籍牌"
+    },
+    {
+      "id": 635,
+      "max_len": 29,
+      "en": "Marten ID Tag",
+      "zh": "馬丁識別牌 (Marten ID Tag)"
+    },
+    {
+      "id": 636,
+      "max_len": 29,
+      "en": "Diamond",
+      "zh": "鑽石"
+    },
+    {
+      "id": 637,
+      "max_len": 29,
+      "en": "Rattus Note",
+      "zh": "鼠人勒索字條"
+    },
+    {
+      "id": 638,
+      "max_len": 29,
+      "en": "Venom Crab Shell",
+      "zh": "毒蟹甲殼"
+    },
+    {
+      "id": 639,
+      "max_len": 29,
+      "en": "Spider Silk",
+      "zh": "蜘蛛絲"
+    },
+    {
+      "id": 640,
+      "max_len": 29,
+      "en": "Steelhide Skin",
+      "zh": "鋼皮獸皮革"
+    },
+    {
+      "id": 641,
+      "max_len": 29,
+      "en": "Venom Sac",
+      "zh": "毒囊"
+    },
+    {
+      "id": 642,
+      "max_len": 29,
+      "en": "Iron Weed Thorns",
+      "zh": "鐵草荊棘"
+    },
+    {
+      "id": 643,
+      "max_len": 29,
+      "en": "Wasp Wings",
+      "zh": "毒蜂翅膀"
+    },
+    {
+      "id": 644,
+      "max_len": 29,
+      "en": "Plumed Serpent Feather",
+      "zh": "羽蛇羽毛"
+    },
+    {
+      "id": 645,
+      "max_len": 29,
+      "en": "Piercer Modai Claw",
+      "zh": "穿刺莫代爪"
+    },
+    {
+      "id": 646,
+      "max_len": 29,
+      "en": "Cleaver",
+      "zh": "重型斬刀"
+    },
+    {
+      "id": 647,
+      "max_len": 29,
+      "en": "Spirit Staff",
+      "zh": "靈魂法杖"
+    },
+    {
+      "id": 648,
+      "max_len": 29,
+      "en": "Ebon Gem",
+      "zh": "黑檀寶石"
+    },
+    {
+      "id": 649,
+      "max_len": 29,
+      "en": "Mummy Dust",
+      "zh": "木乃伊塵土"
+    },
+    {
+      "id": 650,
+      "max_len": 29,
+      "en": "Zynaryx Plate",
+      "zh": "辛納里克斯板甲"
+    },
+    {
+      "id": 651,
+      "max_len": 29,
+      "en": "Steelhide Breastplate",
+      "zh": "鋼皮胸甲"
+    },
+    {
+      "id": 652,
+      "max_len": 29,
+      "en": "Featherweight Armor",
+      "zh": "羽輕護甲"
+    },
+    {
+      "id": 653,
+      "max_len": 29,
+      "en": "Beastslayer",
+      "zh": "屠獸者"
+    },
+    {
+      "id": 654,
+      "max_len": 29,
+      "en": "Ebon Staff",
+      "zh": "黑檀法杖"
+    },
+    {
+      "id": 655,
+      "max_len": 29,
+      "en": "Giant Picus Egg",
+      "zh": "巨型皮庫斯鳥蛋"
+    },
+    {
+      "id": 656,
+      "max_len": 29,
+      "en": "Umpani Flag",
+      "zh": "安帕尼旗幟"
+    },
+    {
+      "id": 657,
+      "max_len": 29,
+      "en": "Stone Idol",
+      "zh": "石製神像"
+    },
+    {
+      "id": 658,
+      "max_len": 29,
+      "en": "Head of Raven Rapax",
+      "zh": "渡鴉拉帕克斯首級"
+    },
+    {
+      "id": 659,
+      "max_len": 29,
+      "en": "Rousing Drums",
+      "zh": "激勵戰鼓"
+    },
+    {
+      "id": 660,
+      "max_len": 29,
+      "en": "Bloodlust",
+      "zh": "嗜血劍 (Bloodlust)"
+    },
+    {
+      "id": 661,
+      "max_len": 29,
+      "en": "Necklace of Endurance",
+      "zh": "耐力項鍊"
+    },
+    {
+      "id": 662,
+      "max_len": 29,
+      "en": "Djinn Eye",
+      "zh": "巨靈之眼"
+    },
+    {
+      "id": 663,
+      "max_len": 29,
+      "en": "Stun Mace",
+      "zh": "震暈釘錘"
+    },
+    {
+      "id": 664,
+      "max_len": 29,
+      "en": "Mesh Leggings",
+      "zh": "網甲護腿"
+    },
+    {
+      "id": 665,
+      "max_len": 29,
+      "en": "Disruptor Mace",
+      "zh": "瓦解釘錘"
+    },
+    {
+      "id": 666,
+      "max_len": 29,
+      "en": "Diamond Epee",
+      "zh": "鑽石銳劍"
+    },
+    {
+      "id": 667,
+      "max_len": 29,
+      "en": "Oilskin Cloak",
+      "zh": "油布斗篷"
+    },
+    {
+      "id": 668,
+      "max_len": 29,
+      "en": "Ring of Protection",
+      "zh": "防護之戒"
+    },
+    {
+      "id": 669,
+      "max_len": 29,
+      "en": "Ale",
+      "zh": "麥酒"
+    },
+    {
+      "id": 670,
+      "max_len": 29,
+      "en": "Giant Frog's Leg",
+      "zh": "巨蛙腿"
+    },
+    {
+      "id": 671,
+      "max_len": 29,
+      "en": "NAS-81",
+      "zh": "NAS-81 修復機油"
+    },
+    {
+      "id": 672,
+      "max_len": 29,
+      "en": "T'Rang-Mook Letter",
+      "zh": "泰朗—穆克密函"
+    },
+    {
+      "id": 673,
+      "max_len": 29,
+      "en": "Hatchet",
+      "zh": "手斧"
+    },
+    {
+      "id": 674,
+      "max_len": 29,
+      "en": "Plague Axe",
+      "zh": "瘟疫之斧"
+    },
+    {
+      "id": 675,
+      "max_len": 29,
+      "en": "The Ripper",
+      "zh": "開膛手"
+    },
+    {
+      "id": 676,
+      "max_len": 29,
+      "en": "Doublestrike Dagger",
+      "zh": "連擊匕首"
+    },
+    {
+      "id": 677,
+      "max_len": 29,
+      "en": "Hand Axe",
+      "zh": "單手斧"
+    },
+    {
+      "id": 678,
+      "max_len": 29,
+      "en": "Woodsman's Axe",
+      "zh": "伐木斧"
+    },
+    {
+      "id": 679,
+      "max_len": 29,
+      "en": "Dragonhide Cloak",
+      "zh": "龍皮斗篷"
+    },
+    {
+      "id": 680,
+      "max_len": 29,
+      "en": "Doubleshot Crossbow",
+      "zh": "雙發十字弩"
+    },
+    {
+      "id": 681,
+      "max_len": 29,
+      "en": "Shillelah",
+      "zh": "橡木棍"
+    },
+    {
+      "id": 682,
+      "max_len": 29,
+      "en": "Duct Tape",
+      "zh": "萬用膠帶"
+    },
+    {
+      "id": 683,
+      "max_len": 29,
+      "en": "Lightning Rod",
+      "zh": "避雷針"
+    },
+    {
+      "id": 684,
+      "max_len": 29,
+      "en": "Jack in the Box",
+      "zh": "驚喜彈跳盒"
+    },
+    {
+      "id": 685,
+      "max_len": 29,
+      "en": "Searchlight",
+      "zh": "探照燈"
+    },
+    {
+      "id": 686,
+      "max_len": 29,
+      "en": "Holograph Projector",
+      "zh": "全像投影儀"
+    },
+    {
+      "id": 687,
+      "max_len": 29,
+      "en": "Noisemaker",
+      "zh": "噪音製造器"
+    },
+    {
+      "id": 688,
+      "max_len": 29,
+      "en": "Watchdog Alarm",
+      "zh": "看門狗警報器"
+    },
+    {
+      "id": 689,
+      "max_len": 29,
+      "en": "Lava Lamp",
+      "zh": "熔岩燈"
+    },
+    {
+      "id": 690,
+      "max_len": 29,
+      "en": "Forcefield Generator",
+      "zh": "力場產生器"
+    },
+    {
+      "id": 691,
+      "max_len": 29,
+      "en": "X-Ray Scanner",
+      "zh": "X光掃描儀"
+    },
+    {
+      "id": 692,
+      "max_len": 29,
+      "en": "Invigorator Belt",
+      "zh": "活力腰帶"
+    },
+    {
+      "id": 693,
+      "max_len": 29,
+      "en": "Magic Mirror",
+      "zh": "魔鏡"
+    },
+    {
+      "id": 694,
+      "max_len": 29,
+      "en": "VapoRizer",
+      "zh": "蒸發射線儀"
+    },
+    {
+      "id": 695,
+      "max_len": 29,
+      "en": "Demon in the Box",
+      "zh": "盒中惡魔"
+    },
+    {
+      "id": 696,
+      "max_len": 29,
+      "en": "Regenerating Stone",
+      "zh": "再生魔石"
+    },
+    {
+      "id": 697,
+      "max_len": 29,
+      "en": "Microwave Ray",
+      "zh": "微波射線槍"
+    },
+    {
+      "id": 698,
+      "max_len": 29,
+      "en": "Strobe Light",
+      "zh": "頻閃燈"
+    },
+    {
+      "id": 699,
+      "max_len": 29,
+      "en": "Electroshocker",
+      "zh": "電擊器"
+    },
+    {
+      "id": 700,
+      "max_len": 29,
+      "en": "Water Cannon",
+      "zh": "高壓水砲"
+    },
+    {
+      "id": 701,
+      "max_len": 29,
+      "en": "NegatAir",
+      "zh": "負壓真空器"
+    },
+    {
+      "id": 702,
+      "max_len": 29,
+      "en": "Jackhammer",
+      "zh": "氣動鑿岩機"
+    },
+    {
+      "id": 703,
+      "max_len": 29,
+      "en": "Hinged Box",
+      "zh": "鉸鏈盒"
+    },
+    {
+      "id": 704,
+      "max_len": 29,
+      "en": "Doll",
+      "zh": "人偶"
+    },
+    {
+      "id": 705,
+      "max_len": 29,
+      "en": "Magnifying Glass",
+      "zh": "放大鏡"
+    },
+    {
+      "id": 706,
+      "max_len": 29,
+      "en": "Large Prism",
+      "zh": "大型稜鏡"
+    },
+    {
+      "id": 707,
+      "max_len": 29,
+      "en": "Laser Pointer",
+      "zh": "雷射筆"
+    },
+    {
+      "id": 708,
+      "max_len": 29,
+      "en": "Gunpowder",
+      "zh": "火藥"
+    },
+    {
+      "id": 709,
+      "max_len": 29,
+      "en": "Port-O-Potty",
+      "zh": "行動馬桶"
+    },
+    {
+      "id": 710,
+      "max_len": 29,
+      "en": "Electric Eye",
+      "zh": "電眼感應器"
+    },
+    {
+      "id": 711,
+      "max_len": 29,
+      "en": "Loudspeaker",
+      "zh": "擴音器"
+    },
+    {
+      "id": 712,
+      "max_len": 29,
+      "en": "Glowing Goo",
+      "zh": "發光黏液"
+    },
+    {
+      "id": 713,
+      "max_len": 29,
+      "en": "Orange Goo",
+      "zh": "橘色黏液"
+    },
+    {
+      "id": 714,
+      "max_len": 29,
+      "en": "Voltage Amplifier",
+      "zh": "電壓放大器"
+    },
+    {
+      "id": 715,
+      "max_len": 29,
+      "en": "Giant Magnet",
+      "zh": "巨大磁鐵"
+    },
+    {
+      "id": 716,
+      "max_len": 29,
+      "en": "Porthole",
+      "zh": "舷窗"
+    },
+    {
+      "id": 717,
+      "max_len": 29,
+      "en": "Pot with Hinge",
+      "zh": "鉸鏈壺"
+    },
+    {
+      "id": 718,
+      "max_len": 29,
+      "en": "X-ray Chip",
+      "zh": "X光晶片"
+    },
+    {
+      "id": 719,
+      "max_len": 29,
+      "en": "Scanner",
+      "zh": "掃描儀"
+    },
+    {
+      "id": 720,
+      "max_len": 29,
+      "en": "Empty Bottle",
+      "zh": "空瓶"
+    },
+    {
+      "id": 721,
+      "max_len": 29,
+      "en": "Electrodes",
+      "zh": "電極"
+    },
+    {
+      "id": 722,
+      "max_len": 29,
+      "en": "Magic Polish",
+      "zh": "魔法拋光劑"
+    },
+    {
+      "id": 723,
+      "max_len": 29,
+      "en": "Shiny Chrome Plate",
+      "zh": "閃亮鍍鉻板"
+    },
+    {
+      "id": 724,
+      "max_len": 29,
+      "en": "Demon Doll",
+      "zh": "惡魔人偶"
+    },
+    {
+      "id": 725,
+      "max_len": 29,
+      "en": "Lazurite Stone",
+      "zh": "青金石"
+    },
+    {
+      "id": 726,
+      "max_len": 29,
+      "en": "Ale",
+      "zh": "麥酒"
+    },
+    {
+      "id": 727,
+      "max_len": 29,
+      "en": "Microwave Chip",
+      "zh": "微波晶片"
+    },
+    {
+      "id": 728,
+      "max_len": 29,
+      "en": "Broken Blaster",
+      "zh": "損壞的爆能槍"
+    },
+    {
+      "id": 729,
+      "max_len": 29,
+      "en": "Electric Lamp",
+      "zh": "電燈"
+    },
+    {
+      "id": 730,
+      "max_len": 29,
+      "en": "Oscillator",
+      "zh": "振盪器"
+    },
+    {
+      "id": 731,
+      "max_len": 29,
+      "en": "High Voltage Transformer",
+      "zh": "高壓變壓器"
+    },
+    {
+      "id": 732,
+      "max_len": 29,
+      "en": "Hose",
+      "zh": "軟管"
+    },
+    {
+      "id": 733,
+      "max_len": 29,
+      "en": "Bellows",
+      "zh": "風箱"
+    },
+    {
+      "id": 734,
+      "max_len": 29,
+      "en": "Vacuum Pump",
+      "zh": "真空幫浦"
+    },
+    {
+      "id": 735,
+      "max_len": 29,
+      "en": "Long Metal Tube",
+      "zh": "長金屬管"
+    },
+    {
+      "id": 736,
+      "max_len": 29,
+      "en": "Chisel",
+      "zh": "鑿子"
+    },
+    {
+      "id": 737,
+      "max_len": 29,
+      "en": "Pendulum",
+      "zh": "鐘擺"
+    },
+    {
+      "id": 738,
+      "max_len": 29,
+      "en": "PTorch",
+      "zh": "便攜噴燈"
+    },
+    {
+      "id": 739,
+      "max_len": 29,
+      "en": "Tripleshot Crossbow",
+      "zh": "三連發十字弩"
+    },
+    {
+      "id": 740,
+      "max_len": 29,
+      "en": "Metal Belt",
+      "zh": "金屬腰帶"
+    },
+    {
+      "id": 741,
+      "max_len": 29,
+      "en": "Ale",
+      "zh": "麥酒"
+    },
+    {
+      "id": 742,
+      "max_len": 29,
+      "en": "Ale",
+      "zh": "麥酒"
+    },
+    {
+      "id": 743,
+      "max_len": 29,
+      "en": "Doubleman Draught",
+      "zh": "雙倍豪傑藥劑"
+    },
+    {
+      "id": 744,
+      "max_len": 29,
+      "en": "Tincture of Shadows",
+      "zh": "暗影酊劑"
+    },
+    {
+      "id": 745,
+      "max_len": 29,
+      "en": "Red and Yellow Wires",
+      "zh": "紅黃電線"
+    },
+    {
+      "id": 746,
+      "max_len": 29,
+      "en": "Eau D'Rapax Perfume",
+      "zh": "拉帕克斯之水香水"
+    },
+    {
+      "id": 747,
+      "max_len": 29,
+      "en": "Blue Flower",
+      "zh": "藍色花朵"
+    },
+    {
+      "id": 748,
+      "max_len": 29,
+      "en": "Stinger",
+      "zh": "毒刺"
+    },
+    {
+      "id": 749,
+      "max_len": 29,
+      "en": "Stinger",
+      "zh": "毒刺"
+    },
+    {
+      "id": 750,
+      "max_len": 29,
+      "en": "Paper reading \"7--\"",
+      "zh": "寫著「7--」的紙條"
+    },
+    {
+      "id": 751,
+      "max_len": 29,
+      "en": "Paper reading \"-4-\"",
+      "zh": "寫著「-4-」的紙條"
+    },
+    {
+      "id": 752,
+      "max_len": 29,
+      "en": "Paper reading \"--0\"",
+      "zh": "寫著「--0」的紙條"
+    },
+    {
+      "id": 753,
+      "max_len": 29,
+      "en": "Mindblast Rod",
+      "zh": "心靈震爆魔棒"
+    },
+    {
+      "id": 754,
+      "max_len": 29,
+      "en": "Brilliant Helm",
+      "zh": "璀璨頭盔"
+    },
+    {
+      "id": 755,
+      "max_len": 29,
+      "en": "Blarneystone Amulet",
+      "zh": "巧舌石護符"
+    },
+    {
+      "id": 756,
+      "max_len": 29,
+      "en": "Zoo Shed Key",
+      "zh": "動物園棚舍鑰匙"
+    },
+    {
+      "id": 757,
+      "max_len": 29,
+      "en": "Pickled Trynnie",
+      "zh": "醃漬特林尼"
+    },
+    {
+      "id": 758,
+      "max_len": 29,
+      "en": "Rapax Mageblade",
+      "zh": "拉帕克斯魔劍"
+    },
+    {
+      "id": 759,
+      "max_len": 29,
+      "en": "Doll's Armor (L)",
+      "zh": "人偶護甲(下)"
+    },
+    {
+      "id": 760,
+      "max_len": 29,
+      "en": "Doll's Gloves",
+      "zh": "人偶手套"
+    },
+    {
+      "id": 761,
+      "max_len": 29,
+      "en": "King's Cave Key",
+      "zh": "國王洞窟鑰匙"
+    },
+    {
+      "id": 762,
+      "max_len": 29,
+      "en": "Doom Darts",
+      "zh": "末日飛鏢"
+    },
+    {
+      "id": 763,
+      "max_len": 29,
+      "en": "Boomerang Shuriken",
+      "zh": "迴力手裡劍"
+    },
+    {
+      "id": 764,
+      "max_len": 29,
+      "en": "Throwing Stiletto",
+      "zh": "投擲短劍"
+    },
+    {
+      "id": 765,
+      "max_len": 29,
+      "en": "Bundle of Fear Bolts",
+      "zh": "一束恐懼弩箭"
+    },
+    {
+      "id": 766,
+      "max_len": 29,
+      "en": "Bundle of Precision Arrows",
+      "zh": "一束精準箭矢"
+    },
+    {
+      "id": 767,
+      "max_len": 29,
+      "en": "Doubleshot Sling",
+      "zh": "雙發投石索"
+    },
+    {
+      "id": 768,
+      "max_len": 29,
+      "en": "Flail",
+      "zh": "連枷"
+    },
+    {
+      "id": 769,
+      "max_len": 29,
+      "en": "Short Sword",
+      "zh": "短劍"
+    },
+    {
+      "id": 770,
+      "max_len": 29,
+      "en": "Flame Staff",
+      "zh": "烈焰法杖"
+    },
+    {
+      "id": 771,
+      "max_len": 29,
+      "en": "Strong Bow",
+      "zh": "強弓"
+    },
+    {
+      "id": 772,
+      "max_len": 29,
+      "en": "The Mauler",
+      "zh": "粉碎者 (The Mauler)"
+    },
+    {
+      "id": 773,
+      "max_len": 29,
+      "en": "Ariel's Slippers",
+      "zh": "艾莉兒便鞋"
+    },
+    {
+      "id": 774,
+      "max_len": 29,
+      "en": "Mercucio's Blade",
+      "zh": "莫庫西歐之刃"
+    },
+    {
+      "id": 775,
+      "max_len": 29,
+      "en": "Puck's Cap",
+      "zh": "帕克之帽"
+    },
+    {
+      "id": 776,
+      "max_len": 29,
+      "en": "Prospero's Cloak",
+      "zh": "普洛斯佩羅斗篷"
+    },
+    {
+      "id": 777,
+      "max_len": 29,
+      "en": "Ring of Beasts",
+      "zh": "野獸之戒"
+    },
+    {
+      "id": 778,
+      "max_len": 29,
+      "en": "Giant's Sword",
+      "zh": "巨人之劍"
+    },
+    {
+      "id": 779,
+      "max_len": 29,
+      "en": "Trynnie Breastplate",
+      "zh": "特林尼胸甲"
+    },
+    {
+      "id": 780,
+      "max_len": 29,
+      "en": "Serpent's Tooth",
+      "zh": "毒蛇之牙"
+    },
+    {
+      "id": 781,
+      "max_len": 29,
+      "en": "Fey Ring",
+      "zh": "仙靈之戒"
+    },
+    {
+      "id": 782,
+      "max_len": 29,
+      "en": "Geomancer's Ring",
+      "zh": "大地法師之戒"
+    },
+    {
+      "id": 783,
+      "max_len": 29,
+      "en": "Aeromancer's Ring",
+      "zh": "御風法師之戒"
+    },
+    {
+      "id": 784,
+      "max_len": 29,
+      "en": "Pyromancer's Ring",
+      "zh": "烈焰法師之戒"
+    },
+    {
+      "id": 785,
+      "max_len": 29,
+      "en": "Hydromancer's Ring",
+      "zh": "控水法師之戒"
+    },
+    {
+      "id": 786,
+      "max_len": 29,
+      "en": "Enchanted Katana",
+      "zh": "附魔武士刀"
+    },
+    {
+      "id": 787,
+      "max_len": 29,
+      "en": "Gold Nuggets",
+      "zh": "金塊"
+    },
+    {
+      "id": 788,
+      "max_len": 29,
+      "en": "Ring of Regeneration",
+      "zh": "再生之戒"
+    },
+    {
+      "id": 789,
+      "max_len": 29,
+      "en": "Rainbow Shield",
+      "zh": "彩虹之盾"
+    },
+    {
+      "id": 790,
+      "max_len": 29,
+      "en": "Lithe Buckler",
+      "zh": "靈巧圓盾"
+    },
+    {
+      "id": 791,
+      "max_len": 29,
+      "en": "Shield of Sacrifice",
+      "zh": "犧牲之盾"
+    },
+    {
+      "id": 792,
+      "max_len": 29,
+      "en": "Philosopher's Shield",
+      "zh": "賢者之盾"
+    },
+    {
+      "id": 793,
+      "max_len": 29,
+      "en": "Thieves Buckler",
+      "zh": "盜賊圓盾"
+    },
+    {
+      "id": 794,
+      "max_len": 29,
+      "en": "Greenwood Bow",
+      "zh": "綠木長弓"
+    },
+    {
+      "id": 795,
+      "max_len": 29,
+      "en": "Enchanted Longsword",
+      "zh": "附魔長劍"
+    },
+    {
+      "id": 796,
+      "max_len": 29,
+      "en": "Enchanted Mace",
+      "zh": "附魔釘錘"
+    },
+    {
+      "id": 797,
+      "max_len": 29,
+      "en": "Gleaming Sword",
+      "zh": "閃耀之劍"
+    },
+    {
+      "id": 798,
+      "max_len": 29,
+      "en": "Cutlass of the Damned",
+      "zh": "詛咒彎刀"
+    },
+    {
+      "id": 799,
+      "max_len": 29,
+      "en": "Granite Shield",
+      "zh": "花崗岩盾"
+    },
+    {
+      "id": 800,
+      "max_len": 29,
+      "en": "Brimstone Shield",
+      "zh": "硫磺之盾"
+    },
+    {
+      "id": 801,
+      "max_len": 29,
+      "en": "Aqua Shield",
+      "zh": "碧水之盾"
+    },
+    {
+      "id": 802,
+      "max_len": 29,
+      "en": "Shield of Winds",
+      "zh": "疾風之盾"
+    },
+    {
+      "id": 803,
+      "max_len": 29,
+      "en": "Spiked Spear",
+      "zh": "尖刺長矛"
+    },
+    {
+      "id": 804,
+      "max_len": 29,
+      "en": "Crab Cakes",
+      "zh": "蟹肉餅"
+    },
+    {
+      "id": 805,
+      "max_len": 29,
+      "en": "Cloak of Many Colors",
+      "zh": "七彩斗篷"
+    },
+    {
+      "id": 806,
+      "max_len": 29,
+      "en": "Golden Breastplate",
+      "zh": "黃金胸甲"
+    },
+    {
+      "id": 807,
+      "max_len": 29,
+      "en": "Winged Boots",
+      "zh": "飛翼之靴"
+    },
+    {
+      "id": 808,
+      "max_len": 29,
+      "en": "Snakeskin Boots",
+      "zh": "蛇皮靴"
+    },
+    {
+      "id": 809,
+      "max_len": 29,
+      "en": "Infinity Helm",
+      "zh": "無限頭盔"
+    },
+    {
+      "id": 810,
+      "max_len": 29,
+      "en": "Platinum Greaves",
+      "zh": "白金護脛"
+    },
+    {
+      "id": 811,
+      "max_len": 29,
+      "en": "Robes of Rejuvenation",
+      "zh": "回春長袍"
+    },
+    {
+      "id": 812,
+      "max_len": 29,
+      "en": "Ring of Power",
+      "zh": "威能之戒"
+    },
+    {
+      "id": 813,
+      "max_len": 29,
+      "en": "Stockade Key",
+      "zh": "禁閉室鑰匙"
+    },
+    {
+      "id": 814,
+      "max_len": 29,
+      "en": "Eagle Eye Bow",
+      "zh": "鷹眼長弓"
+    },
+    {
+      "id": 815,
+      "max_len": 29,
+      "en": "Dread Spear",
+      "zh": "恐懼長矛"
+    },
+    {
+      "id": 816,
+      "max_len": 29,
+      "en": "Caliban's Cuirass",
+      "zh": "卡利班胸甲"
+    },
+    {
+      "id": 817,
+      "max_len": 29,
+      "en": "Oberon's Greaves",
+      "zh": "奧伯龍護脛"
+    },
+    {
+      "id": 818,
+      "max_len": 29,
+      "en": "Amulet of Nebdar",
+      "zh": "內布達護符"
+    }
+  ]
+}

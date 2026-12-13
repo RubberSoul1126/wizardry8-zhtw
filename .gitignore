@@ -1,0 +1,27 @@
+# Retail game files (never commit copyrighted assets)
+game/
+
+# Cloned reference repositories
+ref/
+
+# Optional third-party font binaries
+assets/
+
+# Build & release outputs
+build/
+dist/
+*.obj
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.dll
+*.log
+
+# Python & editor artifacts
+__pycache__/
+*.pyc
+.venv/
+.vscode/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,4577 @@
+{
+  "total": 1143,
+  "entries": [
+    {
+      "en": "*Light* *Shield*",
+      "zh": "*光盾*"
+    },
+    {
+      "en": "*Light* *Sword*",
+      "zh": "*光劍*"
+    },
+    {
+      "en": "[No Keywords]",
+      "zh": "[無關鍵字]"
+    },
+    {
+      "en": "Acid Bomb",
+      "zh": "強酸炸彈"
+    },
+    {
+      "en": "Aeromancer's Ring",
+      "zh": "御風法師之戒"
+    },
+    {
+      "en": "Al-Adryian",
+      "zh": "阿爾阿德里安"
+    },
+    {
+      "en": "Al-Asaiz",
+      "zh": "阿爾阿賽茲"
+    },
+    {
+      "en": "Al-Child",
+      "zh": "阿爾之子"
+    },
+    {
+      "en": "Al-Lure",
+      "zh": "阿爾魯爾"
+    },
+    {
+      "en": "Al-Madeus",
+      "zh": "阿爾馬德烏斯"
+    },
+    {
+      "en": "Al-Sedexus",
+      "zh": "阿爾塞德克薩斯"
+    },
+    {
+      "en": "Ale",
+      "zh": "麥酒"
+    },
+    {
+      "en": "Aletheides",
+      "zh": "阿勒泰德斯"
+    },
+    {
+      "en": "Alliance",
+      "zh": "結盟"
+    },
+    {
+      "en": "Amit",
+      "zh": "阿米特"
+    },
+    {
+      "en": "Amulet of Airs",
+      "zh": "風系護身符"
+    },
+    {
+      "en": "Amulet of Asphyxiate",
+      "zh": "窒息護身符"
+    },
+    {
+      "en": "Amulet of Healing",
+      "zh": "治療護身符"
+    },
+    {
+      "en": "Amulet of Life",
+      "zh": "生命護身符"
+    },
+    {
+      "en": "Amulet of Nebdar",
+      "zh": "內布達護符"
+    },
+    {
+      "en": "Amulet of Rainbows",
+      "zh": "彩虹護身符"
+    },
+    {
+      "en": "Amulet of Spiders",
+      "zh": "蜘蛛護身符"
+    },
+    {
+      "en": "Amulet of Static",
+      "zh": "靜電護符"
+    },
+    {
+      "en": "Amulet of Stillness",
+      "zh": "靜止護身符"
+    },
+    {
+      "en": "Amulet Pro Magic",
+      "zh": "抗魔護身符"
+    },
+    {
+      "en": "Angel's Tongue",
+      "zh": "天使之舌"
+    },
+    {
+      "en": "Ankh of Death",
+      "zh": "死亡安卡"
+    },
+    {
+      "en": "Ankh of Dexterity",
+      "zh": "敏捷安卡"
+    },
+    {
+      "en": "Ankh of Healing",
+      "zh": "治療安卡"
+    },
+    {
+      "en": "Ankh of Life",
+      "zh": "生命安卡"
+    },
+    {
+      "en": "Ankh of Might",
+      "zh": "力量安卡"
+    },
+    {
+      "en": "Ankh of Sanctity",
+      "zh": "神聖安卡"
+    },
+    {
+      "en": "Ankh of Speed",
+      "zh": "速度安卡"
+    },
+    {
+      "en": "Ankh of Youth",
+      "zh": "青春安卡"
+    },
+    {
+      "en": "Anna",
+      "zh": "安娜"
+    },
+    {
+      "en": "Anna's Keycard",
+      "zh": "安娜的鑰匙卡"
+    },
+    {
+      "en": "Anointed Cloak",
+      "zh": "聖油斗篷"
+    },
+    {
+      "en": "Anointed Flail",
+      "zh": "聖油連枷"
+    },
+    {
+      "en": "Anselm",
+      "zh": "安瑟姆"
+    },
+    {
+      "en": "Antone",
+      "zh": "安東尼"
+    },
+    {
+      "en": "Antone's Keycard",
+      "zh": "安東的鑰匙卡"
+    },
+    {
+      "en": "Aqua Ring",
+      "zh": "碧水之戒"
+    },
+    {
+      "en": "Aqua Shield",
+      "zh": "碧水之盾"
+    },
+    {
+      "en": "Ariel's Slippers",
+      "zh": "艾莉兒便鞋"
+    },
+    {
+      "en": "Armet",
+      "zh": "全罩頭盔"
+    },
+    {
+      "en": "Armika Harassment",
+      "zh": "亞尼卡巡邏兵"
+    },
+    {
+      "en": "Armor",
+      "zh": "護甲"
+    },
+    {
+      "en": "Armory Key",
+      "zh": "軍械庫鑰匙"
+    },
+    {
+      "en": "Arnika",
+      "zh": "亞尼卡"
+    },
+    {
+      "en": "Arnika Bank Guard",
+      "zh": "亞尼卡銀行守衛"
+    },
+    {
+      "en": "Arnika Fellow",
+      "zh": "亞尼卡居民"
+    },
+    {
+      "en": "Arnika Guard",
+      "zh": "亞尼卡守衛"
+    },
+    {
+      "en": "Arnika Patrol",
+      "zh": "亞尼卡巡邏隊"
+    },
+    {
+      "en": "Arnika Road",
+      "zh": "亞尼卡大道"
+    },
+    {
+      "en": "Aromatic Salts",
+      "zh": "芳香鹽"
+    },
+    {
+      "en": "Arresting Aria",
+      "zh": "定身詠嘆調"
+    },
+    {
+      "en": "Artifact",
+      "zh": "神器"
+    },
+    {
+      "en": "Artifacts",
+      "zh": "神器"
+    },
+    {
+      "en": "Ascension",
+      "zh": "飛昇"
+    },
+    {
+      "en": "Ascension Peak",
+      "zh": "飛昇峰"
+    },
+    {
+      "en": "Assassin's Cap",
+      "zh": "刺客之帽"
+    },
+    {
+      "en": "Astral Dominae",
+      "zh": "星界主宰"
+    },
+    {
+      "en": "Astral Dominae (fake)",
+      "zh": "星界主宰(偽)"
+    },
+    {
+      "en": "Awl Pike",
+      "zh": "錐頭長槍"
+    },
+    {
+      "en": "Axe of Many Runes",
+      "zh": "多符文戰斧"
+    },
+    {
+      "en": "Background",
+      "zh": "身世背景"
+    },
+    {
+      "en": "Bag of Death",
+      "zh": "死亡之袋"
+    },
+    {
+      "en": "Bag of Items",
+      "zh": "物品袋"
+    },
+    {
+      "en": "Balbrak",
+      "zh": "巴布拉克"
+    },
+    {
+      "en": "Bank",
+      "zh": "銀行"
+    },
+    {
+      "en": "Banshee's Howl",
+      "zh": "女妖哀號"
+    },
+    {
+      "en": "Barlone",
+      "zh": "巴隆"
+    },
+    {
+      "en": "Bascinet",
+      "zh": "輕鐵盔"
+    },
+    {
+      "en": "Bascinet & Camail",
+      "zh": "護頸輕鐵盔"
+    },
+    {
+      "en": "Baselard",
+      "zh": "巴塞拉德短劍"
+    },
+    {
+      "en": "Bastard Sword",
+      "zh": "手半劍"
+    },
+    {
+      "en": "Bat Necklace",
+      "zh": "蝙蝠項鍊"
+    },
+    {
+      "en": "Battle Axe",
+      "zh": "戰斧"
+    },
+    {
+      "en": "Bayjin",
+      "zh": "貝金灘"
+    },
+    {
+      "en": "Bayjin Shallows",
+      "zh": "貝金淺灘"
+    },
+    {
+      "en": "Beanie",
+      "zh": "無檐便帽"
+    },
+    {
+      "en": "Bearded War Axe",
+      "zh": "鉤刃戰斧"
+    },
+    {
+      "en": "Beastslayer",
+      "zh": "屠獸者"
+    },
+    {
+      "en": "Beastslayer Axe",
+      "zh": "屠獸者戰斧"
+    },
+    {
+      "en": "Bec De Corbin",
+      "zh": "鴉喙戰錘"
+    },
+    {
+      "en": "Beckoning Stone",
+      "zh": "召喚石"
+    },
+    {
+      "en": "Bela",
+      "zh": "貝拉"
+    },
+    {
+      "en": "Bela Powder #trynton",
+      "zh": "貝拉之粉"
+    },
+    {
+      "en": "Bellows",
+      "zh": "風箱"
+    },
+    {
+      "en": "Bildublu",
+      "zh": "比爾杜布魯"
+    },
+    {
+      "en": "Bipennis",
+      "zh": "雙刃戰斧"
+    },
+    {
+      "en": "Black Box",
+      "zh": "黑盒子"
+    },
+    {
+      "en": "Black Gown of Death(L)",
+      "zh": "死亡黑袍(下)"
+    },
+    {
+      "en": "Black Gown of Death(U)",
+      "zh": "死亡黑袍(上)"
+    },
+    {
+      "en": "Black Ship",
+      "zh": "黑色飛船"
+    },
+    {
+      "en": "Blackbelt of 5 Flowers",
+      "zh": "五花黑帶"
+    },
+    {
+      "en": "Blackbox",
+      "zh": "黑盒子"
+    },
+    {
+      "en": "Blade Cuisinart",
+      "zh": "奎辛納名刃"
+    },
+    {
+      "en": "Blades of Aesir",
+      "zh": "阿薩神刃"
+    },
+    {
+      "en": "Blarneystone Amulet",
+      "zh": "巧舌石護符"
+    },
+    {
+      "en": "Bloodlust",
+      "zh": "嗜血劍"
+    },
+    {
+      "en": "Blue Feather",
+      "zh": "藍色羽毛"
+    },
+    {
+      "en": "Blue Flower",
+      "zh": "藍色花朵"
+    },
+    {
+      "en": "Blue Marble",
+      "zh": "藍色彈珠"
+    },
+    {
+      "en": "Bluff",
+      "zh": "斷崖"
+    },
+    {
+      "en": "Blunder Buss",
+      "zh": "大口徑喇叭槍"
+    },
+    {
+      "en": "Bo",
+      "zh": "長棍"
+    },
+    {
+      "en": "Bomb",
+      "zh": "炸彈"
+    },
+    {
+      "en": "Bonebasher Staff",
+      "zh": "碎骨法杖"
+    },
+    {
+      "en": "Bonecrusher Brew",
+      "zh": "碎骨烈酒"
+    },
+    {
+      "en": "Book of Acid",
+      "zh": "強酸法書"
+    },
+    {
+      "en": "Book of Angels",
+      "zh": "天使法書"
+    },
+    {
+      "en": "Book of Armormelt",
+      "zh": "融甲法書"
+    },
+    {
+      "en": "Book of Armorplate",
+      "zh": "護甲板法書"
+    },
+    {
+      "en": "Book of Banishing",
+      "zh": "放逐之書"
+    },
+    {
+      "en": "Book of Barriers",
+      "zh": "屏障之書"
+    },
+    {
+      "en": "Book of Blessings",
+      "zh": "祝福之書"
+    },
+    {
+      "en": "Book of Blinding",
+      "zh": "致盲法書"
+    },
+    {
+      "en": "Book of Booms",
+      "zh": "音爆法書"
+    },
+    {
+      "en": "Book of Breath",
+      "zh": "吐息法書"
+    },
+    {
+      "en": "Book of Burning Thoughts",
+      "zh": "灼念法書"
+    },
+    {
+      "en": "Book of Chameleons",
+      "zh": "變色龍法書"
+    },
+    {
+      "en": "Book of Charming",
+      "zh": "魅惑之書"
+    },
+    {
+      "en": "Book of Corrosion",
+      "zh": "腐蝕法書"
+    },
+    {
+      "en": "Book of Crushing",
+      "zh": "粉碎法書"
+    },
+    {
+      "en": "Book of Death",
+      "zh": "死亡法書"
+    },
+    {
+      "en": "Book of Dessication",
+      "zh": "乾涸法書"
+    },
+    {
+      "en": "Book of Detection",
+      "zh": "偵測之書"
+    },
+    {
+      "en": "Book of Disease Cures",
+      "zh": "祛病法書"
+    },
+    {
+      "en": "Book of Ego Whip",
+      "zh": "自我鞭笞法書"
+    },
+    {
+      "en": "Book of Elements",
+      "zh": "元素法書"
+    },
+    {
+      "en": "Book of Enchantment",
+      "zh": "附魔法書"
+    },
+    {
+      "en": "Book of Energy",
+      "zh": "能量法書"
+    },
+    {
+      "en": "Book of Fiery Rings",
+      "zh": "火環法書"
+    },
+    {
+      "en": "Book of Fire",
+      "zh": "烈焰法書"
+    },
+    {
+      "en": "Book of Fireballs",
+      "zh": "火球法書"
+    },
+    {
+      "en": "Book of Freeze All",
+      "zh": "全體冰凍法書"
+    },
+    {
+      "en": "Book of Freezing",
+      "zh": "冰凍法書"
+    },
+    {
+      "en": "Book of Frost",
+      "zh": "冰霜法書"
+    },
+    {
+      "en": "Book of Fumes",
+      "zh": "毒煙法書"
+    },
+    {
+      "en": "Book of Haste",
+      "zh": "加速之書"
+    },
+    {
+      "en": "Book of Heal All",
+      "zh": "全體治療法書"
+    },
+    {
+      "en": "Book of Healing",
+      "zh": "治療法書"
+    },
+    {
+      "en": "Book of Hexes",
+      "zh": "厄咒法書"
+    },
+    {
+      "en": "Book of Holding",
+      "zh": "定身法書"
+    },
+    {
+      "en": "Book of Holy Water",
+      "zh": "聖水法書"
+    },
+    {
+      "en": "Book of Ice",
+      "zh": "寒冰法書"
+    },
+    {
+      "en": "Book of Insanity",
+      "zh": "瘋狂法書"
+    },
+    {
+      "en": "Book of Insight",
+      "zh": "洞察法書"
+    },
+    {
+      "en": "Book of Itching",
+      "zh": "搔癢法書"
+    },
+    {
+      "en": "Book of Knocks",
+      "zh": "開鎖之書"
+    },
+    {
+      "en": "Book of Lesser Cures",
+      "zh": "輕度治癒法書"
+    },
+    {
+      "en": "Book of Light",
+      "zh": "照明法書"
+    },
+    {
+      "en": "Book of Lures",
+      "zh": "誘惑法書"
+    },
+    {
+      "en": "Book of Mind Stab",
+      "zh": "心靈突刺法書"
+    },
+    {
+      "en": "Book of Mindread",
+      "zh": "讀心法書"
+    },
+    {
+      "en": "Book of Missiles",
+      "zh": "飛彈法書"
+    },
+    {
+      "en": "Book of Paralysis Cures",
+      "zh": "解麻法書"
+    },
+    {
+      "en": "Book of Poison Cures",
+      "zh": "解毒法書"
+    },
+    {
+      "en": "Book of Portals",
+      "zh": "傳送門法書"
+    },
+    {
+      "en": "Book of Psionic Blast",
+      "zh": "靈能震爆法書"
+    },
+    {
+      "en": "Book of Purification",
+      "zh": "淨化法書"
+    },
+    {
+      "en": "Book of Razors",
+      "zh": "剃刀法書"
+    },
+    {
+      "en": "Book of Relics",
+      "zh": "聖物之書"
+    },
+    {
+      "en": "Book of Removal",
+      "zh": "驅咒之書"
+    },
+    {
+      "en": "Book of Resting",
+      "zh": "休憩之書"
+    },
+    {
+      "en": "Book of Retaliation",
+      "zh": "反擊法書"
+    },
+    {
+      "en": "Book of Return",
+      "zh": "回歸法書"
+    },
+    {
+      "en": "Book of Rocks",
+      "zh": "落石法書"
+    },
+    {
+      "en": "Book of Sanity",
+      "zh": "神智法書"
+    },
+    {
+      "en": "Book of Screens",
+      "zh": "護盾法書"
+    },
+    {
+      "en": "Book of Silence",
+      "zh": "沉默法書"
+    },
+    {
+      "en": "Book of Sleep",
+      "zh": "睡眠法書"
+    },
+    {
+      "en": "Book of Slowness",
+      "zh": "遲緩法書"
+    },
+    {
+      "en": "Book of Souls",
+      "zh": "靈魂法書"
+    },
+    {
+      "en": "Book of Sound",
+      "zh": "音波法書"
+    },
+    {
+      "en": "Book of Stamina",
+      "zh": "耐力法書"
+    },
+    {
+      "en": "Book of Statues",
+      "zh": "石化法書"
+    },
+    {
+      "en": "Book of Summoning",
+      "zh": "召喚法書"
+    },
+    {
+      "en": "Book of Superman",
+      "zh": "超人法書"
+    },
+    {
+      "en": "Book of Terror",
+      "zh": "恐懼法書"
+    },
+    {
+      "en": "Book of the Dark Hound",
+      "zh": "暗影獵犬法書"
+    },
+    {
+      "en": "Book of Toxic Cloud",
+      "zh": "劇毒雲霧法書"
+    },
+    {
+      "en": "Book of Traps",
+      "zh": "陷阱法書"
+    },
+    {
+      "en": "Book of Webs",
+      "zh": "蛛網法書"
+    },
+    {
+      "en": "Book of Whirlwinds",
+      "zh": "旋風法書"
+    },
+    {
+      "en": "Book of Wounding",
+      "zh": "創傷法書"
+    },
+    {
+      "en": "Boom Bomb",
+      "zh": "轟隆炸彈"
+    },
+    {
+      "en": "Boomerang Shuriken",
+      "zh": "迴力手裡劍"
+    },
+    {
+      "en": "Bottle of Old Jake's",
+      "zh": "老傑克陳釀酒"
+    },
+    {
+      "en": "Bracers of Defense",
+      "zh": "防禦護腕"
+    },
+    {
+      "en": "Braffit",
+      "zh": "布拉菲特"
+    },
+    {
+      "en": "Bread Rolls",
+      "zh": "麵包捲"
+    },
+    {
+      "en": "Breast Plate",
+      "zh": "精鋼胸甲"
+    },
+    {
+      "en": "Brekek",
+      "zh": "布雷克克"
+    },
+    {
+      "en": "Brilliant Helm",
+      "zh": "璀璨頭盔"
+    },
+    {
+      "en": "Brimstone Nuggets",
+      "zh": "硫磺塊"
+    },
+    {
+      "en": "Brimstone Ring",
+      "zh": "硫磺之戒"
+    },
+    {
+      "en": "Brimstone Shield",
+      "zh": "硫磺之盾"
+    },
+    {
+      "en": "Broadsword",
+      "zh": "闊劍"
+    },
+    {
+      "en": "Broken Blaster",
+      "zh": "損壞的爆能槍"
+    },
+    {
+      "en": "Bronze Cuirass",
+      "zh": "青銅胸甲"
+    },
+    {
+      "en": "Bronze Greaves",
+      "zh": "青銅護脛"
+    },
+    {
+      "en": "Brotherhood",
+      "zh": "兄弟會"
+    },
+    {
+      "en": "Buckler Shield",
+      "zh": "小圓盾"
+    },
+    {
+      "en": "Bullet Stones",
+      "zh": "圓石彈"
+    },
+    {
+      "en": "Bullroarer",
+      "zh": "呼嘯響木"
+    },
+    {
+      "en": "Bullwhip",
+      "zh": "長皮鞭"
+    },
+    {
+      "en": "Bunch of Bananas",
+      "zh": "一串香蕉"
+    },
+    {
+      "en": "Bundle of Armor Piercers",
+      "zh": "破甲箭束"
+    },
+    {
+      "en": "Bundle of Arrows",
+      "zh": "羽箭束"
+    },
+    {
+      "en": "Bundle of Barbed Arrows",
+      "zh": "倒鉤箭束"
+    },
+    {
+      "en": "Bundle of Fear Bolts",
+      "zh": "一束恐懼弩箭"
+    },
+    {
+      "en": "Bundle of Hunter Quarrels",
+      "zh": "獵人弩箭束"
+    },
+    {
+      "en": "Bundle of Lightning Bolts",
+      "zh": "閃電弩箭束"
+    },
+    {
+      "en": "Bundle of Mystic Arrows",
+      "zh": "秘法箭束"
+    },
+    {
+      "en": "Bundle of Peacemakers",
+      "zh": "和平使者箭束"
+    },
+    {
+      "en": "Bundle of Precision Arrows",
+      "zh": "一束精準箭矢"
+    },
+    {
+      "en": "Bundle of Quarrels",
+      "zh": "弩箭束"
+    },
+    {
+      "en": "Bundle of Shrike Arrows",
+      "zh": "伯勞箭束"
+    },
+    {
+      "en": "Bundle of Viper Arrows",
+      "zh": "毒蛇箭束"
+    },
+    {
+      "en": "Burgonet Helm",
+      "zh": "勃艮第盔"
+    },
+    {
+      "en": "Burning Spear",
+      "zh": "燃燒長矛"
+    },
+    {
+      "en": "Burz",
+      "zh": "布爾茲"
+    },
+    {
+      "en": "Bushido Blade",
+      "zh": "武士道之刃"
+    },
+    {
+      "en": "Buskins",
+      "zh": "長筒軟靴"
+    },
+    {
+      "en": "Buy",
+      "zh": "購買"
+    },
+    {
+      "en": "Bye",
+      "zh": "再見"
+    },
+    {
+      "en": "Caliban's Cuirass",
+      "zh": "卡利班胸甲"
+    },
+    {
+      "en": "Callisto",
+      "zh": "卡利斯托號"
+    },
+    {
+      "en": "Cameo Locket",
+      "zh": "浮雕墜盒"
+    },
+    {
+      "en": "Cane of Corpus",
+      "zh": "屍骸手杖"
+    },
+    {
+      "en": "Canezou Dagger",
+      "zh": "卡內祖匕首"
+    },
+    {
+      "en": "Canezou Helm",
+      "zh": "卡內祖頭盔"
+    },
+    {
+      "en": "Canezou of Al-Sedexus",
+      "zh": "阿爾塞德克薩斯胸甲"
+    },
+    {
+      "en": "Canezou Robe",
+      "zh": "卡內祖長袍"
+    },
+    {
+      "en": "Canned Elemental",
+      "zh": "罐裝元素"
+    },
+    {
+      "en": "Cap of Wiles",
+      "zh": "狡智之帽"
+    },
+    {
+      "en": "Cape of Stealth",
+      "zh": "潛行披風"
+    },
+    {
+      "en": "Castle",
+      "zh": "城堡"
+    },
+    {
+      "en": "Cat'o Nine Tails",
+      "zh": "九尾鞭"
+    },
+    {
+      "en": "Cave",
+      "zh": "洞窟"
+    },
+    {
+      "en": "Caves",
+      "zh": "洞窟"
+    },
+    {
+      "en": "Chain",
+      "zh": "鎖鏈"
+    },
+    {
+      "en": "Chain Chausses",
+      "zh": "鎖鏈腿甲"
+    },
+    {
+      "en": "Chain Hauberk",
+      "zh": "鎖鏈甲衣"
+    },
+    {
+      "en": "Chain Hosen",
+      "zh": "鎖甲長靴"
+    },
+    {
+      "en": "Chain Mail+1 (L)",
+      "zh": "鎖子甲+1(下)"
+    },
+    {
+      "en": "Chain Mail+1 (U)",
+      "zh": "鎖子甲+1(上)"
+    },
+    {
+      "en": "Chamail Doublet+2",
+      "zh": "鎖鏈緊身衣+2"
+    },
+    {
+      "en": "Chamail Pants+2",
+      "zh": "鎖鏈長褲+2"
+    },
+    {
+      "en": "Chamois Gloves",
+      "zh": "麂皮手套"
+    },
+    {
+      "en": "Chamois Skirt",
+      "zh": "麂皮戰裙"
+    },
+    {
+      "en": "Change",
+      "zh": "變革"
+    },
+    {
+      "en": "Chaos",
+      "zh": "混沌"
+    },
+    {
+      "en": "Chaos Drone",
+      "zh": "混沌風笛"
+    },
+    {
+      "en": "Chaos Moliri",
+      "zh": "混沌造物"
+    },
+    {
+      "en": "Cherry Bomb",
+      "zh": "櫻桃炸彈"
+    },
+    {
+      "en": "Chief Gari",
+      "zh": "酋長加里"
+    },
+    {
+      "en": "Chief's Swamp Malt",
+      "zh": "酋長沼澤麥酒"
+    },
+    {
+      "en": "Chieftan's Sceptre",
+      "zh": "酋長權杖"
+    },
+    {
+      "en": "Chisel",
+      "zh": "鑿子"
+    },
+    {
+      "en": "Chromatic Lyre",
+      "zh": "彩光豎琴"
+    },
+    {
+      "en": "Circle",
+      "zh": "之環"
+    },
+    {
+      "en": "City of Skies",
+      "zh": "天空之城"
+    },
+    {
+      "en": "Claymore",
+      "zh": "蘇格蘭大劍"
+    },
+    {
+      "en": "Cleaver",
+      "zh": "重型斬刀"
+    },
+    {
+      "en": "Cloak of Many Colors",
+      "zh": "七彩斗篷"
+    },
+    {
+      "en": "Cloak of Perception",
+      "zh": "感知斗篷"
+    },
+    {
+      "en": "Cloth Pants",
+      "zh": "布長褲"
+    },
+    {
+      "en": "Cloth Shirt",
+      "zh": "布襯衫"
+    },
+    {
+      "en": "Cobaltine Powerglove",
+      "zh": "鈷藍動力手套"
+    },
+    {
+      "en": "Code",
+      "zh": "代碼"
+    },
+    {
+      "en": "Coif of Divinemail",
+      "zh": "神甲頭巾"
+    },
+    {
+      "en": "Coil of The Serpent",
+      "zh": "巨蛇之環"
+    },
+    {
+      "en": "Concussion Powder",
+      "zh": "震盪火藥"
+    },
+    {
+      "en": "Constable",
+      "zh": "治安官"
+    },
+    {
+      "en": "Constable's Key",
+      "zh": "治安官鑰匙"
+    },
+    {
+      "en": "Copper Gloves",
+      "zh": "紅銅手套"
+    },
+    {
+      "en": "Cornu of Demonspawn",
+      "zh": "魔裔號角"
+    },
+    {
+      "en": "Cosmic Circle",
+      "zh": "星界之環"
+    },
+    {
+      "en": "Cosmic Forge",
+      "zh": "星界熔爐"
+    },
+    {
+      "en": "Cosmic Lord",
+      "zh": "星界領主"
+    },
+    {
+      "en": "Cosmic Lords",
+      "zh": "星界領主"
+    },
+    {
+      "en": "Covert Flag",
+      "zh": "密探旗幟"
+    },
+    {
+      "en": "Crab Cakes",
+      "zh": "蟹肉餅"
+    },
+    {
+      "en": "Cracker Stix",
+      "zh": "霹靂棒"
+    },
+    {
+      "en": "Crock",
+      "zh": "克洛克"
+    },
+    {
+      "en": "Cross of Protection",
+      "zh": "防護十字架"
+    },
+    {
+      "en": "Crude Iron Key",
+      "zh": "粗糙鐵鑰匙"
+    },
+    {
+      "en": "Crusader Helm",
+      "zh": "十字軍頭盔"
+    },
+    {
+      "en": "Crusader's 2H Axe +1",
+      "zh": "十字軍雙手斧+1"
+    },
+    {
+      "en": "Crux of Crossing",
+      "zh": "渡厄十字杖"
+    },
+    {
+      "en": "Cuir Gauntlets",
+      "zh": "硬皮護手"
+    },
+    {
+      "en": "Cure Paralysis Powder",
+      "zh": "解除麻痺粉"
+    },
+    {
+      "en": "Cutlass",
+      "zh": "彎刀"
+    },
+    {
+      "en": "Cutlass of the Damned",
+      "zh": "詛咒彎刀"
+    },
+    {
+      "en": "Dagger",
+      "zh": "匕首"
+    },
+    {
+      "en": "Damaged Black Box",
+      "zh": "受損黑盒子"
+    },
+    {
+      "en": "Dane",
+      "zh": "丹恩族"
+    },
+    {
+      "en": "Danes",
+      "zh": "丹恩族"
+    },
+    {
+      "en": "Dark Nectar",
+      "zh": "暗黑花蜜"
+    },
+    {
+      "en": "Dark Savant",
+      "zh": "黑暗智者"
+    },
+    {
+      "en": "Dead Frog",
+      "zh": "死青蛙"
+    },
+    {
+      "en": "Deadman's Hair",
+      "zh": "亡者之髮"
+    },
+    {
+      "en": "Death Bomb",
+      "zh": "死亡炸彈"
+    },
+    {
+      "en": "Death Shroud",
+      "zh": "死亡裹屍布"
+    },
+    {
+      "en": "Death Star",
+      "zh": "死星手裡劍"
+    },
+    {
+      "en": "Deathmail",
+      "zh": "死亡鎖甲"
+    },
+    {
+      "en": "Deities",
+      "zh": "神祇"
+    },
+    {
+      "en": "Deity",
+      "zh": "神祇"
+    },
+    {
+      "en": "Demon Doll",
+      "zh": "惡魔人偶"
+    },
+    {
+      "en": "Demon in the Box",
+      "zh": "盒中惡魔"
+    },
+    {
+      "en": "Demonsbane",
+      "zh": "屠魔之刃"
+    },
+    {
+      "en": "Demonsting",
+      "zh": "惡魔之刺"
+    },
+    {
+      "en": "Destinae",
+      "zh": "命運主宰"
+    },
+    {
+      "en": "Destinae Dominus",
+      "zh": "命運主宰"
+    },
+    {
+      "en": "Destiny",
+      "zh": "命運"
+    },
+    {
+      "en": "Destiny Arrives Tonight",
+      "zh": "命運今夜降臨"
+    },
+    {
+      "en": "Devil Dust",
+      "zh": "惡魔之塵"
+    },
+    {
+      "en": "Diamond",
+      "zh": "鑽石"
+    },
+    {
+      "en": "Diamond Epee",
+      "zh": "鑽石銳劍"
+    },
+    {
+      "en": "Diamond Eyes",
+      "zh": "鑽石之眼"
+    },
+    {
+      "en": "Diamond Ring",
+      "zh": "鑽石戒指"
+    },
+    {
+      "en": "Dionysceus",
+      "zh": "戴歐尼修斯"
+    },
+    {
+      "en": "Disruptor Mace",
+      "zh": "瓦解釘錘"
+    },
+    {
+      "en": "Djinn Eye",
+      "zh": "巨靈之眼"
+    },
+    {
+      "en": "Do-Maru (L)",
+      "zh": "胴丸(下)"
+    },
+    {
+      "en": "Do-Maru (U)",
+      "zh": "胴丸(上)"
+    },
+    {
+      "en": "Doll",
+      "zh": "人偶"
+    },
+    {
+      "en": "Doll's Armor (L)",
+      "zh": "人偶護甲(下)"
+    },
+    {
+      "en": "Doll's Gloves",
+      "zh": "人偶手套"
+    },
+    {
+      "en": "Dominae",
+      "zh": "星界主宰"
+    },
+    {
+      "en": "Dominus",
+      "zh": "多明納斯"
+    },
+    {
+      "en": "Don Barlone",
+      "zh": "巴隆老大"
+    },
+    {
+      "en": "Doom Darts",
+      "zh": "末日飛鏢"
+    },
+    {
+      "en": "Doubleman Draught",
+      "zh": "雙倍豪傑藥劑"
+    },
+    {
+      "en": "Doubleshot Crossbow",
+      "zh": "雙發十字弩"
+    },
+    {
+      "en": "Doubleshot Sling",
+      "zh": "雙發投石索"
+    },
+    {
+      "en": "Doublestrike Dagger",
+      "zh": "連擊匕首"
+    },
+    {
+      "en": "Dragon Kite",
+      "zh": "龍紋鳶盾"
+    },
+    {
+      "en": "Dragon Slayer",
+      "zh": "屠龍劍"
+    },
+    {
+      "en": "Dragon's Teeth",
+      "zh": "龍牙"
+    },
+    {
+      "en": "Dragonhide Cloak",
+      "zh": "龍皮斗篷"
+    },
+    {
+      "en": "Drazic",
+      "zh": "德拉齊克"
+    },
+    {
+      "en": "Dread Spear",
+      "zh": "恐懼長矛"
+    },
+    {
+      "en": "Drugged Meat",
+      "zh": "下藥的肉"
+    },
+    {
+      "en": "DS Ball",
+      "zh": "黑暗智者球體"
+    },
+    {
+      "en": "DS Bomb",
+      "zh": "黑暗智者炸彈"
+    },
+    {
+      "en": "Duct Tape",
+      "zh": "萬用膠帶"
+    },
+    {
+      "en": "Dulcimer of Mending",
+      "zh": "治癒揚琴"
+    },
+    {
+      "en": "Dungore's Malt Ale",
+      "zh": "鄧戈爾麥芽酒"
+    },
+    {
+      "en": "Dust of Banishment",
+      "zh": "放逐之塵"
+    },
+    {
+      "en": "Dust of Defection",
+      "zh": "叛離之塵"
+    },
+    {
+      "en": "Dust of Dessication",
+      "zh": "枯竭之塵"
+    },
+    {
+      "en": "Eagle Eye Bow",
+      "zh": "鷹眼長弓"
+    },
+    {
+      "en": "Earthshaker Bomb",
+      "zh": "震地炸彈"
+    },
+    {
+      "en": "Eau D'Rapax Perfume",
+      "zh": "拉帕克斯之水香水"
+    },
+    {
+      "en": "Ebon Gem",
+      "zh": "黑檀寶石"
+    },
+    {
+      "en": "Ebon Staff",
+      "zh": "黑檀法杖"
+    },
+    {
+      "en": "Ebony Heaume",
+      "zh": "黑檀大盔"
+    },
+    {
+      "en": "Ebony Plate (L)",
+      "zh": "黑檀板甲(下)"
+    },
+    {
+      "en": "Ebony Plate (U)",
+      "zh": "黑檀板甲(上)"
+    },
+    {
+      "en": "Electric Eye",
+      "zh": "電眼感應器"
+    },
+    {
+      "en": "Electric Lamp",
+      "zh": "電燈"
+    },
+    {
+      "en": "Electrodes",
+      "zh": "電極"
+    },
+    {
+      "en": "Electroshocker",
+      "zh": "電擊器"
+    },
+    {
+      "en": "Elven Bow",
+      "zh": "精靈長弓"
+    },
+    {
+      "en": "Emerald Talisman",
+      "zh": "翡翠護符"
+    },
+    {
+      "en": "Empty Bottle",
+      "zh": "空瓶"
+    },
+    {
+      "en": "Enchanted Bow",
+      "zh": "附魔長弓"
+    },
+    {
+      "en": "Enchanted Broadsword",
+      "zh": "附魔闊劍"
+    },
+    {
+      "en": "Enchanted Katana",
+      "zh": "附魔武士刀"
+    },
+    {
+      "en": "Enchanted Longsword",
+      "zh": "附魔長劍"
+    },
+    {
+      "en": "Enchanted Mace",
+      "zh": "附魔釘錘"
+    },
+    {
+      "en": "Enchanted Wakizashi",
+      "zh": "附魔脅差"
+    },
+    {
+      "en": "Estoc De Olivia",
+      "zh": "奧莉薇亞刺劍"
+    },
+    {
+      "en": "EWAXX",
+      "zh": "EWAXX終端機"
+    },
+    {
+      "en": "EWAXX CANNON1",
+      "zh": "EWAXX主砲一號"
+    },
+    {
+      "en": "EWAXX Landing",
+      "zh": "EWAXX降落平台"
+    },
+    {
+      "en": "EWAXX Officer 2",
+      "zh": "EWAXX軍官二號"
+    },
+    {
+      "en": "EWAXX Officer1",
+      "zh": "EWAXX軍官一號"
+    },
+    {
+      "en": "EWAXX SENTRY",
+      "zh": "EWAXX哨兵"
+    },
+    {
+      "en": "EWAXX Teleport",
+      "zh": "EWAXX傳送裝置"
+    },
+    {
+      "en": "EWAXXCANNON2",
+      "zh": "EWAXX主砲二號"
+    },
+    {
+      "en": "EWAXXLIFT1",
+      "zh": "EWAXX升降梯一號"
+    },
+    {
+      "en": "EWAXXLIFT2",
+      "zh": "EWAXX升降梯二號"
+    },
+    {
+      "en": "EWAXXLIFT3",
+      "zh": "EWAXX升降梯三號"
+    },
+    {
+      "en": "EWAXXTOPDOOR1",
+      "zh": "EWAXX頂門一號"
+    },
+    {
+      "en": "EWAXXTOPDOOR2",
+      "zh": "EWAXX頂門二號"
+    },
+    {
+      "en": "EWAXXTRAIN",
+      "zh": "EWAXX列車"
+    },
+    {
+      "en": "Excaliber",
+      "zh": "王者之劍"
+    },
+    {
+      "en": "Eye for an Eye Potion",
+      "zh": "以眼還眼藥水"
+    },
+    {
+      "en": "Faerie Cap",
+      "zh": "妖精帽"
+    },
+    {
+      "en": "Faerie Dust",
+      "zh": "妖精之塵"
+    },
+    {
+      "en": "Faerie Stick",
+      "zh": "妖精短棍"
+    },
+    {
+      "en": "Fang",
+      "zh": "利牙"
+    },
+    {
+      "en": "Farewell",
+      "zh": "告別"
+    },
+    {
+      "en": "Fauchard",
+      "zh": "長柄大刀"
+    },
+    {
+      "en": "Faust Halberd",
+      "zh": "浮士德戰戟"
+    },
+    {
+      "en": "Feather Darts",
+      "zh": "羽翼飛鏢"
+    },
+    {
+      "en": "Feathered Hat",
+      "zh": "羽毛帽"
+    },
+    {
+      "en": "Featherweight Armor",
+      "zh": "羽輕護甲"
+    },
+    {
+      "en": "Fellowship Pass",
+      "zh": "兄弟會通行證"
+    },
+    {
+      "en": "Ferro",
+      "zh": "費羅"
+    },
+    {
+      "en": "Fey Ring",
+      "zh": "仙靈之戒"
+    },
+    {
+      "en": "Filcher's Band",
+      "zh": "妙手腕帶"
+    },
+    {
+      "en": "Fire Bomb",
+      "zh": "火焰炸彈"
+    },
+    {
+      "en": "Fire Stix",
+      "zh": "火焰棒"
+    },
+    {
+      "en": "Flail",
+      "zh": "連枷"
+    },
+    {
+      "en": "Flak Jacket",
+      "zh": "防彈夾克"
+    },
+    {
+      "en": "Flak Vest",
+      "zh": "防彈背心"
+    },
+    {
+      "en": "Flamberge",
+      "zh": "焰形巨劍"
+    },
+    {
+      "en": "Flame Staff",
+      "zh": "烈焰法杖"
+    },
+    {
+      "en": "FlameQuencher Wand",
+      "zh": "滅焰魔杖"
+    },
+    {
+      "en": "Flamethrower",
+      "zh": "火焰噴射器"
+    },
+    {
+      "en": "Flash Powder",
+      "zh": "閃光粉"
+    },
+    {
+      "en": "Flynn's Cap",
+      "zh": "弗林之帽"
+    },
+    {
+      "en": "Folded Deposit Slip",
+      "zh": "摺疊存款單"
+    },
+    {
+      "en": "Forcefield Generator",
+      "zh": "力場產生器"
+    },
+    {
+      "en": "Forest Cape",
+      "zh": "森林披風"
+    },
+    {
+      "en": "Forge",
+      "zh": "熔爐"
+    },
+    {
+      "en": "Frigid Fiddle",
+      "zh": "極寒提琴"
+    },
+    {
+      "en": "Frontier Phaser",
+      "zh": "拓荒者相位槍"
+    },
+    {
+      "en": "Fuel Tank",
+      "zh": "燃料槽"
+    },
+    {
+      "en": "Fur Halter",
+      "zh": "毛皮胸衣"
+    },
+    {
+      "en": "Fur Legging",
+      "zh": "毛皮護腿"
+    },
+    {
+      "en": "Fuzzfas",
+      "zh": "法茲法斯"
+    },
+    {
+      "en": "Fuzzfas Fizzer",
+      "zh": "法茲法斯氣泡酒"
+    },
+    {
+      "en": "Galleon",
+      "zh": "大帆船"
+    },
+    {
+      "en": "Gari",
+      "zh": "加里"
+    },
+    {
+      "en": "Garland of Roses",
+      "zh": "玫瑰花環"
+    },
+    {
+      "en": "Gem of Power",
+      "zh": "力量寶石"
+    },
+    {
+      "en": "General Yamir",
+      "zh": "亞米爾將軍"
+    },
+    {
+      "en": "Geomancer's Ring",
+      "zh": "大地法師之戒"
+    },
+    {
+      "en": "Giant Frog's Leg",
+      "zh": "巨蛙腿"
+    },
+    {
+      "en": "Giant Magnet",
+      "zh": "巨大磁鐵"
+    },
+    {
+      "en": "Giant Picus Egg",
+      "zh": "巨型皮庫斯鳥蛋"
+    },
+    {
+      "en": "Giant Silver Nugget",
+      "zh": "巨型銀塊"
+    },
+    {
+      "en": "Giant's Sword",
+      "zh": "巨人之劍"
+    },
+    {
+      "en": "Gigas",
+      "zh": "吉加斯山"
+    },
+    {
+      "en": "Gleaming Sword",
+      "zh": "閃耀之劍"
+    },
+    {
+      "en": "Glowing Goo",
+      "zh": "發光黏液"
+    },
+    {
+      "en": "Glumph",
+      "zh": "格朗夫"
+    },
+    {
+      "en": "Glumph's Identity Tag",
+      "zh": "葛蘭夫軍籍牌"
+    },
+    {
+      "en": "Goatfoot Boots",
+      "zh": "羊蹄靴"
+    },
+    {
+      "en": "God",
+      "zh": "神明"
+    },
+    {
+      "en": "Gods",
+      "zh": "眾神"
+    },
+    {
+      "en": "Gold Nuggets",
+      "zh": "金塊"
+    },
+    {
+      "en": "Golden Apples",
+      "zh": "金蘋果"
+    },
+    {
+      "en": "Golden Breastplate",
+      "zh": "黃金胸甲"
+    },
+    {
+      "en": "Golden Medallion",
+      "zh": "黃金勳章"
+    },
+    {
+      "en": "Gooda Vine Rope",
+      "zh": "古達藤繩"
+    },
+    {
+      "en": "Goodbye",
+      "zh": "再見"
+    },
+    {
+      "en": "Gorn",
+      "zh": "戈恩族"
+    },
+    {
+      "en": "Gorns",
+      "zh": "戈恩族"
+    },
+    {
+      "en": "Gossamer Gown (L)",
+      "zh": "薄紗長袍(下)"
+    },
+    {
+      "en": "Gossamer Gown (U)",
+      "zh": "薄紗長袍(上)"
+    },
+    {
+      "en": "Gown(L) of Divinemail",
+      "zh": "神甲長袍(下)"
+    },
+    {
+      "en": "Gown(U) of Divinemail",
+      "zh": "神甲長袍(上)"
+    },
+    {
+      "en": "Granite Potion",
+      "zh": "花崗岩藥水"
+    },
+    {
+      "en": "Granite Ring",
+      "zh": "花崗岩之戒"
+    },
+    {
+      "en": "Granite Shield",
+      "zh": "花崗岩盾"
+    },
+    {
+      "en": "Great Bow",
+      "zh": "巨弓"
+    },
+    {
+      "en": "Greenwood Bow",
+      "zh": "綠木長弓"
+    },
+    {
+      "en": "Greetings",
+      "zh": "問候"
+    },
+    {
+      "en": "Guardia",
+      "zh": "瓜迪亞"
+    },
+    {
+      "en": "Gunpowder",
+      "zh": "火藥"
+    },
+    {
+      "en": "Hades Harp",
+      "zh": "冥王豎琴"
+    },
+    {
+      "en": "Halberd",
+      "zh": "戰戟"
+    },
+    {
+      "en": "Hammer",
+      "zh": "戰錘"
+    },
+    {
+      "en": "Hand Axe",
+      "zh": "單手斧"
+    },
+    {
+      "en": "Hatchet",
+      "zh": "手斧"
+    },
+    {
+      "en": "Hayai Bo",
+      "zh": "疾風長棍"
+    },
+    {
+      "en": "He'Li",
+      "zh": "赫莉"
+    },
+    {
+      "en": "He'Li's Keycard",
+      "zh": "赫莉的鑰匙卡"
+    },
+    {
+      "en": "Head of Raven Rapax",
+      "zh": "渡鴉拉帕克斯首級"
+    },
+    {
+      "en": "Heal",
+      "zh": "治療"
+    },
+    {
+      "en": "Heart of the Sorceress",
+      "zh": "女巫之心"
+    },
+    {
+      "en": "Heater Shield",
+      "zh": "鳶形盾"
+    },
+    {
+      "en": "Heaume",
+      "zh": "桶形大盔"
+    },
+    {
+      "en": "Heavy Crossbow",
+      "zh": "重型十字弓"
+    },
+    {
+      "en": "Helazoid",
+      "zh": "海拉佐德族"
+    },
+    {
+      "en": "Helazoid Banner",
+      "zh": "海拉佐伊戰旗"
+    },
+    {
+      "en": "Helazoid Pendant",
+      "zh": "海拉佐伊吊墜"
+    },
+    {
+      "en": "Helazoids",
+      "zh": "海拉佐德族"
+    },
+    {
+      "en": "Hello",
+      "zh": "你好"
+    },
+    {
+      "en": "Helm & Coif",
+      "zh": "鎖巾鐵盔"
+    },
+    {
+      "en": "Helm of Insight",
+      "zh": "洞察頭盔"
+    },
+    {
+      "en": "Helm of Serenity",
+      "zh": "寧靜頭盔"
+    },
+    {
+      "en": "Help",
+      "zh": "幫忙"
+    },
+    {
+      "en": "Hi",
+      "zh": "嗨"
+    },
+    {
+      "en": "Hi-Kane-Do (L)",
+      "zh": "緋金胴(下)"
+    },
+    {
+      "en": "Hi-Kane-Do (U)",
+      "zh": "緋金胴(上)"
+    },
+    {
+      "en": "Higardi",
+      "zh": "海加迪人"
+    },
+    {
+      "en": "Higardis",
+      "zh": "海加迪人"
+    },
+    {
+      "en": "High Voltage Transformer",
+      "zh": "高壓變壓器"
+    },
+    {
+      "en": "Hinged Box",
+      "zh": "鉸鏈盒"
+    },
+    {
+      "en": "History",
+      "zh": "歷史"
+    },
+    {
+      "en": "HLL Scanning Panel",
+      "zh": "HLL掃描面板"
+    },
+    {
+      "en": "HllIntruder",
+      "zh": "HLL入侵警報"
+    },
+    {
+      "en": "Hogar Tusk",
+      "zh": "霍加獸獠牙"
+    },
+    {
+      "en": "Holograph Projector",
+      "zh": "全像投影儀"
+    },
+    {
+      "en": "Holy Basher",
+      "zh": "神聖重擊杖"
+    },
+    {
+      "en": "Holy Water",
+      "zh": "聖水"
+    },
+    {
+      "en": "Hook and Line",
+      "zh": "釣鉤與釣線"
+    },
+    {
+      "en": "Horn of Fear",
+      "zh": "恐懼號角"
+    },
+    {
+      "en": "Horn of Prometheus",
+      "zh": "普羅米修斯號角"
+    },
+    {
+      "en": "Hose",
+      "zh": "軟管"
+    },
+    {
+      "en": "Hunter's Bow",
+      "zh": "獵人之弓"
+    },
+    {
+      "en": "Hunter's Cape",
+      "zh": "獵人披風"
+    },
+    {
+      "en": "Hydromancer's Ring",
+      "zh": "控水法師之戒"
+    },
+    {
+      "en": "I.U.F.",
+      "zh": "星際聯合軍"
+    },
+    {
+      "en": "Ice Bomb",
+      "zh": "寒冰炸彈"
+    },
+    {
+      "en": "Icicle Stix",
+      "zh": "冰柱棒"
+    },
+    {
+      "en": "Impaling Stones",
+      "zh": "穿刺石彈"
+    },
+    {
+      "en": "Incense",
+      "zh": "薰香"
+    },
+    {
+      "en": "Infernal Horn",
+      "zh": "地獄號角"
+    },
+    {
+      "en": "Infinity Helm",
+      "zh": "無限頭盔"
+    },
+    {
+      "en": "Initiate's Badge",
+      "zh": "見習徽章"
+    },
+    {
+      "en": "Instakiller",
+      "zh": "瞬殺者"
+    },
+    {
+      "en": "Invigorator Belt",
+      "zh": "活力腰帶"
+    },
+    {
+      "en": "Iron Weed Thorns",
+      "zh": "鐵草荊棘"
+    },
+    {
+      "en": "Items",
+      "zh": "物品"
+    },
+    {
+      "en": "IUF",
+      "zh": "星際聯合軍"
+    },
+    {
+      "en": "IUF Identity Tags",
+      "zh": "IUF 軍籍牌"
+    },
+    {
+      "en": "IUF Level 1 Security Pass",
+      "zh": "IUF 1級安全通行證"
+    },
+    {
+      "en": "IUF Level 2 Security Pass",
+      "zh": "IUF 2級安全通行證"
+    },
+    {
+      "en": "IUF Level 3 Security Pass",
+      "zh": "IUF 3級安全通行證"
+    },
+    {
+      "en": "IUF Level 4 Security Pass",
+      "zh": "IUF 4級安全通行證"
+    },
+    {
+      "en": "IUF Level 5 Security Pass",
+      "zh": "IUF 5級安全通行證"
+    },
+    {
+      "en": "IUF Level 6 Security Pass",
+      "zh": "IUF 6級安全通行證"
+    },
+    {
+      "en": "IUF Top Security Pass",
+      "zh": "IUF 最高安全通行證"
+    },
+    {
+      "en": "IUF Top Security Pass (fake)",
+      "zh": "IUF 最高安全通行證(偽)"
+    },
+    {
+      "en": "Ivory Blade",
+      "zh": "象牙之刃"
+    },
+    {
+      "en": "Jack in the Box",
+      "zh": "驚喜彈跳盒"
+    },
+    {
+      "en": "Jackhammer",
+      "zh": "氣動鑿岩機"
+    },
+    {
+      "en": "Jail",
+      "zh": "監獄"
+    },
+    {
+      "en": "Jan-Ette",
+      "zh": "珍妮特"
+    },
+    {
+      "en": "Jazeraint Skirt",
+      "zh": "鱗甲戰裙"
+    },
+    {
+      "en": "Jazeraint Tunic",
+      "zh": "鱗甲外衣"
+    },
+    {
+      "en": "Jericho Horn",
+      "zh": "耶利哥號角"
+    },
+    {
+      "en": "Job",
+      "zh": "職業"
+    },
+    {
+      "en": "Join",
+      "zh": "入隊"
+    },
+    {
+      "en": "Ju-Ju Stones",
+      "zh": "巫毒符石"
+    },
+    {
+      "en": "Kabuto",
+      "zh": "武士兜盔"
+    },
+    {
+      "en": "Katana",
+      "zh": "武士刀"
+    },
+    {
+      "en": "Key",
+      "zh": "鑰匙"
+    },
+    {
+      "en": "Key of Serenity",
+      "zh": "寧靜之鑰"
+    },
+    {
+      "en": "Key to Marten's Tomb",
+      "zh": "馬丁墓穴鑰匙"
+    },
+    {
+      "en": "Keys",
+      "zh": "鑰匙"
+    },
+    {
+      "en": "King",
+      "zh": "國王"
+    },
+    {
+      "en": "King's Apartment Key",
+      "zh": "國王寢宮鑰匙"
+    },
+    {
+      "en": "King's Assassin",
+      "zh": "國王刺客"
+    },
+    {
+      "en": "King's Cave Key",
+      "zh": "國王洞窟鑰匙"
+    },
+    {
+      "en": "Knock Picks",
+      "zh": "魔力撬鎖器"
+    },
+    {
+      "en": "Knowledge",
+      "zh": "知識"
+    },
+    {
+      "en": "Kunar",
+      "zh": "庫納爾"
+    },
+    {
+      "en": "Kunar's Key",
+      "zh": "庫納爾鑰匙"
+    },
+    {
+      "en": "Lance",
+      "zh": "騎槍"
+    },
+    {
+      "en": "Large Prism",
+      "zh": "大型稜鏡"
+    },
+    {
+      "en": "Laser Pointer",
+      "zh": "雷射筆"
+    },
+    {
+      "en": "Lava Lamp",
+      "zh": "熔岩燈"
+    },
+    {
+      "en": "Lazurite Stone",
+      "zh": "青金石"
+    },
+    {
+      "en": "Leather Boots",
+      "zh": "皮靴"
+    },
+    {
+      "en": "Leather Cuirass",
+      "zh": "皮革胸甲"
+    },
+    {
+      "en": "Leather Greaves",
+      "zh": "皮革護脛"
+    },
+    {
+      "en": "Leather Hauberk",
+      "zh": "皮革鎖甲衣"
+    },
+    {
+      "en": "Leather Helm",
+      "zh": "皮革頭盔"
+    },
+    {
+      "en": "Leather Legging",
+      "zh": "皮革護腿"
+    },
+    {
+      "en": "Leave",
+      "zh": "離開"
+    },
+    {
+      "en": "Life",
+      "zh": "生命"
+    },
+    {
+      "en": "Light Crossbow",
+      "zh": "輕型十字弓"
+    },
+    {
+      "en": "Lightning Rod",
+      "zh": "避雷針"
+    },
+    {
+      "en": "Lion's Claws",
+      "zh": "獅爪"
+    },
+    {
+      "en": "Lithe Buckler",
+      "zh": "靈巧圓盾"
+    },
+    {
+      "en": "Locket of Reflection",
+      "zh": "反射墜飾"
+    },
+    {
+      "en": "Long Bow",
+      "zh": "長弓"
+    },
+    {
+      "en": "Long Metal Tube",
+      "zh": "長金屬管"
+    },
+    {
+      "en": "Longstem Spade",
+      "zh": "長柄月牙鏟"
+    },
+    {
+      "en": "Longsword",
+      "zh": "長劍"
+    },
+    {
+      "en": "Lord",
+      "zh": "領主"
+    },
+    {
+      "en": "Lords",
+      "zh": "領主"
+    },
+    {
+      "en": "Lorrac",
+      "zh": "洛拉克"
+    },
+    {
+      "en": "Loudspeaker",
+      "zh": "擴音器"
+    },
+    {
+      "en": "Lower Monastery",
+      "zh": "修道院底層"
+    },
+    {
+      "en": "Lute of Sloth",
+      "zh": "怠惰魯特琴"
+    },
+    {
+      "en": "Lyre of Cakes",
+      "zh": "糕餅豎琴"
+    },
+    {
+      "en": "Mace",
+      "zh": "釘頭錘"
+    },
+    {
+      "en": "Madras",
+      "zh": "馬德拉斯"
+    },
+    {
+      "en": "Maenad's Lance",
+      "zh": "酒神狂女騎槍"
+    },
+    {
+      "en": "Magic",
+      "zh": "魔法"
+    },
+    {
+      "en": "Magic Mirror",
+      "zh": "魔鏡"
+    },
+    {
+      "en": "Magic Nectar",
+      "zh": "魔法甘露"
+    },
+    {
+      "en": "Magic Polish",
+      "zh": "魔法拋光劑"
+    },
+    {
+      "en": "Magnetic Boots",
+      "zh": "磁力靴"
+    },
+    {
+      "en": "Magnifying Glass",
+      "zh": "放大鏡"
+    },
+    {
+      "en": "Maiden Head",
+      "zh": "少女首戰錘"
+    },
+    {
+      "en": "Mail Coif",
+      "zh": "鎖甲頭巾"
+    },
+    {
+      "en": "Mail Mittens",
+      "zh": "鎖鏈手套"
+    },
+    {
+      "en": "Main Gauche",
+      "zh": "左手格檔匕首"
+    },
+    {
+      "en": "Mana Stone",
+      "zh": "魔力石"
+    },
+    {
+      "en": "Mandolin of the Magus",
+      "zh": "魔導士曼陀林"
+    },
+    {
+      "en": "Manta Roots",
+      "zh": "曼塔樹根"
+    },
+    {
+      "en": "Mantis Boots",
+      "zh": "螳螂戰靴"
+    },
+    {
+      "en": "Mantis Gloves",
+      "zh": "螳螂護手"
+    },
+    {
+      "en": "Map",
+      "zh": "地圖"
+    },
+    {
+      "en": "Marten",
+      "zh": "馬丁"
+    },
+    {
+      "en": "Marten ID Tag",
+      "zh": "馬丁識別牌"
+    },
+    {
+      "en": "Marten's Bluff",
+      "zh": "馬丁斷崖"
+    },
+    {
+      "en": "Marten's Helm",
+      "zh": "馬丁頭盔"
+    },
+    {
+      "en": "Medicine Bag",
+      "zh": "藥草袋"
+    },
+    {
+      "en": "Medusa Stones",
+      "zh": "梅杜莎石彈"
+    },
+    {
+      "en": "Mercucio's Blade",
+      "zh": "莫庫西歐之刃"
+    },
+    {
+      "en": "Mesh Leggings",
+      "zh": "網甲護腿"
+    },
+    {
+      "en": "Metal Belt",
+      "zh": "金屬腰帶"
+    },
+    {
+      "en": "Microwave Chip",
+      "zh": "微波晶片"
+    },
+    {
+      "en": "Microwave Ray",
+      "zh": "微波射線槍"
+    },
+    {
+      "en": "Midnight Cloak",
+      "zh": "午夜斗篷"
+    },
+    {
+      "en": "Milano",
+      "zh": "米蘭諾"
+    },
+    {
+      "en": "Milano Calzone",
+      "zh": "米蘭諾‧卡爾佐內"
+    },
+    {
+      "en": "Milk of Magmanasia",
+      "zh": "岩漿鎂乳"
+    },
+    {
+      "en": "Mindblast Rod",
+      "zh": "心靈震爆魔棒"
+    },
+    {
+      "en": "Mine Tunnels",
+      "zh": "礦坑隧道"
+    },
+    {
+      "en": "Mirror Armor",
+      "zh": "鏡面護甲"
+    },
+    {
+      "en": "Mission",
+      "zh": "任務"
+    },
+    {
+      "en": "Mitre",
+      "zh": "主教冠"
+    },
+    {
+      "en": "Mitre De Sanct",
+      "zh": "聖潔主教冠"
+    },
+    {
+      "en": "Moliri",
+      "zh": "混沌造物"
+    },
+    {
+      "en": "Monastery",
+      "zh": "修道院"
+    },
+    {
+      "en": "Monestary",
+      "zh": "修道院"
+    },
+    {
+      "en": "Monstrance",
+      "zh": "聖顯法杖"
+    },
+    {
+      "en": "Mook",
+      "zh": "穆克人"
+    },
+    {
+      "en": "Mook Alliance Acceptance",
+      "zh": "穆克結盟承諾書"
+    },
+    {
+      "en": "Mook Alliance Offer",
+      "zh": "穆克結盟提案"
+    },
+    {
+      "en": "Mook Guard",
+      "zh": "穆克守衛"
+    },
+    {
+      "en": "Mook Patrol",
+      "zh": "穆克巡邏隊"
+    },
+    {
+      "en": "Mooks",
+      "zh": "穆克人"
+    },
+    {
+      "en": "Morning Star",
+      "zh": "晨星錘"
+    },
+    {
+      "en": "Moser's Mojo Tea",
+      "zh": "莫瑟魔力茶"
+    },
+    {
+      "en": "Mount Gigas",
+      "zh": "吉加斯山"
+    },
+    {
+      "en": "Mt. Gigas",
+      "zh": "吉加斯山"
+    },
+    {
+      "en": "Mt. Gigas Caves",
+      "zh": "吉加斯山洞窟"
+    },
+    {
+      "en": "Mt. Gigas Water Caves",
+      "zh": "吉加斯山水洞"
+    },
+    {
+      "en": "Mummy Dust",
+      "zh": "木乃伊塵土"
+    },
+    {
+      "en": "Munk",
+      "zh": "蒙克族"
+    },
+    {
+      "en": "Munkharama",
+      "zh": "蒙卡拉瑪"
+    },
+    {
+      "en": "Munks",
+      "zh": "蒙克族"
+    },
+    {
+      "en": "Muramasa Blade",
+      "zh": "村正妖刀"
+    },
+    {
+      "en": "Musket",
+      "zh": "火繩槍"
+    },
+    {
+      "en": "Musket Balls",
+      "zh": "火槍鉛彈"
+    },
+    {
+      "en": "Myles",
+      "zh": "邁爾斯"
+    },
+    {
+      "en": "Mystery Potion",
+      "zh": "神秘藥水"
+    },
+    {
+      "en": "Mystery Ray",
+      "zh": "神秘射線槍"
+    },
+    {
+      "en": "Mystic Spear",
+      "zh": "秘法長矛"
+    },
+    {
+      "en": "Mystic's Ring",
+      "zh": "秘法師戒指"
+    },
+    {
+      "en": "Naginata",
+      "zh": "薙刀"
+    },
+    {
+      "en": "Name",
+      "zh": "姓名"
+    },
+    {
+      "en": "Napalm Bomb",
+      "zh": "凝固汽油彈"
+    },
+    {
+      "en": "Nargisst",
+      "zh": "納吉斯特號"
+    },
+    {
+      "en": "NAS-81",
+      "zh": "NAS-81 修復機油"
+    },
+    {
+      "en": "Necklace of Endurance",
+      "zh": "耐力項鍊"
+    },
+    {
+      "en": "Necromatic Helm",
+      "zh": "死靈頭盔"
+    },
+    {
+      "en": "NegatAir",
+      "zh": "負壓真空器"
+    },
+    {
+      "en": "New City",
+      "zh": "新城"
+    },
+    {
+      "en": "News",
+      "zh": "消息"
+    },
+    {
+      "en": "Ninja Cowl",
+      "zh": "忍者頭罩"
+    },
+    {
+      "en": "Ninja Garb (L)",
+      "zh": "忍者服(下)"
+    },
+    {
+      "en": "Ninja Garb (U)",
+      "zh": "忍者服(上)"
+    },
+    {
+      "en": "Ninjato",
+      "zh": "忍者刀"
+    },
+    {
+      "en": "No",
+      "zh": "否"
+    },
+    {
+      "en": "No-Dachi",
+      "zh": "野太刀"
+    },
+    {
+      "en": "Noisemaker",
+      "zh": "噪音製造器"
+    },
+    {
+      "en": "Nord",
+      "zh": "諾德"
+    },
+    {
+      "en": "Northern Wilderness",
+      "zh": "北部荒野"
+    },
+    {
+      "en": "Notched Shaft",
+      "zh": "刻槽木桿"
+    },
+    {
+      "en": "Nunchaka",
+      "zh": "雙節棍"
+    },
+    {
+      "en": "Nyctalinth",
+      "zh": "尼克塔林斯"
+    },
+    {
+      "en": "Oberon's Greaves",
+      "zh": "奧伯龍護脛"
+    },
+    {
+      "en": "Ocean",
+      "zh": "海洋"
+    },
+    {
+      "en": "Oilskin Cloak",
+      "zh": "油布斗篷"
+    },
+    {
+      "en": "Oliveskin Doublet",
+      "zh": "橄欖皮緊身衣"
+    },
+    {
+      "en": "Oliveskin Leggings",
+      "zh": "橄欖皮護腿"
+    },
+    {
+      "en": "Omnigun Mk 1",
+      "zh": "萬能槍 Mk 1"
+    },
+    {
+      "en": "Omnigun Mk 10",
+      "zh": "萬能槍 Mk 10"
+    },
+    {
+      "en": "Omnigun Mk 11",
+      "zh": "萬能槍 Mk 11"
+    },
+    {
+      "en": "Omnigun Mk 12",
+      "zh": "萬能槍 Mk 12"
+    },
+    {
+      "en": "Omnigun Mk 2",
+      "zh": "萬能槍 Mk 2"
+    },
+    {
+      "en": "Omnigun Mk 3",
+      "zh": "萬能槍 Mk 3"
+    },
+    {
+      "en": "Omnigun Mk 4",
+      "zh": "萬能槍 Mk 4"
+    },
+    {
+      "en": "Omnigun Mk 5",
+      "zh": "萬能槍 Mk 5"
+    },
+    {
+      "en": "Omnigun Mk 6",
+      "zh": "萬能槍 Mk 6"
+    },
+    {
+      "en": "Omnigun Mk 7",
+      "zh": "萬能槍 Mk 7"
+    },
+    {
+      "en": "Omnigun Mk 8",
+      "zh": "萬能槍 Mk 8"
+    },
+    {
+      "en": "Omnigun Mk 9",
+      "zh": "萬能槍 Mk 9"
+    },
+    {
+      "en": "Orange Goo",
+      "zh": "橘色黏液"
+    },
+    {
+      "en": "Orbittracker",
+      "zh": "軌道追蹤器"
+    },
+    {
+      "en": "Ornate Metal Rod",
+      "zh": "雕花金屬棒"
+    },
+    {
+      "en": "Oscillator",
+      "zh": "振盪器"
+    },
+    {
+      "en": "Pandemonium Powder",
+      "zh": "混亂魔粉"
+    },
+    {
+      "en": "Panrack",
+      "zh": "潘拉克"
+    },
+    {
+      "en": "Paper reading \"--0\"",
+      "zh": "寫著「--0」的紙條"
+    },
+    {
+      "en": "Paper reading \"-4-\"",
+      "zh": "寫著「-4-」的紙條"
+    },
+    {
+      "en": "Paper reading \"7--\"",
+      "zh": "寫著「7--」的紙條"
+    },
+    {
+      "en": "Password",
+      "zh": "密碼"
+    },
+    {
+      "en": "Peace",
+      "zh": "和平"
+    },
+    {
+      "en": "Peak",
+      "zh": "山峰"
+    },
+    {
+      "en": "Pendulum",
+      "zh": "鐘擺"
+    },
+    {
+      "en": "Perfume",
+      "zh": "香水"
+    },
+    {
+      "en": "Philosopher's Shield",
+      "zh": "賢者之盾"
+    },
+    {
+      "en": "Phoonzang",
+      "zh": "馮桑"
+    },
+    {
+      "en": "Phrygian Cap",
+      "zh": "弗里吉亞帽"
+    },
+    {
+      "en": "Pickled Trynnie",
+      "zh": "醃漬特林尼"
+    },
+    {
+      "en": "Pickmeup Potion",
+      "zh": "提神藥水"
+    },
+    {
+      "en": "Piece of Coral",
+      "zh": "珊瑚碎片"
+    },
+    {
+      "en": "Piece of Obsidian",
+      "zh": "黑曜石碎片"
+    },
+    {
+      "en": "Piercer Modai Claw",
+      "zh": "穿刺莫代爪"
+    },
+    {
+      "en": "Piercing Pipes",
+      "zh": "穿耳排笛"
+    },
+    {
+      "en": "Pipes of Doom",
+      "zh": "末日排笛"
+    },
+    {
+      "en": "Pk Crystal",
+      "zh": "念動水晶"
+    },
+    {
+      "en": "Plague Axe",
+      "zh": "瘟疫之斧"
+    },
+    {
+      "en": "Plate Mail (L)",
+      "zh": "板甲(下)"
+    },
+    {
+      "en": "Plate Mail (U)",
+      "zh": "板甲(上)"
+    },
+    {
+      "en": "Plate Mail+2 (L)",
+      "zh": "板甲+2(下)"
+    },
+    {
+      "en": "Plate Mail+2 (U)",
+      "zh": "板甲+2(上)"
+    },
+    {
+      "en": "Plate Mail+3 (L)",
+      "zh": "板甲+3(下)"
+    },
+    {
+      "en": "Plate Mail+3 (U)",
+      "zh": "板甲+3(上)"
+    },
+    {
+      "en": "Platinum Greaves",
+      "zh": "白金護脛"
+    },
+    {
+      "en": "Plumed Serpent Feather",
+      "zh": "羽蛇羽毛"
+    },
+    {
+      "en": "Poet's Lute",
+      "zh": "詩人魯特琴"
+    },
+    {
+      "en": "Poignard",
+      "zh": "短刺匕首"
+    },
+    {
+      "en": "Poison Dagger",
+      "zh": "劇毒匕首"
+    },
+    {
+      "en": "Poison Dart",
+      "zh": "劇毒飛鏢"
+    },
+    {
+      "en": "Port-O-Potty",
+      "zh": "行動馬桶"
+    },
+    {
+      "en": "Portal",
+      "zh": "傳送門"
+    },
+    {
+      "en": "Portcullis Key",
+      "zh": "吊閘鑰匙"
+    },
+    {
+      "en": "Porthole",
+      "zh": "舷窗"
+    },
+    {
+      "en": "Poseur's Cap",
+      "zh": "冒牌竊賊帽"
+    },
+    {
+      "en": "Pot with Hinge",
+      "zh": "鉸鏈壺"
+    },
+    {
+      "en": "Potion",
+      "zh": "藥水"
+    },
+    {
+      "en": "Potion of Bless",
+      "zh": "祝福藥水"
+    },
+    {
+      "en": "Potion of Cure Disease",
+      "zh": "治癒疾病藥水"
+    },
+    {
+      "en": "Potion of Cure Light Condition",
+      "zh": "解除輕度異常藥水"
+    },
+    {
+      "en": "Potion of Cure Poison",
+      "zh": "解毒藥水"
+    },
+    {
+      "en": "Potion of Dracon Breath",
+      "zh": "龍裔吐息藥水"
+    },
+    {
+      "en": "Potion of Guardian Angel",
+      "zh": "守護天使藥水"
+    },
+    {
+      "en": "Potion of Haste",
+      "zh": "加速藥水"
+    },
+    {
+      "en": "Potion of Hv. Heal",
+      "zh": "重度治療藥水"
+    },
+    {
+      "en": "Potion of Hv. Stamina",
+      "zh": "重度耐力藥水"
+    },
+    {
+      "en": "Potion of Light Heal",
+      "zh": "輕度治療藥水"
+    },
+    {
+      "en": "Potion of Mod. Heal",
+      "zh": "中度治療藥水"
+    },
+    {
+      "en": "Potion of Mod. Stamina",
+      "zh": "中度耐力藥水"
+    },
+    {
+      "en": "Potion of Poison Reduction",
+      "zh": "減毒藥水"
+    },
+    {
+      "en": "Potion of Razor Cloak",
+      "zh": "利刃斗篷藥水"
+    },
+    {
+      "en": "Potion of Restoration",
+      "zh": "復原藥水"
+    },
+    {
+      "en": "Potion of Superman",
+      "zh": "超人藥水"
+    },
+    {
+      "en": "Potions",
+      "zh": "藥水"
+    },
+    {
+      "en": "Powerpaks",
+      "zh": "能量電池組"
+    },
+    {
+      "en": "Prince",
+      "zh": "王子"
+    },
+    {
+      "en": "Prison",
+      "zh": "監獄"
+    },
+    {
+      "en": "Prophecy",
+      "zh": "預言"
+    },
+    {
+      "en": "Prospero's Cloak",
+      "zh": "普洛斯佩羅斗篷"
+    },
+    {
+      "en": "PTorch",
+      "zh": "便攜噴燈"
+    },
+    {
+      "en": "Puck's Cap",
+      "zh": "帕克之帽"
+    },
+    {
+      "en": "Pulse Pick",
+      "zh": "脈衝解鎖器"
+    },
+    {
+      "en": "Pvt. Panrack",
+      "zh": "潘拉克一等兵"
+    },
+    {
+      "en": "Pvt. Sparkle",
+      "zh": "史帕克一等兵"
+    },
+    {
+      "en": "Pyromancer's Ring",
+      "zh": "烈焰法師之戒"
+    },
+    {
+      "en": "Quarter Staff",
+      "zh": "木長杖"
+    },
+    {
+      "en": "Queen",
+      "zh": "女王"
+    },
+    {
+      "en": "Queen's Deposit Slip",
+      "zh": "王后存款單"
+    },
+    {
+      "en": "Queen's Key",
+      "zh": "王后鑰匙"
+    },
+    {
+      "en": "Quest",
+      "zh": "任務"
+    },
+    {
+      "en": "Quests",
+      "zh": "任務"
+    },
+    {
+      "en": "Quilt Legging",
+      "zh": "棉墊護腿"
+    },
+    {
+      "en": "Quilt Tunic",
+      "zh": "棉墊外衣"
+    },
+    {
+      "en": "Rafe",
+      "zh": "雷夫"
+    },
+    {
+      "en": "Ragged Deposit Slip",
+      "zh": "破爛存款單"
+    },
+    {
+      "en": "Rainbow Shield",
+      "zh": "彩虹之盾"
+    },
+    {
+      "en": "Rammbus Staff",
+      "zh": "藍巴斯法杖"
+    },
+    {
+      "en": "Rapax",
+      "zh": "拉帕克斯族"
+    },
+    {
+      "en": "Rapax Army",
+      "zh": "拉帕克斯軍隊"
+    },
+    {
+      "en": "Rapax Away Camp",
+      "zh": "拉帕克斯前線營地"
+    },
+    {
+      "en": "Rapax Breastplate",
+      "zh": "拉帕克斯胸甲"
+    },
+    {
+      "en": "Rapax Castle",
+      "zh": "拉帕克斯城堡"
+    },
+    {
+      "en": "Rapax Drunk",
+      "zh": "醉酒拉帕克斯"
+    },
+    {
+      "en": "Rapax Female Guard",
+      "zh": "拉帕克斯女守衛"
+    },
+    {
+      "en": "Rapax Female Patrol",
+      "zh": "拉帕克斯女巡邏隊"
+    },
+    {
+      "en": "Rapax Guard",
+      "zh": "拉帕克斯守衛"
+    },
+    {
+      "en": "Rapax Harassment",
+      "zh": "拉帕克斯巡邏兵"
+    },
+    {
+      "en": "Rapax Jail Guard",
+      "zh": "拉帕克斯獄卒"
+    },
+    {
+      "en": "Rapax King",
+      "zh": "拉帕克斯王"
+    },
+    {
+      "en": "Rapax Mageblade",
+      "zh": "拉帕克斯魔劍"
+    },
+    {
+      "en": "Rapax Patrol",
+      "zh": "拉帕克斯巡邏隊"
+    },
+    {
+      "en": "Rapax Prince",
+      "zh": "拉帕克斯王子"
+    },
+    {
+      "en": "Rapax Prisoner",
+      "zh": "拉帕克斯囚犯"
+    },
+    {
+      "en": "Rapax Queen",
+      "zh": "拉帕克斯女王"
+    },
+    {
+      "en": "Rapax Rift",
+      "zh": "拉帕克斯裂谷"
+    },
+    {
+      "en": "Rapax Trooper",
+      "zh": "拉帕克斯騎兵"
+    },
+    {
+      "en": "Rapaxes",
+      "zh": "拉帕克斯族"
+    },
+    {
+      "en": "Rapier",
+      "zh": "細劍"
+    },
+    {
+      "en": "Ratt Key",
+      "zh": "鼠人鑰匙"
+    },
+    {
+      "en": "Rattkin",
+      "zh": "鼠人幫"
+    },
+    {
+      "en": "Rattkin Guard",
+      "zh": "鼠人守衛"
+    },
+    {
+      "en": "Rattkin Harass",
+      "zh": "鼠人幫眾"
+    },
+    {
+      "en": "Rattkin Patrol",
+      "zh": "鼠人巡邏隊"
+    },
+    {
+      "en": "Rattkin Ruins",
+      "zh": "鼠人廢墟"
+    },
+    {
+      "en": "Rattkins",
+      "zh": "鼠人幫"
+    },
+    {
+      "en": "Rattus",
+      "zh": "拉圖斯"
+    },
+    {
+      "en": "Rattus Note",
+      "zh": "鼠人勒索字條"
+    },
+    {
+      "en": "Rattus Rattus",
+      "zh": "拉圖斯"
+    },
+    {
+      "en": "Raven Rapax",
+      "zh": "渡鴉拉帕克斯"
+    },
+    {
+      "en": "Raven's Bill",
+      "zh": "渡鴉喙戟"
+    },
+    {
+      "en": "Razuka",
+      "zh": "拉祖卡派"
+    },
+    {
+      "en": "Recruit",
+      "zh": "招募"
+    },
+    {
+      "en": "Red and Yellow Wires",
+      "zh": "紅黃電線"
+    },
+    {
+      "en": "Red Silk Gown",
+      "zh": "紅絲長裙"
+    },
+    {
+      "en": "Regenerating Stone",
+      "zh": "再生魔石"
+    },
+    {
+      "en": "Relic",
+      "zh": "聖物"
+    },
+    {
+      "en": "Relics",
+      "zh": "聖物"
+    },
+    {
+      "en": "Renaissance Lute",
+      "zh": "文藝復興魯特琴"
+    },
+    {
+      "en": "Renewal Potion",
+      "zh": "再生藥水"
+    },
+    {
+      "en": "Resurrection Powder",
+      "zh": "復活之粉"
+    },
+    {
+      "en": "RFS-81",
+      "zh": "RFS-81機器人"
+    },
+    {
+      "en": "Rift",
+      "zh": "裂谷"
+    },
+    {
+      "en": "Rift Key",
+      "zh": "裂谷鑰匙"
+    },
+    {
+      "en": "Ring of Beasts",
+      "zh": "野獸之戒"
+    },
+    {
+      "en": "Ring of Breezes",
+      "zh": "微風之戒"
+    },
+    {
+      "en": "Ring of Felix",
+      "zh": "菲力克斯之戒"
+    },
+    {
+      "en": "Ring of Life",
+      "zh": "生命之戒"
+    },
+    {
+      "en": "Ring of Power",
+      "zh": "威能之戒"
+    },
+    {
+      "en": "Ring of Protection",
+      "zh": "防護之戒"
+    },
+    {
+      "en": "Ring of Reflextion",
+      "zh": "反射閃避戒指"
+    },
+    {
+      "en": "Ring of Regeneration",
+      "zh": "再生之戒"
+    },
+    {
+      "en": "Ring of Resounding",
+      "zh": "迴響戒指"
+    },
+    {
+      "en": "Ring of Sanity",
+      "zh": "理智戒指"
+    },
+    {
+      "en": "Ring of Stars",
+      "zh": "星辰戒指"
+    },
+    {
+      "en": "Ring of the Road",
+      "zh": "旅途之戒"
+    },
+    {
+      "en": "Ring Pro Frost",
+      "zh": "抗寒戒指"
+    },
+    {
+      "en": "Ring Pro Magic",
+      "zh": "抗魔戒指"
+    },
+    {
+      "en": "Roadhouse",
+      "zh": "路邊酒館"
+    },
+    {
+      "en": "Robes (L)",
+      "zh": "法袍(下)"
+    },
+    {
+      "en": "Robes (L) +1",
+      "zh": "法袍+1(下)"
+    },
+    {
+      "en": "Robes (U)",
+      "zh": "法袍(上)"
+    },
+    {
+      "en": "Robes (U) +1",
+      "zh": "法袍+1(上)"
+    },
+    {
+      "en": "Robes of Enchant(L)",
+      "zh": "附魔法袍(下)"
+    },
+    {
+      "en": "Robes of Enchant(U)",
+      "zh": "附魔法袍(上)"
+    },
+    {
+      "en": "Robes of Rejuvenation",
+      "zh": "回春長袍"
+    },
+    {
+      "en": "Rock Crystals",
+      "zh": "天然水晶"
+    },
+    {
+      "en": "Rocket Launcher",
+      "zh": "火箭發射器"
+    },
+    {
+      "en": "Rocket Stix",
+      "zh": "火箭棒"
+    },
+    {
+      "en": "Rockets",
+      "zh": "火箭彈"
+    },
+    {
+      "en": "Rod of Sprites",
+      "zh": "小精靈魔杖"
+    },
+    {
+      "en": "Rodan",
+      "zh": "羅丹"
+    },
+    {
+      "en": "Rodan Lewarx",
+      "zh": "羅丹‧勒瓦克斯"
+    },
+    {
+      "en": "Roddy T'Rang",
+      "zh": "羅迪泰朗"
+    },
+    {
+      "en": "Rotten Meat",
+      "zh": "腐肉"
+    },
+    {
+      "en": "Round Shield",
+      "zh": "圓盾"
+    },
+    {
+      "en": "Rousing Drums",
+      "zh": "激勵戰鼓"
+    },
+    {
+      "en": "Rubber Shoe (1)",
+      "zh": "橡膠鞋"
+    },
+    {
+      "en": "Rubble",
+      "zh": "拉布爾"
+    },
+    {
+      "en": "Rumors",
+      "zh": "傳聞"
+    },
+    {
+      "en": "Rumours",
+      "zh": "傳聞"
+    },
+    {
+      "en": "Rynjin",
+      "zh": "林金族"
+    },
+    {
+      "en": "Rynjins",
+      "zh": "林金族"
+    },
+    {
+      "en": "Sacred Tome",
+      "zh": "神聖典籍"
+    },
+    {
+      "en": "Sadok",
+      "zh": "薩多克"
+    },
+    {
+      "en": "Safe Key",
+      "zh": "保險箱鑰匙"
+    },
+    {
+      "en": "Sai",
+      "zh": "鐵尺"
+    },
+    {
+      "en": "Saint Bastard",
+      "zh": "聖潔手半劍"
+    },
+    {
+      "en": "Salted Munkmeat",
+      "zh": "鹽漬蒙克肉"
+    },
+    {
+      "en": "Sanctum Key",
+      "zh": "聖殿鑰匙"
+    },
+    {
+      "en": "Sandals",
+      "zh": "涼鞋"
+    },
+    {
+      "en": "Savant",
+      "zh": "黑暗智者"
+    },
+    {
+      "en": "Savant Henchman",
+      "zh": "智者爪牙"
+    },
+    {
+      "en": "Savant Ship",
+      "zh": "智者飛船"
+    },
+    {
+      "en": "Savant Trooper",
+      "zh": "智者機械騎兵"
+    },
+    {
+      "en": "Saxx",
+      "zh": "薩克斯"
+    },
+    {
+      "en": "Saydin",
+      "zh": "賽丁"
+    },
+    {
+      "en": "Scanner",
+      "zh": "掃描儀"
+    },
+    {
+      "en": "Scarab Necklace",
+      "zh": "聖甲蟲項鍊"
+    },
+    {
+      "en": "Screg",
+      "zh": "斯克雷格"
+    },
+    {
+      "en": "Screg's Key",
+      "zh": "斯克雷格鑰匙"
+    },
+    {
+      "en": "Scroll",
+      "zh": "卷軸"
+    },
+    {
+      "en": "Scroll of Armormelt",
+      "zh": "融甲術卷軸"
+    },
+    {
+      "en": "Scroll of Armorplate",
+      "zh": "護甲術卷軸"
+    },
+    {
+      "en": "Scroll of Crush",
+      "zh": "碾碎術卷軸"
+    },
+    {
+      "en": "Scroll of Cure Poison",
+      "zh": "解毒卷軸"
+    },
+    {
+      "en": "Scroll of Ego Whip",
+      "zh": "自我鞭笞卷軸"
+    },
+    {
+      "en": "Scroll of Enchanted Blade",
+      "zh": "附魔利刃卷軸"
+    },
+    {
+      "en": "Scroll of Fireball",
+      "zh": "火球術卷軸"
+    },
+    {
+      "en": "Scroll of Freeze Flesh",
+      "zh": "凍結血肉卷軸"
+    },
+    {
+      "en": "Scroll of Haste",
+      "zh": "加速術卷軸"
+    },
+    {
+      "en": "Scroll of Heal All",
+      "zh": "群體治療卷軸"
+    },
+    {
+      "en": "Scroll of Identify",
+      "zh": "鑑定卷軸"
+    },
+    {
+      "en": "Scroll of Insanity",
+      "zh": "瘋狂術卷軸"
+    },
+    {
+      "en": "Scroll of Knock Knock",
+      "zh": "敲門開鎖卷軸"
+    },
+    {
+      "en": "Scroll of Magic Missiles",
+      "zh": "魔法飛彈卷軸"
+    },
+    {
+      "en": "Scroll of Magic Screen",
+      "zh": "魔法屏障卷軸"
+    },
+    {
+      "en": "Scroll of Missile Shield",
+      "zh": "飛彈護盾卷軸"
+    },
+    {
+      "en": "Scroll of Remove Curse",
+      "zh": "解除詛咒卷軸"
+    },
+    {
+      "en": "Scroll of Rest All",
+      "zh": "群體休憩卷軸"
+    },
+    {
+      "en": "Scroll of Resurrect",
+      "zh": "復活術卷軸"
+    },
+    {
+      "en": "Scroll of Slow",
+      "zh": "緩速術卷軸"
+    },
+    {
+      "en": "Scroll of Terror",
+      "zh": "恐懼術卷軸"
+    },
+    {
+      "en": "Scroll of Whipping Rocks",
+      "zh": "飛石鞭擊卷軸"
+    },
+    {
+      "en": "Scrolls",
+      "zh": "卷軸"
+    },
+    {
+      "en": "Scuba Gear",
+      "zh": "潛水裝備"
+    },
+    {
+      "en": "Sea",
+      "zh": "大海"
+    },
+    {
+      "en": "Sea Cave",
+      "zh": "海蝕洞"
+    },
+    {
+      "en": "Sea Cave Gate Key",
+      "zh": "海蝕洞大門鑰匙"
+    },
+    {
+      "en": "Sea Caves",
+      "zh": "海蝕洞"
+    },
+    {
+      "en": "Searchlight",
+      "zh": "探照燈"
+    },
+    {
+      "en": "Secret",
+      "zh": "秘密"
+    },
+    {
+      "en": "Secrets",
+      "zh": "秘密"
+    },
+    {
+      "en": "Sedexus",
+      "zh": "阿爾塞德克薩斯"
+    },
+    {
+      "en": "Seige Arbalest",
+      "zh": "攻城重弩"
+    },
+    {
+      "en": "Sell",
+      "zh": "販售"
+    },
+    {
+      "en": "Serpent's Tooth",
+      "zh": "毒蛇之牙"
+    },
+    {
+      "en": "Seventh Bough",
+      "zh": "第七枝幹"
+    },
+    {
+      "en": "Sex",
+      "zh": "情色"
+    },
+    {
+      "en": "Sexus",
+      "zh": "賽克薩斯"
+    },
+    {
+      "en": "Sgt. Balbrak",
+      "zh": "巴布拉克中士"
+    },
+    {
+      "en": "Sgt. Bildublu",
+      "zh": "比爾杜布魯中士"
+    },
+    {
+      "en": "Sgt. Glumph",
+      "zh": "格朗夫中士"
+    },
+    {
+      "en": "Sgt. Kunar",
+      "zh": "庫納爾中士"
+    },
+    {
+      "en": "Sgt. Rubble",
+      "zh": "拉布爾中士"
+    },
+    {
+      "en": "Shadow Cloak",
+      "zh": "暗影斗篷"
+    },
+    {
+      "en": "Shaman",
+      "zh": "薩滿"
+    },
+    {
+      "en": "Shaman Das",
+      "zh": "薩滿達斯"
+    },
+    {
+      "en": "Shield of Sacrifice",
+      "zh": "犧牲之盾"
+    },
+    {
+      "en": "Shield of Soaring",
+      "zh": "翱翔之盾"
+    },
+    {
+      "en": "Shield of Winds",
+      "zh": "疾風之盾"
+    },
+    {
+      "en": "Shillelah",
+      "zh": "橡木棍"
+    },
+    {
+      "en": "Shiny Chrome Plate",
+      "zh": "閃亮鍍鉻板"
+    },
+    {
+      "en": "Shiny Metal Ball",
+      "zh": "閃亮金屬球"
+    },
+    {
+      "en": "Ship",
+      "zh": "飛船"
+    },
+    {
+      "en": "Shock Rod",
+      "zh": "高壓電擊棒"
+    },
+    {
+      "en": "Shop",
+      "zh": "商店"
+    },
+    {
+      "en": "Short Bow",
+      "zh": "短弓"
+    },
+    {
+      "en": "Short Gooda Vine",
+      "zh": "短古達藤"
+    },
+    {
+      "en": "Short Staff",
+      "zh": "短法杖"
+    },
+    {
+      "en": "Short Sword",
+      "zh": "短劍"
+    },
+    {
+      "en": "Shuriken",
+      "zh": "手裡劍"
+    },
+    {
+      "en": "Silent Lyre",
+      "zh": "寂靜豎琴"
+    },
+    {
+      "en": "Silken Gloves",
+      "zh": "絲綢手套"
+    },
+    {
+      "en": "Silver Cross",
+      "zh": "銀十字架"
+    },
+    {
+      "en": "Silver Gloves",
+      "zh": "銀製手套"
+    },
+    {
+      "en": "Silver Sollerets",
+      "zh": "銀甲戰靴"
+    },
+    {
+      "en": "Siren's Wail",
+      "zh": "海妖哀號"
+    },
+    {
+      "en": "Skeleton Powder",
+      "zh": "骷髏粉"
+    },
+    {
+      "en": "Skull",
+      "zh": "骷髏頭"
+    },
+    {
+      "en": "Skull Bones",
+      "zh": "骸骨碎塊"
+    },
+    {
+      "en": "Skullcap",
+      "zh": "圓頂小鐵帽"
+    },
+    {
+      "en": "Sledgehammer",
+      "zh": "長柄大錘"
+    },
+    {
+      "en": "Sling",
+      "zh": "投石索"
+    },
+    {
+      "en": "Smelling Salts",
+      "zh": "嗅鹽"
+    },
+    {
+      "en": "Smudged Deposit Slip",
+      "zh": "污漬存款單"
+    },
+    {
+      "en": "Snakeskin Boots",
+      "zh": "蛇皮靴"
+    },
+    {
+      "en": "Snare of Delay",
+      "zh": "遲緩小鼓"
+    },
+    {
+      "en": "Sneeze Powder",
+      "zh": "噴嚏粉"
+    },
+    {
+      "en": "Solar Powerpaks",
+      "zh": "太陽能電池組"
+    },
+    {
+      "en": "Sollerets",
+      "zh": "鋼甲戰靴"
+    },
+    {
+      "en": "Soulful Sax",
+      "zh": "深情薩克斯風"
+    },
+    {
+      "en": "Space",
+      "zh": "太空"
+    },
+    {
+      "en": "Sparkle",
+      "zh": "史帕克"
+    },
+    {
+      "en": "Sparkle Stix",
+      "zh": "電花棒"
+    },
+    {
+      "en": "Speaker",
+      "zh": "擴音器"
+    },
+    {
+      "en": "Spear",
+      "zh": "長矛"
+    },
+    {
+      "en": "Spear of Death",
+      "zh": "死亡之矛"
+    },
+    {
+      "en": "Spell",
+      "zh": "法術"
+    },
+    {
+      "en": "Spells",
+      "zh": "法術"
+    },
+    {
+      "en": "Spider Silk",
+      "zh": "蜘蛛絲"
+    },
+    {
+      "en": "Spike Stones",
+      "zh": "尖刺石彈"
+    },
+    {
+      "en": "Spiked Boots",
+      "zh": "尖刺戰靴"
+    },
+    {
+      "en": "Spiked Spear",
+      "zh": "尖刺長矛"
+    },
+    {
+      "en": "Spirit Staff",
+      "zh": "靈魂法杖"
+    },
+    {
+      "en": "Sprite's Dagger",
+      "zh": "小仙子匕首"
+    },
+    {
+      "en": "Staff of Ash",
+      "zh": "灰燼法杖"
+    },
+    {
+      "en": "Staff of Blessing",
+      "zh": "祝福法杖"
+    },
+    {
+      "en": "Staff of Charming",
+      "zh": "魅惑法杖"
+    },
+    {
+      "en": "Staff of Doom",
+      "zh": "末日法杖"
+    },
+    {
+      "en": "Staff Pro Paralysis",
+      "zh": "抗麻痺法杖"
+    },
+    {
+      "en": "Stave of 12 Stars",
+      "zh": "十二星辰法杖"
+    },
+    {
+      "en": "Stave of Silence",
+      "zh": "沉默法杖"
+    },
+    {
+      "en": "Steel Gauntlets",
+      "zh": "鋼鐵護手"
+    },
+    {
+      "en": "Steel Helm",
+      "zh": "鋼鐵頭盔"
+    },
+    {
+      "en": "Steelhide Armor",
+      "zh": "鋼皮護甲"
+    },
+    {
+      "en": "Steelhide Breastplate",
+      "zh": "鋼皮胸甲"
+    },
+    {
+      "en": "Steelhide Skin",
+      "zh": "鋼皮獸皮革"
+    },
+    {
+      "en": "Stiletto",
+      "zh": "細刃短劍"
+    },
+    {
+      "en": "Stinger",
+      "zh": "毒刺"
+    },
+    {
+      "en": "Stink Bomb",
+      "zh": "臭氣彈"
+    },
+    {
+      "en": "Stockade Key",
+      "zh": "禁閉室鑰匙"
+    },
+    {
+      "en": "Stone Idol",
+      "zh": "石製神像"
+    },
+    {
+      "en": "Stone of New Life",
+      "zh": "新生之石"
+    },
+    {
+      "en": "Stone Pro Airs",
+      "zh": "抗風魔石"
+    },
+    {
+      "en": "Storage Key",
+      "zh": "儲藏室鑰匙"
+    },
+    {
+      "en": "Store",
+      "zh": "商店"
+    },
+    {
+      "en": "Stories",
+      "zh": "故事"
+    },
+    {
+      "en": "Story",
+      "zh": "故事"
+    },
+    {
+      "en": "Strings of Seduction",
+      "zh": "魅惑琴弦"
+    },
+    {
+      "en": "Strobe Light",
+      "zh": "頻閃燈"
+    },
+    {
+      "en": "Strong Bow",
+      "zh": "強弓"
+    },
+    {
+      "en": "Stud Chausses",
+      "zh": "鉚釘腿甲"
+    },
+    {
+      "en": "Stud-Cuir Bra+2",
+      "zh": "鉚釘皮胸衣+2"
+    },
+    {
+      "en": "Stud-Cuir Skirt+2",
+      "zh": "鉚釘皮戰裙+2"
+    },
+    {
+      "en": "Studded Hauberk",
+      "zh": "鉚釘鎖甲衣"
+    },
+    {
+      "en": "Stun Mace",
+      "zh": "震暈釘錘"
+    },
+    {
+      "en": "Stun Rod",
+      "zh": "電擊暈眩棒"
+    },
+    {
+      "en": "Succubus Song",
+      "zh": "魅魔之歌"
+    },
+    {
+      "en": "Suede Doublet",
+      "zh": "麂皮緊身衣"
+    },
+    {
+      "en": "Suede Pants",
+      "zh": "麂皮長褲"
+    },
+    {
+      "en": "Supplies",
+      "zh": "補給"
+    },
+    {
+      "en": "Surdan",
+      "zh": "蘇丹"
+    },
+    {
+      "en": "Swamp",
+      "zh": "沼澤區"
+    },
+    {
+      "en": "Sword of 4 Winds",
+      "zh": "四風之劍"
+    },
+    {
+      "en": "Sword of Fire",
+      "zh": "烈焰之劍"
+    },
+    {
+      "en": "Sword of Hearts",
+      "zh": "心靈之劍"
+    },
+    {
+      "en": "T'Rang",
+      "zh": "泰朗族"
+    },
+    {
+      "en": "T'Rang Arm",
+      "zh": "泰朗斷臂"
+    },
+    {
+      "en": "T'Rang Guard",
+      "zh": "泰朗守衛"
+    },
+    {
+      "en": "T'Rang Harassment",
+      "zh": "泰朗巡邏兵"
+    },
+    {
+      "en": "T'Rang Patrol",
+      "zh": "泰朗巡邏隊"
+    },
+    {
+      "en": "T'Rang Pilot",
+      "zh": "泰朗飛行員"
+    },
+    {
+      "en": "T'Rang Ship",
+      "zh": "泰朗飛船"
+    },
+    {
+      "en": "T'Rang Tracking Device",
+      "zh": "泰朗追蹤器"
+    },
+    {
+      "en": "T'Rang-Mook Letter",
+      "zh": "泰朗—穆克密函"
+    },
+    {
+      "en": "T'Rangs",
+      "zh": "泰朗族"
+    },
+    {
+      "en": "Ta-Li Stones",
+      "zh": "塔利石彈"
+    },
+    {
+      "en": "Tabi Boots",
+      "zh": "忍者足袋靴"
+    },
+    {
+      "en": "Tale",
+      "zh": "傳說"
+    },
+    {
+      "en": "Tantris",
+      "zh": "坦特里斯"
+    },
+    {
+      "en": "Tarnished Brass Key",
+      "zh": "斑駁黃銅鑰匙"
+    },
+    {
+      "en": "Tarnished Mail",
+      "zh": "鏽蝕鎖甲"
+    },
+    {
+      "en": "Tarnished Sword",
+      "zh": "鏽蝕長劍"
+    },
+    {
+      "en": "Tattered Note",
+      "zh": "破爛紙條"
+    },
+    {
+      "en": "Teleporter",
+      "zh": "傳送器"
+    },
+    {
+      "en": "Templar",
+      "zh": "聖殿騎士"
+    },
+    {
+      "en": "Templar Guard",
+      "zh": "聖殿騎士守衛"
+    },
+    {
+      "en": "Templars",
+      "zh": "聖殿騎士"
+    },
+    {
+      "en": "Temple",
+      "zh": "神殿"
+    },
+    {
+      "en": "Temple of the Initiate",
+      "zh": "初階者神殿"
+    },
+    {
+      "en": "The Avenger",
+      "zh": "復仇者之劍"
+    },
+    {
+      "en": "The Mauler",
+      "zh": "粉碎者"
+    },
+    {
+      "en": "The Rapax King",
+      "zh": "拉帕克斯王"
+    },
+    {
+      "en": "The Rapax Prince",
+      "zh": "拉帕克斯王子"
+    },
+    {
+      "en": "The Rapax Queen",
+      "zh": "拉帕克斯女王"
+    },
+    {
+      "en": "The Ripper",
+      "zh": "開膛手"
+    },
+    {
+      "en": "Thermal Pineapple",
+      "zh": "熱能鳳梨彈"
+    },
+    {
+      "en": "Thieves Buckler",
+      "zh": "盜賊圓盾"
+    },
+    {
+      "en": "Thieves Dagger",
+      "zh": "盜賊匕首"
+    },
+    {
+      "en": "Throwing Knife",
+      "zh": "飛刀"
+    },
+    {
+      "en": "Throwing Stiletto",
+      "zh": "投擲短劍"
+    },
+    {
+      "en": "Thunder Stick",
+      "zh": "雷鳴杖"
+    },
+    {
+      "en": "Tincture of Shadows",
+      "zh": "暗影酊劑"
+    },
+    {
+      "en": "Tinker's Carryall Bracers",
+      "zh": "巧匠萬用護腕"
+    },
+    {
+      "en": "Tosei-Do (L)",
+      "zh": "當世胴(下)"
+    },
+    {
+      "en": "Tosei-Do (U)",
+      "zh": "當世胴(上)"
+    },
+    {
+      "en": "Tower",
+      "zh": "高塔"
+    },
+    {
+      "en": "Trade",
+      "zh": "交易"
+    },
+    {
+      "en": "Train",
+      "zh": "訓練"
+    },
+    {
+      "en": "Training",
+      "zh": "訓練"
+    },
+    {
+      "en": "Tramain",
+      "zh": "特拉曼"
+    },
+    {
+      "en": "Trang",
+      "zh": "泰朗族"
+    },
+    {
+      "en": "Trangs",
+      "zh": "泰朗族"
+    },
+    {
+      "en": "Transfer to Base",
+      "zh": "調派至主營地"
+    },
+    {
+      "en": "Trinity",
+      "zh": "三大神器"
+    },
+    {
+      "en": "Tripleshot Crossbow",
+      "zh": "三連發十字弩"
+    },
+    {
+      "en": "Trooper",
+      "zh": "機械騎兵"
+    },
+    {
+      "en": "Troopers",
+      "zh": "機械騎兵"
+    },
+    {
+      "en": "Trynnie",
+      "zh": "特林尼族"
+    },
+    {
+      "en": "Trynnie Breastplate",
+      "zh": "特林尼胸甲"
+    },
+    {
+      "en": "Trynnie Ghost",
+      "zh": "特林尼幽靈"
+    },
+    {
+      "en": "Trynnie Guard",
+      "zh": "特林尼守衛"
+    },
+    {
+      "en": "Trynnie Patrol",
+      "zh": "特林尼巡邏隊"
+    },
+    {
+      "en": "Trynnies",
+      "zh": "特林尼族"
+    },
+    {
+      "en": "Trynton",
+      "zh": "特林頓"
+    },
+    {
+      "en": "Ukpyr",
+      "zh": "烏克皮爾"
+    },
+    {
+      "en": "Umpani",
+      "zh": "安帕尼族"
+    },
+    {
+      "en": "Umpani Base Camp",
+      "zh": "安帕尼主營地"
+    },
+    {
+      "en": "Umpani Flag",
+      "zh": "安帕尼旗幟"
+    },
+    {
+      "en": "Umpani Guard",
+      "zh": "安帕尼守衛"
+    },
+    {
+      "en": "Umpani Harass",
+      "zh": "安帕尼巡邏兵"
+    },
+    {
+      "en": "Umpani Hut Hut",
+      "zh": "安帕尼操練兵"
+    },
+    {
+      "en": "Umpani Patrol",
+      "zh": "安帕尼巡邏隊"
+    },
+    {
+      "en": "Umpani Ship",
+      "zh": "安帕尼飛船"
+    },
+    {
+      "en": "Umpanis",
+      "zh": "安帕尼族"
+    },
+    {
+      "en": "Upper Monastery",
+      "zh": "修道院上層"
+    },
+    {
+      "en": "Urq",
+      "zh": "烏爾克"
+    },
+    {
+      "en": "Vacuum Pump",
+      "zh": "真空幫浦"
+    },
+    {
+      "en": "Valentine Necklace",
+      "zh": "情人節項鍊"
+    },
+    {
+      "en": "Vampire Bat Wing",
+      "zh": "吸血蝙蝠翼"
+    },
+    {
+      "en": "Vampire Chain",
+      "zh": "吸血鬼鎖鏈"
+    },
+    {
+      "en": "VapoRizer",
+      "zh": "蒸發射線儀"
+    },
+    {
+      "en": "Venom Crab Shell",
+      "zh": "毒蟹甲殼"
+    },
+    {
+      "en": "Venom Sac",
+      "zh": "毒囊"
+    },
+    {
+      "en": "Vi",
+      "zh": "薇‧多米娜"
+    },
+    {
+      "en": "Vi Domina",
+      "zh": "薇‧多米娜"
+    },
+    {
+      "en": "Viola D'Amore",
+      "zh": "柔音中提琴"
+    },
+    {
+      "en": "Vitriolic Warder",
+      "zh": "強酸防護符"
+    },
+    {
+      "en": "Voltage Amplifier",
+      "zh": "電壓放大器"
+    },
+    {
+      "en": "Vorpal Blade",
+      "zh": "斬首利刃"
+    },
+    {
+      "en": "Vulcan Hammer",
+      "zh": "火神戰錘"
+    },
+    {
+      "en": "Wakizashi",
+      "zh": "脅差"
+    },
+    {
+      "en": "Walriblade",
+      "zh": "沃爾里之刃"
+    },
+    {
+      "en": "Wand of Static",
+      "zh": "靜電魔杖"
+    },
+    {
+      "en": "Wand of Winds",
+      "zh": "狂風魔杖"
+    },
+    {
+      "en": "War",
+      "zh": "戰爭"
+    },
+    {
+      "en": "War Hammer",
+      "zh": "重戰錘"
+    },
+    {
+      "en": "War Scepter",
+      "zh": "戰爭權杖"
+    },
+    {
+      "en": "Wasp Wings",
+      "zh": "毒蜂翅膀"
+    },
+    {
+      "en": "Watchdog Alarm",
+      "zh": "看門狗警報器"
+    },
+    {
+      "en": "Water Cannon",
+      "zh": "高壓水砲"
+    },
+    {
+      "en": "Weapon",
+      "zh": "武器"
+    },
+    {
+      "en": "Weapons",
+      "zh": "武器"
+    },
+    {
+      "en": "Wheel Key",
+      "zh": "轉輪鑰匙"
+    },
+    {
+      "en": "Wilderness Clearing",
+      "zh": "荒野空地"
+    },
+    {
+      "en": "Winged Boots",
+      "zh": "飛翼之靴"
+    },
+    {
+      "en": "Winterwand",
+      "zh": "寒冬魔杖"
+    },
+    {
+      "en": "Wizard's Cone",
+      "zh": "巫師尖頂帽"
+    },
+    {
+      "en": "Wooden Dowel",
+      "zh": "木銷棍"
+    },
+    {
+      "en": "Wooden Plank",
+      "zh": "木板"
+    },
+    {
+      "en": "Woodsman's Axe",
+      "zh": "伐木斧"
+    },
+    {
+      "en": "Work",
+      "zh": "工作"
+    },
+    {
+      "en": "Wrist Rocket",
+      "zh": "腕力彈弓"
+    },
+    {
+      "en": "X-ray Chip",
+      "zh": "X光晶片"
+    },
+    {
+      "en": "X-Ray Scanner",
+      "zh": "X光掃描儀"
+    },
+    {
+      "en": "Yamir",
+      "zh": "亞米爾"
+    },
+    {
+      "en": "Yamir Alliance",
+      "zh": "亞米爾結盟書"
+    },
+    {
+      "en": "Yes",
+      "zh": "是"
+    },
+    {
+      "en": "Ymmu's Paw",
+      "zh": "亞穆之爪"
+    },
+    {
+      "en": "Z'Ant",
+      "zh": "贊特"
+    },
+    {
+      "en": "Z'Ant Alliance",
+      "zh": "贊特結盟書"
+    },
+    {
+      "en": "Z'Ant Reciprocal Alliance",
+      "zh": "贊特互惠同盟書"
+    },
+    {
+      "en": "Zant",
+      "zh": "贊特"
+    },
+    {
+      "en": "Zatoichi Bo",
+      "zh": "座頭市長棍"
+    },
+    {
+      "en": "Zip Gun",
+      "zh": "土製手槍"
+    },
+    {
+      "en": "Zizka Star",
+      "zh": "齊茲卡之星"
+    },
+    {
+      "en": "Zoo Shed Key",
+      "zh": "動物園棚舍鑰匙"
+    },
+    {
+      "en": "Zuzu Petals",
+      "zh": "祖祖花瓣"
+    },
+    {
+      "en": "Zweihander",
+      "zh": "雙手巨劍"
+    },
+    {
+      "en": "Zynaryx Plate",
+      "zh": "辛納里克斯板甲"
+    }
+  ]
+}

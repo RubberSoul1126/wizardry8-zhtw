@@ -1,0 +1,1636 @@
+{
+  "file": "ITEMDESC.DBS",
+  "count": 1000,
+  "entries": [
+    {
+      "id": 16,
+      "en": "When used, it creates a frigid ball of ice which explodes in a flurry of stinging pellets, damaging opponents within range of the detonation spot.",
+      "zh": "使用時會製造出一顆酷寒冰球，爆炸後四散出刺骨的冰雹彈片，對引爆點範圍內的敵人造成傷害。"
+    },
+    {
+      "id": 24,
+      "en": "When used in conversation, it attempts to magically influence someone who refuses to talk to the party to become more friendly.",
+      "zh": "在對話中使用時，會嘗試以魔法影響拒絕與隊伍交談的對象，使其態度變得更為友善。"
+    },
+    {
+      "id": 27,
+      "en": "When used, blazing fireballs burn opponents within the range of the detonation spot.",
+      "zh": "使用時會釋放出熾熱火球，灼燒引爆點範圍內的敵人。"
+    },
+    {
+      "id": 33,
+      "en": "When used, it tries to consume the air around all nearby creatures causing instant suffocation if successful.",
+      "zh": "使用時會嘗試吞噬周遭所有生物身旁的空氣，若成功將使目標瞬間窒息而死。"
+    },
+    {
+      "id": 34,
+      "en": "When used, spears of electrical energy painfully sear opponents in front of the caster.",
+      "zh": "使用時會射出電流能量長矛，劇烈電擊並灼傷施法者前方的敵人。"
+    },
+    {
+      "id": 42,
+      "en": "When used, it summons a swirling tornado to cut a path of destruction through creatures in front of the caster.",
+      "zh": "使用時會召喚出一股盤旋的龍捲風，在施法者前方的生物群中掃蕩出一條毀滅之路。"
+    },
+    {
+      "id": 43,
+      "en": "When used, the power harnessed in this staff will instantly restore lost magic energy to a single target.",
+      "zh": "使用時，這根法杖中蘊藏的力量會立即為單一目標回復損失的魔力。"
+    },
+    {
+      "id": 44,
+      "en": "When used, it deadens the air surrounding affected creatures, eliminating the transfer of sound waves, thus preventing their use of vocal magic.",
+      "zh": "使用時會使受影響生物周圍的空氣凝滯，阻斷聲波傳遞，藉此阻止目標施展需要吟唱的魔法。"
+    },
+    {
+      "id": 46,
+      "en": "Whoever drinks of this potent fluid may then breathe a cone of blistering acidic vapor on nearby opponents.",
+      "zh": "飲下這瓶強效藥液後，飲用者便能朝附近的敵人吐出扇形範圍的灼熱酸霧。"
+    },
+    {
+      "id": 47,
+      "en": "When consumed, gleaming blades emerge from the skin, forming a barrier which will wound any attacker that strikes against it.",
+      "zh": "飲用後，肌膚表面會浮現出閃耀的利刃並形成護盾，任何發動攻擊的敵人都會因此受傷。"
+    },
+    {
+      "id": 60,
+      "en": "When used, blazing fireballs burn opponents within the range of the detonation spot.",
+      "zh": "使用時會釋放出熾熱火球，灼燒引爆點範圍內的敵人。"
+    },
+    {
+      "id": 61,
+      "en": "When used, spears of electrical energy painfully sear opponents in front of the caster.",
+      "zh": "使用時會射出電流能量長矛，劇烈電擊並灼傷施法者前方的敵人。"
+    },
+    {
+      "id": 68,
+      "en": "When used, it creates a frigid ball of ice which explodes in a flurry of stinging pellets, damaging opponents within range of the detonation spot.",
+      "zh": "使用時會製造出一顆酷寒冰球，爆炸後四散出刺骨的冰雹彈片，對引爆點範圍內的敵人造成傷害。"
+    },
+    {
+      "id": 69,
+      "en": "An unusual potion of reciprocity causes any magical attacks upon the enchanted member to be copied and reflected back at the original caster. With each reflection, the enchantment grows weaker.",
+      "zh": "一種奇特的反彈藥水，能將施加於受附魔隊員身上的魔法攻擊複製並反射回原施法者。每反射一次，此附魔效果就會減弱。"
+    },
+    {
+      "id": 81,
+      "en": "When used, it causes a blindingly bright light to erupt from the targeted location, leaving affected opponents sightless and helpless.",
+      "zh": "使用時會在目標位置迸發出刺眼奪目的強光，使受影響的敵人陷入失明並失去反抗能力。"
+    },
+    {
+      "id": 85,
+      "en": "When used, spears of electrical energy painfully sear opponents in front of the caster.",
+      "zh": "使用時會射出電流能量長矛，劇烈電擊並灼傷施法者前方的敵人。"
+    },
+    {
+      "id": 86,
+      "en": "When used, it summons a black cloud of death to settle on opponents who are then continually subjected to the chance of instant death for the duration of the cloud's effect.",
+      "zh": "使用時會召喚出一片死亡黑霧籠罩敵人，在黑霧持續期間，範圍內的目標將不斷面臨即死的風險。"
+    },
+    {
+      "id": 87,
+      "en": "When used in conversation, it attempts to magically influence someone who refuses to talk to the party to become more friendly.",
+      "zh": "在對話中使用時，會嘗試以魔法影響拒絕與隊伍交談的對象，使其態度變得更為友善。"
+    },
+    {
+      "id": 88,
+      "en": "When used, it magically increases the party's armor class and aids their chances of hitting their targets.",
+      "zh": "使用時會以魔法提升全隊的護甲等級，並提高隊員命中目標的機率。"
+    },
+    {
+      "id": 100,
+      "en": "Creates a chilling gust of cold to cause damage to a single creature.",
+      "zh": "製造出一陣刺骨寒風，對單一生物造成傷害。"
+    },
+    {
+      "id": 101,
+      "en": "Creates small missiles of magical energy to inflict pure damage on opponents in front of the caster.",
+      "zh": "製造出數枚小型魔法能量飛彈，對施法者前方的敵人造成純粹傷害。"
+    },
+    {
+      "id": 102,
+      "en": "Creates small, but powerful missiles of magical energy to inflict pure damage on opponents in front of the caster.",
+      "zh": "製造出數枚小巧卻威力強大的魔法能量飛彈，對施法者前方的敵人造成純粹傷害。"
+    },
+    {
+      "id": 107,
+      "en": "When used, it creates an intense incendiary force, severely injuring all enemies in the surrounding area.",
+      "zh": "使用時會爆發出猛烈的焚燒之力，重創周圍區域的所有敵人。"
+    },
+    {
+      "id": 108,
+      "en": "Generates a jolting spark of electrical energy to zap one creature.",
+      "zh": "產生一道令人震顫的電流火花，電擊單一生物。"
+    },
+    {
+      "id": 109,
+      "en": "Generates a jolt of electrical energy to zap one creature.",
+      "zh": "產生一道電流能量衝擊，電擊單一生物。"
+    },
+    {
+      "id": 140,
+      "en": "A small battery probably used to power various devices.",
+      "zh": "一顆小型電池，或許可用於為各種裝置供電。"
+    },
+    {
+      "id": 254,
+      "en": "When used, it magically soothes the wounds of all party members.",
+      "zh": "使用時會以魔法撫平全體隊員的傷勢。"
+    },
+    {
+      "id": 255,
+      "en": "When used, it creates a cone of binding webs that may restrain enemies in front of the caster.",
+      "zh": "使用時會在施法者前方噴出扇形範圍的束縛蛛網，有機會纏縛住前方的敵人。"
+    },
+    {
+      "id": 256,
+      "en": "When used, it attempts to paralyze one opponent.",
+      "zh": "使用時會嘗試使一名敵人陷入麻痺。"
+    },
+    {
+      "id": 257,
+      "en": "When used, it tries to clear the air of any dangerous toxins, relieving the persistent effects caused by lingering clouds.",
+      "zh": "使用時會嘗試淨化空氣中的所有危險毒素，消除滯留毒霧所造成的持續效果。"
+    },
+    {
+      "id": 259,
+      "en": "When used, it tries to restore life to a dead character.",
+      "zh": "使用時會嘗試使一名陣亡角色重獲新生。"
+    },
+    {
+      "id": 260,
+      "en": "Whoever consumes this thickened liquid gains the benefit of a rock hard shell to significantly improves their armor class and absorbs some of the damage from the attacks that do get through.",
+      "zh": "飲下這瓶濃稠藥液的人將獲得堅如磐石的外殼庇護，大幅提升護甲等級，並吸收部分穿透防禦的攻擊傷害。"
+    },
+    {
+      "id": 262,
+      "en": "When used, it attempts to restore sanity to an insane or turncoated character.",
+      "zh": "使用時會嘗試讓陷入瘋狂或叛變狀態的角色恢復理智。"
+    },
+    {
+      "id": 263,
+      "en": "When used, it creates a piercing cone of high frequency sound waves which may cause injury to opponents within the targeted range.",
+      "zh": "使用時會發出一道尖銳刺耳的扇形高頻音波，對目標範圍內的敵人造成傷害。"
+    },
+    {
+      "id": 264,
+      "en": "A sip of this sweet, fragrant nectar will instantly restore lost magic energy.",
+      "zh": "輕啜一口這香甜芬芳的瓊漿，便能立即回復損失的魔力。"
+    },
+    {
+      "id": 265,
+      "en": "When used while in conversation, it tries to magically read the thoughts of the other person.",
+      "zh": "在對話中使用時，會嘗試以魔法讀取對方的內心想法。"
+    },
+    {
+      "id": 269,
+      "en": "The pungent odor of smelling salts can awaken a sleeper, or even rouse someone from unconsciousness.",
+      "zh": "嗅鹽刺鼻的氣味能喚醒沉睡者，甚至讓昏迷中的人重新清醒過來。"
+    },
+    {
+      "id": 273,
+      "en": "When used, it gives all party members extra energy to speed their movements and counteracts the effects of being Slowed.",
+      "zh": "使用時會賦予全體隊員額外能量以加快行動速度，並抵銷緩速效果。"
+    },
+    {
+      "id": 276,
+      "en": "When used, it tries to restore life to a dead character.",
+      "zh": "使用時會嘗試使一名陣亡角色重獲新生。"
+    },
+    {
+      "id": 277,
+      "en": "When used, it attempts to instantly kill a single opponent.",
+      "zh": "使用時會嘗試使單一敵人立即死亡。"
+    },
+    {
+      "id": 278,
+      "en": "When used, it magically soothes the wounds of a single character.",
+      "zh": "使用時會以魔法撫平單一角色的傷勢。"
+    },
+    {
+      "id": 280,
+      "en": "When used, its potent energy soothes the wounds and removes all conditions except death or draining from one target.",
+      "zh": "使用時，其強大能量能撫平單一目標的傷勢，並解除除死亡與衰弱以外的所有異常狀態。"
+    },
+    {
+      "id": 282,
+      "en": "A scattering of this magical dust over a single opponent evaporates the fluids which sustain life, doing serious damage.",
+      "zh": "將這種魔法塵粉灑在單一敵人身上，會蒸發目標體內維繫生命的體液，造成嚴重傷害。"
+    },
+    {
+      "id": 285,
+      "en": "When used, it tries to consume the air around all nearby creatures causing instant suffocation if successful.",
+      "zh": "使用時會嘗試吞噬周遭所有生物身旁的空氣，若成功將使目標瞬間窒息而死。"
+    },
+    {
+      "id": 286,
+      "en": "When used, it increases the party's resistance to magic from all 6 realms.",
+      "zh": "使用時會提升全隊對六大領域魔法的抗性。"
+    },
+    {
+      "id": 287,
+      "en": "When used, it causes spectral lasers to fire at opponents in range of the caster, causing any number of conditions or painful injuries.",
+      "zh": "使用時會向施法者射程內的敵人發射幽靈雷射，造成多種異常狀態或劇烈創傷。"
+    },
+    {
+      "id": 292,
+      "en": "When used, it creates a blast of mental energy which sears the brains of a group of opponents, causing damage and possibly leaving them insane.",
+      "zh": "使用時會釋放出一道心靈能量衝擊，灼燒一群敵人的大腦，造成傷害並可能使其陷入瘋狂。"
+    },
+    {
+      "id": 304,
+      "en": "When used, it magically soothes the wounds of a single character.",
+      "zh": "使用時會以魔法撫平單一角色的傷勢。"
+    },
+    {
+      "id": 305,
+      "en": "When used, it summons a black cloud of death to settle on opponents who are then continually subjected to the chance of instant death for the duration of the cloud's effect.",
+      "zh": "使用時會召喚出一片死亡黑霧籠罩敵人，在黑霧持續期間，範圍內的目標將不斷面臨即死的風險。"
+    },
+    {
+      "id": 306,
+      "en": "Produces a painfully loud sound of such high decibel level that opponents may be rendered unconscious or numb with terror.",
+      "zh": "發出分貝極高、令人痛苦不堪的巨響，可能使敵人陷入昏迷或因極度恐懼而呆若木雞。"
+    },
+    {
+      "id": 310,
+      "en": "When used, it tries to restore life to a dead character.",
+      "zh": "使用時會嘗試使一名陣亡角色重獲新生。"
+    },
+    {
+      "id": 317,
+      "en": "A good jolt of Pickmeup Potion restores both health and stamina to the drinker.",
+      "zh": "痛飲一口提神藥水 (Pickmeup Potion)，能同時為飲用者回復生命值與耐力。"
+    },
+    {
+      "id": 320,
+      "en": "These enchanted pipes produce a melody of such frightful discord that a group of creatures may become stricken with terror, reducing their ability to fight, or rendered totally unconscious.  Terrified opponents may also cower in fear or flee in terror.",
+      "zh": "這組附魔排笛能吹奏出極度刺耳不和諧的詭異旋律，使一群生物陷入恐懼而削弱戰鬥力，甚至完全昏迷。陷入恐懼的敵人也可能因畏懼而蜷縮不前，或驚慌逃竄。"
+    },
+    {
+      "id": 321,
+      "en": "Carefully tuned to produce just the right number of incorrect notes, any melody played with this instrument will be just enough to be an irritating distraction to those opponents in range of the musician.  Irritated opponents will be less able to attack and defend.",
+      "zh": "經過精心調音以製造出恰到好處的走音，任何以此樂器演奏的旋律都足以讓射程內的敵人感到煩躁分心。陷入焦躁的敵人其攻擊與防禦能力都會下降。"
+    },
+    {
+      "id": 322,
+      "en": "The voices of a group of opponents do not stand a chance of being heard over the magic of any melody played on this magical lyre.  Affected opponents are prevented from using their vocal magic while this instrument is in play.",
+      "zh": "這把魔法里拉琴演奏出的任何旋律都蘊含奇異魔力，能徹底壓過一群敵人的聲音。在樂器持續演奏期間，受影響的敵人將無法施展需要吟唱的魔法。"
+    },
+    {
+      "id": 323,
+      "en": "In perfect pitch and harmony, the lyrical sound of this instrument produces a curative effect to soothe the wounds of all party members.",
+      "zh": "這件樂器奏出音準完美、和諧悠揚的樂音，具有療癒功效，能撫平全體隊員的傷勢。"
+    },
+    {
+      "id": 324,
+      "en": "The dulcet tones of this lute can lull a group of opponents into peaceful slumber, leaving them incapable of attacking or defending.  The slumbering entity is likely to awaken should they take injury while sleeping.",
+      "zh": "這把魯特琴柔和悅耳的琴音能哄騙一群敵人進入安詳睡眠，使其無法攻擊或防禦。沉睡中的目標若在睡夢中受傷，很可能會因此驚醒。"
+    },
+    {
+      "id": 325,
+      "en": "The ponderous tones of this instrument quickly affect the mood of a group of enemies.  Those affected by the labored sound move at a slower speed and are less able to defend themselves and more likely to be hit.",
+      "zh": "這件樂器沉重遲緩的音調會迅速影響一群敵人的心緒。受沉悶樂音影響的目標行動速度會變慢，防禦能力下降且更容易被擊中。"
+    },
+    {
+      "id": 326,
+      "en": "The gods themselves cannot resist the angelic voice produced with this instrument. The entire party can bask in the glow of divine pleasure with increased armor class and improved chances of hitting their targets.",
+      "zh": "連諸神都難以抗拒這件樂器所奏出的天籟之音。全隊將沐浴在神聖的喜悅光輝中，提升護甲等級並提高命中目標的機率。"
+    },
+    {
+      "id": 327,
+      "en": "The mesmerizing wail of the siren may be directed at a group of creatures, driving those susceptible to pure insanity.",
+      "zh": "海妖攝人心魄的哀號可指向一群生物，讓意志薄弱的目標陷入徹底的瘋狂。"
+    },
+    {
+      "id": 328,
+      "en": "The angry tones produced by this instrument convert every note into a blazing fireball to burn opponents within range of the detonation spot.",
+      "zh": "這件樂器所奏出的狂怒樂音會將每一個音符化作熾熱火球，灼燒引爆點範圍內的敵人。"
+    },
+    {
+      "id": 329,
+      "en": "This astounding fluid seems adjust in supply to just satisfy the needs of each character, and when consumed, provides extra energy to speed movements and counteract the effects of being Slowed. ",
+      "zh": "這種令人驚嘆的液體似乎會自動調節份量，剛好滿足每位角色的需求；飲用後能提供額外能量以加快行動速度，並抵銷緩速效果。"
+    },
+    {
+      "id": 330,
+      "en": "The harmonious sound of this instrument cannot be tolerated by nearby undead, demonic or summoned creatures. Such demonspawn are likely to suffer intense wounds in response to such divine melodies.",
+      "zh": "附近的不死生物、惡魔或召喚生物都無法忍受這件樂器和諧的樂聲。這類妖魔在聽聞如此神聖的旋律後，往往會遭受劇烈創傷。"
+    },
+    {
+      "id": 331,
+      "en": "Magically tries to hold a lock's tumblers in the open position.  A user can sustain only one instance of the spell at a time.  When cast on a trapped chest, it tries to open the chest and circumvent the trap.",
+      "zh": "以魔法嘗試將鎖芯彈子固定在開啟位置。使用者一次僅能維持一個此法術的效果。對設有陷阱的寶箱施放時，會嘗試開啟寶箱並避開陷阱。"
+    },
+    {
+      "id": 332,
+      "en": "The mystical power of this stone will instantly restore lost magic energy.",
+      "zh": "這塊寶石蘊含的神秘力量能立即回復損失的魔力。"
+    },
+    {
+      "id": 333,
+      "en": "A weathered, but otherwise intact, banner which reads: \"Long Live the Helazoid.\"",
+      "zh": "一面飽經風霜但大致完好的旗幟，上面寫著：「海拉佐德 (Helazoid) 萬歲。」"
+    },
+    {
+      "id": 334,
+      "en": "This curative fluid attempts to relieve the drinker of the venomous effects of poison.",
+      "zh": "這種療癒藥液會嘗試為飲用者解除毒素所造成的中毒效果。"
+    },
+    {
+      "id": 335,
+      "en": "When consumed, this remedial fluid magically soothes small wounds.",
+      "zh": "飲用後，這種療傷藥液會以魔法撫平輕微的傷口。"
+    },
+    {
+      "id": 336,
+      "en": "When consumed, this remedial fluid magically soothes moderate wounds.",
+      "zh": "飲用後，這種療傷藥液會以魔法撫平中度的傷口。"
+    },
+    {
+      "id": 337,
+      "en": "When consumed, this remedial fluid magically soothes severe wounds.",
+      "zh": "飲用後，這種療傷藥液會以魔法撫平嚴重的傷口。"
+    },
+    {
+      "id": 338,
+      "en": "Empowers the drinker with a heroic burst of energy, increasing the chance to hit and damage an opponent, and enhancing the speed and armor class. ",
+      "zh": "賦予飲用者如英雄般爆發的能量，提高命中敵人的機率與傷害，同時強化速度與護甲等級。"
+    },
+    {
+      "id": 339,
+      "en": "A potent healing balm soothes wounds and removes all conditions except death or draining.",
+      "zh": "強效的療癒藥膏，能撫平傷勢並解除除死亡與衰弱以外的所有異常狀態。"
+    },
+    {
+      "id": 340,
+      "en": "The favorite tipple of Trynnies, serious drinkers, and the criminally insane, a Fuzzfas Fizzer will either cure you or kill you ... that is, if it doesn't explode while you're drinking it.",
+      "zh": "特林尼族 (Trynnie)、資深酒鬼與瘋狂罪犯的最愛——法茲法斯氣泡酒 (Fuzzfas Fizzer) 不是治好你，就是要你的命……前提是它沒在你喝的時候直接炸開。"
+    },
+    {
+      "id": 341,
+      "en": "A potent concoction attempts to cure the effects of poisoning.",
+      "zh": "一種強效配方藥劑，嘗試解除中毒效果。"
+    },
+    {
+      "id": 342,
+      "en": "A dusting of this powder over a single character attempts to cure the immobilizing conditions of paralysis and web.",
+      "zh": "將這種粉末灑在單一角色身上，可嘗試解除麻痺與纏縛等令人動彈不得的狀態。"
+    },
+    {
+      "id": 343,
+      "en": "Surrounds the party with a protective ring of fire which singes any opponent trying to get close.",
+      "zh": "在隊伍周圍環繞一圈防護火環，灼燒任何試圖靠近的敵人。"
+    },
+    {
+      "id": 344,
+      "en": "Aged for twenty years in genuine swamp muck by Trynnie brewmasters, this drink packs a powerful punch. While it won't raise the dead or cure the plague, it gives your system such a shock that lesser ailments are immediately purged.",
+      "zh": "由特林尼族 (Trynnie) 釀酒大師在正宗沼澤淤泥中陳釀二十年的烈酒，後勁十足。雖然它無法起死回生或治癒瘟疫，但喝下去對身體的強烈衝擊足以瞬間清除各種輕微病痛與不適。"
+    },
+    {
+      "id": 345,
+      "en": "A rejuvenating fluid restores a portion of stamina.",
+      "zh": "一種提振精力的藥液，能回復部分耐力。"
+    },
+    {
+      "id": 346,
+      "en": "A rejuvenating fluid restores a small amount of stamina.",
+      "zh": "一種提振精力的藥液，能回復少量耐力。"
+    },
+    {
+      "id": 347,
+      "en": "Attempts to cure any of the minor conditions of fear, sleep, blindness, nausea and irritation.",
+      "zh": "嘗試治療恐懼、睡眠、失明、噁心與焦躁等任何輕微異常狀態。"
+    },
+    {
+      "id": 348,
+      "en": "A mending potion attempts to cure disease.",
+      "zh": "一種調理藥水，嘗試治癒疾病。"
+    },
+    {
+      "id": 349,
+      "en": "Divine liquid sears unholy creatures of the undead and demonic varieties.",
+      "zh": "神聖液體，能灼傷不死生物與惡魔等邪穢存在。"
+    },
+    {
+      "id": 350,
+      "en": "Blazing fireballs burn opponents within the range of the detonation spot.",
+      "zh": "熾熱火球會灼燒引爆點範圍內的敵人。"
+    },
+    {
+      "id": 351,
+      "en": "A sweeping cloud of flaming cinders descends over targeted opponents causing lingering burning damage.",
+      "zh": "一片席捲而來的燃燒餘燼之雲降臨在目標敵人頭頂，造成持續性的灼燒傷害。"
+    },
+    {
+      "id": 352,
+      "en": "An acidic cloud drifts over enemies within the target area causing persistent damage over time.",
+      "zh": "一團酸霧飄蕩在目標區域內的敵人周圍，隨時間造成持續傷害。"
+    },
+    {
+      "id": 353,
+      "en": "Putrid odors assault opponents within range of the target area, painfully searing their lungs and possibly causing nausea or unconsciousness.",
+      "zh": "腐臭毒氣襲擊目標區域範圍內的敵人，劇烈灼傷其肺部，並可能導致噁心或昏迷。"
+    },
+    {
+      "id": 354,
+      "en": "Frigid balls of ice explode in a flurry of stinging pellets damaging opponents within range of the detonation spot.",
+      "zh": "酷寒冰球爆炸後四散出刺骨的冰雹彈片，對引爆點範圍內的敵人造成傷害。"
+    },
+    {
+      "id": 355,
+      "en": "A dusting of this fossilized powder may instantly kill a single target.",
+      "zh": "將這種化石粉末灑向單一目標，有機會使其立即死亡。"
+    },
+    {
+      "id": 356,
+      "en": "A black cloud of death settles on opponents who are continually subjected to the chance of instant death for the duration of the cloud's effect.",
+      "zh": "一片死亡黑霧籠罩敵人，在黑霧持續期間，範圍內的目標將不斷面臨即死的風險。"
+    },
+    {
+      "id": 357,
+      "en": "When thrown, a swirling tornado cuts a path of destruction through creatures in front of the caster.",
+      "zh": "投擲後會颳起一股盤旋的龍捲風，在施法者前方的生物群中掃蕩出一條毀滅之路。"
+    },
+    {
+      "id": 358,
+      "en": "This glimmering dust tries to lull a group of opponents into peaceful slumber, leaving them incapable of attacking or defending. The slumbering entity is likely to awaken should they take injury while sleeping.",
+      "zh": "這種閃閃發光的塵粉會嘗試哄騙一群敵人進入安詳睡眠，使其無法攻擊或防禦。沉睡中的目標若在睡夢中受傷，很可能會因此驚醒。"
+    },
+    {
+      "id": 359,
+      "en": "When thrown, an annoying irritant coats enemies in front of the caster, lessening their ability to attack and defend. ",
+      "zh": "投擲後，令人惱火的刺激物質會覆蓋施法者前方的敵人，削弱其攻擊與防禦能力。"
+    },
+    {
+      "id": 360,
+      "en": "A volatile mix of ingredients cause a blindingly bright light to erupt from the targeted location, leaving affected opponents sightless and helpless.",
+      "zh": "不穩定的混合配方會在目標位置迸發出刺眼奪目的強光，使受影響的敵人陷入失明並失去反抗能力。"
+    },
+    {
+      "id": 361,
+      "en": "A covering of this captivating dust may alter the loyalties of one opponent, causing them to change their allegiance to fight for the party.",
+      "zh": "將這種魅惑塵粉灑在一名敵人身上，有機會動搖其忠誠，使其倒戈轉而為隊伍作戰。"
+    },
+    {
+      "id": 362,
+      "en": "A covering of this dust over nearby undead, demonic or summoned creatures causes intense damage.",
+      "zh": "將這種塵粉灑在附近的不死生物、惡魔或召喚生物身上，會造成劇烈傷害。"
+    },
+    {
+      "id": 363,
+      "en": "When this disruptive powder is thrown, the air itself violently erupts causing, at minimum, fear, and possibly insanity, in nearby opponents.",
+      "zh": "投擲這種擾亂粉末時，空氣本身會劇烈震盪爆發，使附近的敵人至少陷入恐懼，甚至可能發瘋。"
+    },
+    {
+      "id": 364,
+      "en": "When thrown, this powder brings the force of a thousand hammers down upon a single target, causing severe injury and possibly unconsciousness.",
+      "zh": "投擲後，這種粉末會將千錘齊落般的重擊之力砸向單一目標，造成嚴重傷害並可能使其昏迷。"
+    },
+    {
+      "id": 365,
+      "en": "Although it is strong and sturdy, this length of vine is too short to be of any practical use by itself.",
+      "zh": "這段藤蔓雖然堅韌結實，但單獨使用實在太短，派不上實際用場。"
+    },
+    {
+      "id": 366,
+      "en": "Although it is strong and sturdy, this length of vine is too short to be of any practical use by itself.",
+      "zh": "這段藤蔓雖然堅韌結實，但單獨使用實在太短，派不上實際用場。"
+    },
+    {
+      "id": 367,
+      "en": "This long, sturdy rope is made from two lengths of Gooda Vine tied together.",
+      "zh": "這條又長又結實的繩索是由兩段古達藤 (Gooda Vine) 綁在一起製成的。"
+    },
+    {
+      "id": 368,
+      "en": "For those who study from Divine spellbook, this tome communicates all knowledge required to cast the Rest All spell and adds spell points to the Water realm.  Using Rest All, the caster gives a boost of rejuvenating energy which restores a portion of stamina to all members of the party.",
+      "zh": "對於研習神術法書的施法者而言，這本典籍傳授施放「全體恢復 (Rest All)」法術所需的全部知識，並增加水系領域的法力點數。使用「全體恢復 (Rest All)」時，施法者會釋放一股提振精力的能量，為全體隊員回復部分耐力。"
+    },
+    {
+      "id": 369,
+      "en": "For those who study from the Wizardry spellbook, this tome communicates all knowledge required to cast the Missile Shield spell and adds points to the Air realm.  Using Missile Shield, the caster erects a magical shield around the party which may deflect non-magical missiles fired at a single character.  It offers no protection against breath attacks directed at the entire party.",
+      "zh": "對於研習奧術法書的施法者而言，這本典籍傳授施放「投射物護盾 (Missile Shield)」法術所需的全部知識，並增加風系領域的法力點數。使用「投射物護盾 (Missile Shield)」時，施法者會在隊伍周圍架起魔法護盾，有機會偏折射向單一角色的非魔法遠程投射物，但對針對全隊的吐息攻擊不具防護效果。"
+    },
+    {
+      "id": 370,
+      "en": "For those who study from the Alchemy or Wizardry spellbooks, this tome communicates all knowledge required to cast the Knock Knock spell and adds points to the Earth realm.  Using Knock Knock, the caster magically tries to hold a lock's tumblers in the open position.  Number of tumblers affected is relative to the power level. A caster can only sustain one casting of the spell at a time.  When cast on a trapped chest, it tries to open the chest and circumvent the trap.",
+      "zh": "對於研習鍊金術或奧術法書的施法者而言，這本典籍傳授施放「開鎖術 (Knock Knock)」法術所需的全部知識，並增加土系領域的法力點數。使用「開鎖術 (Knock Knock)」時，施法者會以魔法嘗試將鎖芯彈子固定在開啟位置，受影響的彈子數量取決於威力等級。施法者一次僅能維持一個此法術的效果。對設有陷阱的寶箱施放時，會嘗試開啟寶箱並避開陷阱。"
+    },
+    {
+      "id": 371,
+      "en": "For those who study from the Psionic or Wizardry spellbooks, this tome communicates all knowledge required to cast the Detect Secrets spell and adds points to the Mental realm.  Using Detect Secrets, the caster heightens the perceptions of all party members, allowing them to easily spot hidden items or things out of the ordinary.  ",
+      "zh": "對於研習靈能或奧術法書的施法者而言，這本典籍傳授施放「偵測秘密 (Detect Secrets)」法術所需的全部知識，並增加心靈領域的法力點數。使用「偵測秘密 (Detect Secrets)」時，施法者會敏銳化全體隊員的感知，使他們能輕易發現隱藏物品或異於尋常的事物。"
+    },
+    {
+      "id": 372,
+      "en": "For those who study from the Psionic spellbook, this tome communicates all knowledge required to cast the Haste spell and adds points to the Fire realm.  Using Haste, the caster gives all party members extra energy to speed their movements and can counteract the effects of being Slowed. ",
+      "zh": "對於研習靈能法書的施法者而言，這本典籍傳授施放「加速術 (Haste)」法術所需的全部知識，並增加火系領域的法力點數。使用「加速術 (Haste)」時，施法者會賦予全體隊員額外能量以加快行動速度，並能抵銷緩速效果。"
+    },
+    {
+      "id": 373,
+      "en": "Magical energy itself cannot penetrate the aura produced by this instrument.  The party's resistance to magic from all 6 realms is increased while this instrument is in play.",
+      "zh": "這件樂器所散發的光環連魔法能量本身都無法穿透。在樂器持續演奏期間，全隊對六大領域魔法的抗性都會提升。"
+    },
+    {
+      "id": 374,
+      "en": "For those who study from Divine spellbook, this tome communicates all knowledge required to cast the Bless spell and adds spell points to the Divine realm.  Using Bless, the caster magically increases the party's armor class and aids their chances of hitting their targets.",
+      "zh": "對於研習神術法書的施法者而言，這本典籍傳授施放「祝福術 (Bless)」法術所需的全部知識，並增加神聖領域的法力點數。使用「祝福術 (Bless)」時，施法者會以魔法提升全隊的護甲等級，並提高隊員命中目標的機率。"
+    },
+    {
+      "id": 375,
+      "en": "For those who study from Divine or Psionic spellbooks, this tome communicates all knowledge required to cast the Charm spell and adds spell points to the Mental realm.  Using Charm, the caster attempts to magically influence an NPC to be more friendly towards the party.",
+      "zh": "對於研習神術或靈能法書的施法者而言，這本典籍傳授施放「魅惑術 (Charm)」法術所需的全部知識，並增加心靈領域的法力點數。使用「魅惑術 (Charm)」時，施法者會嘗試以魔法影響 NPC，使其對隊伍更為友善。"
+    },
+    {
+      "id": 376,
+      "en": "In perfect pitch and harmony, the lyrical sound of this instrument produces a curative effect to soothe the wounds of all party members.",
+      "zh": "這件樂器奏出音準完美、和諧悠揚的樂音，具有療癒功效，能撫平全體隊員的傷勢。"
+    },
+    {
+      "id": 377,
+      "en": "Extremely focused in its tones, this magical lute provides a potent healing balm to soothe the wounds and remove all conditions except death from one target.",
+      "zh": "這把魔法魯特琴的琴音極為凝練專注，能提供強效的療癒撫慰，治癒單一目標的傷勢並解除除死亡以外的所有異常狀態。"
+    },
+    {
+      "id": 378,
+      "en": "For those who study from Divine or Wizardry spellbooks, this tome communicates all knowledge required to cast the Remove Curse spell and adds spell points to the Divine realm.  If successful, divine intervention will allow a single character to remove all equipped cursed items.",
+      "zh": "對於研習神術或奧術法書的施法者而言，這本典籍傳授施放「解除詛咒 (Remove Curse)」法術所需的全部知識，並增加神聖領域的法力點數。若施放成功，神聖介入將讓單一角色得以卸下所有已裝備的受詛咒物品。"
+    },
+    {
+      "id": 379,
+      "en": "For those who study from Divine or Wizardry spellbooks, this tome communicates all knowledge required to cast the Banish spell and adds spell points to the Divine realm.  Using Banish, the caster summons divine energy to cause intense damage to all nearby undead, demonic or summoned creatures.",
+      "zh": "對於研習神術或奧術法書的施法者而言，這本典籍傳授施放「驅逐術 (Banish)」法術所需的全部知識，並增加神聖領域的法力點數。使用「驅逐術 (Banish)」時，施法者會召喚神聖能量，對附近所有不死生物、惡魔或召喚生物造成劇烈傷害。"
+    },
+    {
+      "id": 380,
+      "en": "The pervasive sound of this horn works in mystical ways to thin the armor and soften the skins of creatures making it easier for weapons to penetrate.",
+      "zh": "這支號角無孔不入的聲響以神秘的方式削薄生物的護甲並軟化其表皮，使武器更容易穿透防禦。"
+    },
+    {
+      "id": 381,
+      "en": "The crescendo of sound produced by this horn is merely a shadow of the intense incendiary force that can severely injure all enemies in the surrounding area.",
+      "zh": "這支號角逐漸高亢的號聲，只不過是隨之而來的猛烈焚燒之力的前奏，那股烈焰足以重創周圍區域的所有敵人。"
+    },
+    {
+      "id": 382,
+      "en": "For those who study from Divine or Psionic spellbooks, this tome communicates all knowledge required to cast the Identify Item spell and adds spell points to the Mental realm.  Using Identify Item, the caster attempts to reveal the true nature of unidentified items.  Power level is automatically calibrated to the complexity of the item.",
+      "zh": "對於研習神術或靈能法書的施法者而言，這本典籍傳授施放「鑑定物品 (Identify Item)」法術所需的全部知識，並增加心靈領域的法力點數。使用「鑑定物品 (Identify Item)」時，施法者會嘗試揭露未鑑定物品的真實性質，威力等級會依物品的複雜程度自動調整。"
+    },
+    {
+      "id": 383,
+      "en": "The chilling tones of this fiddle shoot straight to the core being of a group of opponents with the hope of causing paralysis.    ",
+      "zh": "這把小提琴森寒刺骨的琴音會直擊一群敵人的核心深處，企圖使其陷入麻痺。"
+    },
+    {
+      "id": 384,
+      "en": "When used, it increases the party's resistance to magic from all 6 realms.",
+      "zh": "使用時會提升全隊對六大領域魔法的抗性。"
+    },
+    {
+      "id": 385,
+      "en": "When used, small, but powerful missiles of magical energy inflict damage on opponents in front of the caster.",
+      "zh": "使用時會發射數枚小巧卻威力強大的魔法能量飛彈，對施法者前方的敵人造成傷害。"
+    },
+    {
+      "id": 386,
+      "en": "When used, it meddles with the mental perspective of a group of creatures, causing fear, which reduces their ability to fight, or in extreme cases, may cause complete unconsciousness.  Terrified opponents may cower in fear or flee in terror.",
+      "zh": "使用時會擾亂一群生物的心智認知，引發恐懼並削弱其戰鬥力，在極端情況下甚至可能使其完全昏迷。陷入恐懼的敵人可能會因畏懼而蜷縮不前，或驚慌逃竄。"
+    },
+    {
+      "id": 387,
+      "en": "The violent melodies created with this instrument can be virtually paralyzing to all nearby opponents.",
+      "zh": "這件樂器奏出的狂暴旋律幾乎能讓附近所有敵人徹底動彈不得。"
+    },
+    {
+      "id": 388,
+      "en": "When used, it targets a group of enemies and tries to reduce the speed at which a creature moves.  If affected, the creature is less able to defend itself and more likely to be hit.",
+      "zh": "使用時會鎖定一群敵人，嘗試降低其行動速度。受影響的生物防禦能力會下降，且更容易被擊中。"
+    },
+    {
+      "id": 389,
+      "en": "When used, it magically tries to hold a lock's tumblers in the open position.  Number of tumblers affected is relative to the power level. A caster can only sustain one casting of the spell at a time.  When cast on a trapped chest, it tries to open the chest and circumvent the trap.",
+      "zh": "使用時會以魔法嘗試將鎖芯彈子固定在開啟位置，受影響的彈子數量取決於威力等級。施法者一次僅能維持一個此法術的效果。對設有陷阱的寶箱施放時，會嘗試開啟寶箱並避開陷阱。"
+    },
+    {
+      "id": 390,
+      "en": "When used, it attempts to solidly freeze a group of monsters, causing paralysis.",
+      "zh": "使用時會嘗試將一群怪物徹底凍結，使其陷入麻痺。"
+    },
+    {
+      "id": 391,
+      "en": "When used, a vortex of stones emanate from the caster in a cone shaped barrage of pellets, doing damage to multiple targets.",
+      "zh": "使用時會從施法者處湧出碎石漩渦，化作扇形彈雨猛擊多個目標並造成傷害。"
+    },
+    {
+      "id": 392,
+      "en": "When used, it forms a magical shield of thickened air around the party which may deflect non-magical missiles fired at a single character. It offers no protection against breath attacks directed at the entire party.",
+      "zh": "使用時會在隊伍周圍形成一層由凝實空氣構成的魔法護盾，有機會偏折射向單一角色的非魔法遠程投射物，但對針對全隊的吐息攻擊不具防護效果。"
+    },
+    {
+      "id": 393,
+      "en": "When used, it creates a magic armor plating around the party, improving their armor class.",
+      "zh": "使用時會在隊伍周圍構築魔法護甲，提升全隊的護甲等級。"
+    },
+    {
+      "id": 394,
+      "en": "When used, it magically enhances the ability of all party members to hit their target and penetrate their opponent's armor.",
+      "zh": "使用時會以魔法強化全體隊員命中目標及穿透敵方護甲的能力。"
+    },
+    {
+      "id": 395,
+      "en": "When used, it gives all party members extra energy to speed their movements and counteract the effects of being Slowed.",
+      "zh": "使用時會賦予全體隊員額外能量以加快行動速度，並抵銷緩速效果。"
+    },
+    {
+      "id": 396,
+      "en": "When used, blazing fireballs burn opponents within the range of the detonation spot.",
+      "zh": "使用時會釋放出熾熱火球，灼燒引爆點範圍內的敵人。"
+    },
+    {
+      "id": 397,
+      "en": "They say music can tame the savage beast and this instrument puts it to the test.  The mesmerizing tones try to alter the loyalties of one opponent, causing them to change their allegiance to fight for the party.",
+      "zh": "人們常說音樂能馴服兇猛野獸，而這件樂器正將此言付諸檢驗。它迷人的音調會嘗試動搖一名敵人的忠誠，使其倒戈轉而為隊伍作戰。"
+    },
+    {
+      "id": 398,
+      "en": "Some days it seems as if nothing goes as planned, and the melodies produced with this instrument are no exception.  But this time poor performance is the desired result, and the dark cloud of bad luck that descends over opponents in the affected area, cursing every aspect of their performance, is exactly the result obtained.",
+      "zh": "有些日子彷彿諸事不順，這件樂器奏出的旋律也不例外。只不過這回糟糕透頂的表現正是刻意追求的結果——一片厄運烏雲將降臨在影響區域內的敵人頭頂，詛咒他們各方面的表現，完美達成預期效果。"
+    },
+    {
+      "id": 399,
+      "en": "Disorder and bedlam are on the agenda of this odd instrument, and the musical notes themselves erupt in a violent uproar causing at minimum fear, and possibly insanity, in nearby opponents.",
+      "zh": "混亂與騷動正是這件奇異樂器的拿手好戲；音符本身會爆發出狂暴的喧囂，使附近的敵人至少陷入恐懼，甚至可能發瘋。"
+    },
+    {
+      "id": 400,
+      "en": "The deadly tones of this song attempts to drain the life-force from a single opponent, transferring the stolen life energy to the most wounded party member. ",
+      "zh": "這首樂曲致命的音調會嘗試吸取單一敵人的生命力，並將竊取來的生命能量轉移給傷勢最重的隊員。"
+    },
+    {
+      "id": 401,
+      "en": "No one will mistake this harp as an angelic instrument as its powerful blast liquefies the brain of one opponent who, should they survive, will likely be left totally insane.",
+      "zh": "絕沒有人會把這架豎琴誤認為天使的樂器，因為它強大的衝擊波會讓一名敵人的大腦液化；就算目標僥倖生還，多半也會徹底發瘋。"
+    },
+    {
+      "id": 402,
+      "en": "When used, it tries to restore life to a dead character.",
+      "zh": "使用時會嘗試使一名陣亡角色重獲新生。"
+    },
+    {
+      "id": 403,
+      "en": "When used, it thins the armor and softens the skins of creatures making it easier for weapons to penetrate.",
+      "zh": "使用時會削薄生物的護甲並軟化其表皮，使武器更容易穿透防禦。"
+    },
+    {
+      "id": 404,
+      "en": "When used, a gigantic stone falls from above, squashing a single opponent.",
+      "zh": "使用時會有巨石從天而降，重重砸扁單一敵人。"
+    },
+    {
+      "id": 405,
+      "en": "When used, a deranging blast of mental energy tries to make a group of creatures go insane.",
+      "zh": "使用時會釋放出一道令人錯亂的心靈能量衝擊，嘗試讓一群生物陷入瘋狂。"
+    },
+    {
+      "id": 406,
+      "en": "If used successfully, divine intervention will allow a single character to remove all equipped cursed items.",
+      "zh": "若使用成功，神聖介入將讓單一角色得以卸下所有已裝備的受詛咒物品。"
+    },
+    {
+      "id": 407,
+      "en": "When used, a boost of rejuvenating energy restores a portion of stamina to all members of the party.",
+      "zh": "使用時會釋放一股提振精力的能量，為全體隊員回復部分耐力。"
+    },
+    {
+      "id": 408,
+      "en": "When used, it magically soothes the wounds of all party members.",
+      "zh": "使用時會以魔法撫平全體隊員的傷勢。"
+    },
+    {
+      "id": 409,
+      "en": "When used, strands of mental energy lash enemies in front of the caster inflicting damage.",
+      "zh": "使用時會抽出一束束心靈能量鞭擊施法者前方的敵人，造成傷害。"
+    },
+    {
+      "id": 419,
+      "en": "When used while in conversation, it tries to magically read the thoughts of the other person.",
+      "zh": "在對話中使用時，會嘗試以魔法讀取對方的內心想法。"
+    },
+    {
+      "id": 422,
+      "en": "The pass reads: \"LET IT BE KNOWN that the bearer represents the Brotherhood of the Ascension. Accord him all the honors and assistance due a member of our Order.\"",
+      "zh": "通行證上寫著：「茲證明持證人代表飛昇兄弟會 (Brotherhood of the Ascension)。請給予其本教團成員應享之一切禮遇與協助。」"
+    },
+    {
+      "id": 425,
+      "en": "When used, it attempts to reveal the true nature of unidentified items.  ",
+      "zh": "使用時會嘗試揭露未鑑定物品的真實性質。"
+    },
+    {
+      "id": 426,
+      "en": "For those who study from Divine or Psionic spellbooks, this tome communicates all knowledge required to cast the Divine Trap spell and adds spell points to the Mental realm.  Using Divine Trap, the caster provides a boost to the lock and traps skill, increasing the chances of identifying the trap elements and improving the results obtained when disarming the trap.",
+      "zh": "對於研習神術或靈能法書的施法者而言，這本典籍傳授施放「偵測陷阱 (Divine Trap)」法術所需的全部知識，並增加心靈領域的法力點數。使用「偵測陷阱 (Divine Trap)」時，施法者會強化開鎖與陷阱技能，提高辨識陷阱機關的機率，並改善解除陷阱的效果。"
+    },
+    {
+      "id": 427,
+      "en": "This enchanted cap gives the wearer limited skill with locks and traps - although a real burglar with any amount of skill wouldn't be caught dead wearing such a thing.",
+      "zh": "這頂附魔帽子能賦予配戴者有限的開鎖與陷阱技巧——不過任何稍有本事的真正竊賊，死也不會戴著這種東西招搖過市。"
+    },
+    {
+      "id": 428,
+      "en": "When used, it attempts to cure one character from poisoning.",
+      "zh": "使用時會嘗試解除單一角色的中毒狀態。"
+    },
+    {
+      "id": 429,
+      "en": "This miraculous substance can actually restore the dead to life. Simply sprinkle a little powder on the corpse, and the soul of the dearly departed will return from beyond the grave.",
+      "zh": "這種神奇的物質竟能讓死者起死回生。只需在遺體上輕灑少許粉末，逝者的靈魂便會自九泉之下歸來。"
+    },
+    {
+      "id": 432,
+      "en": "Creates violent ground tremors to cause severe damage to every opponent in the surrounding area.ponent in the surrounding area.",
+      "zh": "引發劇烈的地面震動，對周圍區域的所有敵人造成嚴重傷害。"
+    },
+    {
+      "id": 437,
+      "en": "For those who study from Divine, Wizardry or Alchemy spellbooks, this tome communicates all knowledge required to cast the Light spell and adds spell points to the Fire realm.  Using Light, the caster conjures a small flaming ball, lasting the entire day, to illuminate the area around the party.  The amount of illumination provided is dependent on power level.",
+      "zh": "對於研習神術、奧術或鍊金術法書的施法者而言，這本典籍傳授施放「光亮術 (Light)」法術所需的全部知識，並增加火系領域的法力點數。使用「光亮術 (Light)」時，施法者會召喚出一顆可持續一整天的小火球來照亮隊伍周圍區域，照明範圍取決於威力等級。"
+    },
+    {
+      "id": 438,
+      "en": "For those who study from Divine, Psionic or Alchemy spellbooks, this tome communicates all knowledge required to cast the Cure Lesser Condition spell and adds spell points to the Water realm.  Using Cure Lesser Condition, the caster attempts to cure one character from any of the minor conditions of fear, sleep, blindness, nausea and irritation.",
+      "zh": "對於研習神術、靈能或鍊金術法書的施法者而言，這本典籍傳授施放「治療輕微狀態 (Cure Lesser Condition)」法術所需的全部知識，並增加水系領域的法力點數。使用「治療輕微狀態 (Cure Lesser Condition)」時，施法者會嘗試替單一角色解除恐懼、睡眠、失明、噁心與焦躁等任何輕微異常狀態。"
+    },
+    {
+      "id": 439,
+      "en": "For those who study from Alchemy spellbook, this tome communicates all knowledge required to cast the Acid Splash spell and adds spell points to the Water realm.  Using Acid Splash, the caster invokes a small spray of burning acid to damage one creature.",
+      "zh": "對於研習鍊金術法書的施法者而言，這本典籍傳授施放「酸液噴濺 (Acid Splash)」法術所需的全部知識，並增加水系領域的法力點數。使用「酸液噴濺 (Acid Splash)」時，施法者會喚出一小股灼熱酸液噴灑而出，對單一生物造成傷害。"
+    },
+    {
+      "id": 440,
+      "en": "For those who study from Divine, Psionic or Alchemy spellbooks, this tome communicates all knowledge required to cast the Heal Wounds spell and adds spell points to the Divine realm.  Using Heal Wounds, the caster magically soothes the wounds of a single character.",
+      "zh": "對於研習神術、靈能或鍊金術法書的施法者而言，這本典籍傳授施放「治療傷口 (Heal Wounds)」法術所需的全部知識，並增加神聖領域的法力點數。使用「治療傷口 (Heal Wounds)」時，施法者會以魔法撫平單一角色的傷勢。"
+    },
+    {
+      "id": 441,
+      "en": "For those who study from Alchemy spellbook, this tome communicates all knowledge required to cast the Itching Skin spell and adds spell points to the Earth realm.  Using Itching Skin, the caster conjures an annoying irritant to coat the enemies in standing in the direction in which the spell is cast, lessening their ability to attack and defend. ",
+      "zh": "對於研習鍊金術法書的施法者而言，這本典籍傳授施放「皮膚發癢 (Itching Skin)」法術所需的全部知識，並增加土系領域的法力點數。使用「皮膚發癢 (Itching Skin)」時，施法者會喚出令人惱火的刺激物質，覆蓋施法方向上的敵人，削弱其攻擊與防禦能力。"
+    },
+    {
+      "id": 442,
+      "en": "For those who study from Psionic, Wizardry or Alchemy spellbooks, this tome communicates all knowledge required to cast the Sleep spell and adds spell points to the Air realm.  Using Sleep, the caster lulls a group of opponents into peaceful slumber, leaving them incapable of attacking or defending.  The slumbering entity is likely to awaken should they take injury while sleeping.",
+      "zh": "對於研習靈能、奧術或鍊金術法書的施法者而言，這本典籍傳授施放「睡眠術 (Sleep)」法術所需的全部知識，並增加風系領域的法力點數。使用「睡眠術 (Sleep)」時，施法者會哄騙一群敵人進入安詳睡眠，使其無法攻擊或防禦。沉睡中的目標若在睡夢中受傷，很可能會因此驚醒。"
+    },
+    {
+      "id": 443,
+      "en": "For those who study from Divine or Alchemy spellbooks, this tome communicates all knowledge required to cast the Stamina spell and adds spell points to the Water realm.  Using Stamina, the caster summons a rejuvenating boost of energy to restore a portion of stamina to a single target.",
+      "zh": "對於研習神術或鍊金術法書的施法者而言，這本典籍傳授施放「耐力恢復 (Stamina)」法術所需的全部知識，並增加水系領域的法力點數。使用「耐力恢復 (Stamina)」時，施法者會召喚一股提振精力的能量，為單一目標回復部分耐力。"
+    },
+    {
+      "id": 444,
+      "en": "For those who study from the Wizardry spellbook, this tome communicates all knowledge required to cast the Energy Blast spell and adds points to the Fire realm.  Using Energy Blast, the caster fires jolting sparks of electrical energy to zap one creature.",
+      "zh": "對於研習奧術法書的施法者而言，這本典籍傳授施放「能量震擊 (Energy Blast)」法術所需的全部知識，並增加火系領域的法力點數。使用「能量震擊 (Energy Blast)」時，施法者會發射令人震顫的電流火花電擊單一生物。"
+    },
+    {
+      "id": 445,
+      "en": "For those who study from the Wizardry spellbook, this tome communicates all knowledge required to cast the Frost spell and adds points to the Water realm.  Using Frost, the caster blows a chilling gust of cold to damage a single creature.",
+      "zh": "對於研習奧術法書的施法者而言，這本典籍傳授施放「寒霜術 (Frost)」法術所需的全部知識，並增加水系領域的法力點數。使用「寒霜術 (Frost)」時，施法者會吹出一陣刺骨寒風，對單一生物造成傷害。"
+    },
+    {
+      "id": 447,
+      "en": "For those who study from the Psionic or Wizardry spellbooks, this tome communicates all knowledge required to cast the Terror spell and adds points to the Mental realm.  Using Terror, the caster meddles with the mental perspective of a group of creatures, causing fear, which reduces their ability to fight, or in extreme cases, may cause complete unconsciousness.  Terrified opponents may cower in fear or flee in terror.",
+      "zh": "對於研習靈能或奧術法書的施法者而言，這本典籍傳授施放「恐懼術 (Terror)」法術所需的全部知識，並增加心靈領域的法力點數。使用「恐懼術 (Terror)」時，施法者會擾亂一群生物的心智認知，引發恐懼並削弱其戰鬥力，在極端情況下甚至可能使其完全昏迷。陷入恐懼的敵人可能會因畏懼而蜷縮不前，或驚慌逃竄。"
+    },
+    {
+      "id": 448,
+      "en": "For those who study from Divine spellbook, this tome communicates all knowledge required to cast the Make Wounds spell and adds spell points to the Divine realm.  Using Make Wounds, the caster inflicts magical damage to one opponent.",
+      "zh": "對於研習神術法書的施法者而言，這本典籍傳授施放「致傷術 (Make Wounds)」法術所需的全部知識，並增加神聖領域的法力點數。使用「致傷術 (Make Wounds)」時，施法者會對單一敵人造成魔法傷害。"
+    },
+    {
+      "id": 449,
+      "en": "For those who study from Divine or Psionic spellbooks, this tome communicates all knowledge required to cast the Paralyze spell and adds spell points to the Water realm.  Using Paralyze, the caster disables one opponent by solidifying the life fluids.  Duration of the paralysis is determined by power level.",
+      "zh": "對於研習神術或靈能法書的施法者而言，這本典籍傳授施放「麻痺術 (Paralyze)」法術所需的全部知識，並增加水系領域的法力點數。使用「麻痺術 (Paralyze)」時，施法者會藉由凝固生命體液使單一敵人失去行動能力，麻痺的持續時間取決於威力等級。"
+    },
+    {
+      "id": 457,
+      "en": "An ornate metal rod decorated with traditional Rapax carvings.",
+      "zh": "一根飾有傳統拉帕克斯族 (Rapax) 雕刻的華麗金屬棒。"
+    },
+    {
+      "id": 459,
+      "en": "The slip reads: \"FOR THE DEPOSIT OF: one key\"",
+      "zh": "收據上寫著：「寄存物品：鑰匙一把」"
+    },
+    {
+      "id": 460,
+      "en": "The slip reads, \"FOR DEPOSIT OF: one felt cap\"",
+      "zh": "收據上寫著：「寄存物品：毛氈帽一頂」"
+    },
+    {
+      "id": 461,
+      "en": "The slip reads, \"FOR DEPOSIT OF: one amulet.\"",
+      "zh": "收據上寫著：「寄存物品：護身符一枚。」"
+    },
+    {
+      "id": 462,
+      "en": "The ink on the slip is badly smudged. It appears to read, \"FOR DEPOSIT OF: one ?X.\"",
+      "zh": "收據上的墨跡嚴重暈開，看起來似乎寫著：「寄存物品：?X 一個。」"
+    },
+    {
+      "id": 464,
+      "en": "Fires a sweeping cloud of flaming cinders over targeted opponents causing lingering burning damage.",
+      "zh": "朝目標敵人噴射出一大片燃燒的餘燼雲霧，造成持續性的灼燒傷害。"
+    },
+    {
+      "id": 465,
+      "en": "Strangely enough, this wand is ice-cold to the touch. Stranger still, the tip of the wand looks rather like a key.",
+      "zh": "奇特的是，這根魔杖摸起來冰冷刺骨；更奇怪的是，魔杖的尖端看起來頗像一把鑰匙。"
+    },
+    {
+      "id": 466,
+      "en": "When used, a protective ring of fire surrounds the party and singes any opponent trying to get close.",
+      "zh": "使用時，一道具保護作用的烈焰之環會包圍隊伍，灼傷任何試圖靠近的敵人。"
+    },
+    {
+      "id": 468,
+      "en": "There's no writing in the book, only page after page of strange drawings. One shows a huge tree, with an even larger golden branch drawn above it. On the next page is a drawing of a potion bottle, some sort of leaves, and the golden branch from the other drawing. What this all means is anybody's guess.",
+      "zh": "這本書裡沒有任何文字，只有一頁又一頁奇異的圖畫。其中一頁畫著一棵參天巨樹，上方畫著一根更巨大的金色樹枝。下一頁則畫著一只藥水瓶、某種樹葉，以及前一幅畫裡的那根金色樹枝。這一切究竟代表什麼，誰也說不準。"
+    },
+    {
+      "id": 469,
+      "en": "When used, a surge of mental energy comes down like a hammer upon a single target, causing severe injury and possibly unconsciousness.",
+      "zh": "使用時，一股猛烈的心靈能量宛如重錘般砸向單一目標，造成重創，並可能使其陷入昏迷。"
+    },
+    {
+      "id": 474,
+      "en": "The Rapax consider Bonecrusher Brew to be a great delicacy. Of course, the Rapax consider pillaging to be a legitimate sport, and blood splatters to be an art form, so you should take this with a grain of salt.",
+      "zh": "拉帕克斯族 (Rapax) 將碎骨烈酒 (Bonecrusher Brew) 視為無上珍饈。當然，拉帕克斯族 (Rapax) 也把劫掠當成正當運動、把鮮血噴濺當成藝術形式，所以這番評價聽聽就好。"
+    },
+    {
+      "id": 475,
+      "en": "For those who study from Alchemy spellbook, this tome communicates all knowledge required to cast the Blinding Flash spell and adds spell points to the Fire realm.  Using Blinding Flash, the caster directs a blindingly bright light to erupt from the targeted location, leaving affected opponents sightless and helpless. ",
+      "zh": "對研習鍊金術法術書的人而言，這本典籍能傳授施展「致盲閃光 (Blinding Flash)」法術所需的全部知識，並增加火系領域的法術點數。施展「致盲閃光」時，施法者會引導一道刺眼強光在目標位置爆發，使受影響的敵人目盲且無力反抗。"
+    },
+    {
+      "id": 476,
+      "en": "For those who study from the Psionic spellbook, this tome communicates all knowledge required to cast the Mind Stab spell and adds points to the Mental realm.  Using Mind Stab, a small jolt of mental energy damages one opponent, possibly causing insanity.",
+      "zh": "對研習靈能法術書的人而言，這本典籍能傳授施展「心靈穿刺 (Mind Stab)」法術所需的全部知識，並增加心靈領域的法術點數。施展「心靈穿刺」時，一道短促的心靈能量衝擊會傷害單一敵人，並可能使其陷入瘋狂。"
+    },
+    {
+      "id": 477,
+      "en": "For those who study from Alchemy spellbook, this tome communicates all knowledge required to cast the Dracon Breath spell and adds spell points to the Water realm.  Using Dracon Breath, the caster gives the target the ability to breathe a cone of blistering acidic vapor on nearby opponents.",
+      "zh": "對研習鍊金術法術書的人而言，這本典籍能傳授施展「龍裔吐息 (Dracon Breath)」法術所需的全部知識，並增加水系領域的法術點數。施展「龍裔吐息」時，施法者賦予目標噴吐錐形灼熱酸霧的能力，藉此攻擊附近的敵人。"
+    },
+    {
+      "id": 478,
+      "en": "For those who study from the Wizardry spellbook, this tome communicates all knowledge required to cast the Enchanted Blade spell and adds points to the Divine realm.  Using Enchanted Blade, the caster magically enhances the ability of all party members to hit their target and penetrate their opponent's armor.",
+      "zh": "對研習奧術法術書的人而言，這本典籍能傳授施展「附魔利刃 (Enchanted Blade)」法術所需的全部知識，並增加神聖領域的法術點數。施展「附魔利刃」時，施法者以魔法強化全體隊員命中目標以及穿透敵人護甲的能力。"
+    },
+    {
+      "id": 479,
+      "en": "For those who study from Divine spellbook, this tome communicates all knowledge required to cast the Guardian Angel spell and adds spell points to the Divine realm.  Using Guardian Angel, the caster beckons a guardian angel to absorb the damage from any attack against the protected character.  The amount of damage that is absorbed by the guardian angel is dependent on power level.",
+      "zh": "對研習神術法術書的人而言，這本典籍能傳授施展「守護天使 (Guardian Angel)」法術所需的全部知識，並增加神聖領域的法術點數。施展「守護天使」時，施法者會召喚一位守護天使，為受保護的角色吸收來自任何攻擊的傷害。守護天使所能吸收的傷害量取決於施法威力等級。"
+    },
+    {
+      "id": 480,
+      "en": "For those who study from Divine spellbook, this tome communicates all knowledge required to cast the Holy Water spell and adds spell points to the Water realm.  Using Holy Water, the caster sends divine liquid to scorch unholy creatures of the undead and demonic varieties.",
+      "zh": "對研習神術法術書的人而言，這本典籍能傳授施展「聖水術 (Holy Water)」法術所需的全部知識，並增加水系領域的法術點數。施展「聖水術」時，施法者會降下神聖液體，灼燒不死生物與惡魔等邪惡魔物。"
+    },
+    {
+      "id": 481,
+      "en": "For those who study from the Psionic spellbook, this tome communicates all knowledge required to cast the Insanity spell and adds points to the Mental realm.  Using Insanity, the caster projects a deranging blast of mental energy that tries to make a group of creatures go insane. ",
+      "zh": "對研習靈能法術書的人而言，這本典籍能傳授施展「瘋狂術 (Insanity)」法術所需的全部知識，並增加心靈領域的法術點數。施展「瘋狂術」時，施法者會釋放一股擾亂神智的心靈能量衝擊，試圖讓一群生物陷入瘋狂。"
+    },
+    {
+      "id": 482,
+      "en": "For those who study from the Wizardry spellbook, this tome communicates all knowledge required to cast the Magic Missiles spell and adds points to the Divine realm.  Using Magic Missiles, the caster discharges small, but powerful missiles of magical energy to inflict damage on multiple opponents in the direction in which the spell is cast.",
+      "zh": "對研習奧術法術書的人而言，這本典籍能傳授施展「魔法飛彈 (Magic Missiles)」法術所需的全部知識，並增加神聖領域的法術點數。施展「魔法飛彈」時，施法者會朝施法方向發射數枚細小卻威力強大的魔法能量飛彈，對多名敵人造成傷害。"
+    },
+    {
+      "id": 483,
+      "en": "For those who study from Alchemy spellbook, this tome communicates all knowledge required to cast the Razor Cloak spell and adds spell points to the Water realm.  Using Razor Cloak, the caster conjures a cloak of gleaming blades to form around the protected member, wounding any attacker that strikes against it.",
+      "zh": "對研習鍊金術法術書的人而言，這本典籍能傳授施展「利刃斗篷 (Razor Cloak)」法術所需的全部知識，並增加水系領域的法術點數。施展「利刃斗篷」時，施法者會在受保護的隊員周身喚出一件由閃亮刀刃組成的斗篷，傷及任何攻擊該隊員的敵人。"
+    },
+    {
+      "id": 484,
+      "en": "For those who study from the Psionic or Wizardry spellbooks, this tome communicates all knowledge required to cast the Shrill Sound spell and adds points to the Air realm.  Using Shrill Sound, the caster projects a piercing cone of high frequency sound waves to injure opponents positioned in front of the caster.",
+      "zh": "對研習靈能或奧術法術書的人而言，這本典籍能傳授施展「刺耳尖嘯 (Shrill Sound)」法術所需的全部知識，並增加風系領域的法術點數。施展「刺耳尖嘯」時，施法者會釋放一道刺耳的錐形高頻音波，傷害位於施法者前方的敵人。"
+    },
+    {
+      "id": 486,
+      "en": "This military tag reads: \"I.U.F. Soldier. Sgt. Glumph.\"",
+      "zh": "這枚軍籍牌上寫著：「安帕尼帝國聯邦 (I.U.F.) 士兵‧格蘭夫中士 (Sgt. Glumph)。」"
+    },
+    {
+      "id": 488,
+      "en": "This powerful potion does not heal wounds. Instead, it restores hit points drained by mighty monsters. While renewal potions are expensive, they are the only known way to restore drained hit points.",
+      "zh": "這瓶強效藥水無法治療外傷，而是用來恢復被強大怪物吸取的生命值上限。雖然復甦藥水 (Renewal Potion) 價格昂貴，卻是目前已知唯一能恢復被吸取生命值的方法。"
+    },
+    {
+      "id": 492,
+      "en": "When used, it empowers a single target with a heroic burst of energy, increasing the chance to hit and damage an opponent, and enhancing the speed and armor class. ",
+      "zh": "使用時，它會為單一目標注入一股英勇的能量爆發，提高命中率與對敵人的傷害，同時強化速度與護甲等級。"
+    },
+    {
+      "id": 496,
+      "en": "When used, it tries to clear the air of any dangerous toxins, relieving the persistent effects caused by lingering clouds.",
+      "zh": "使用時，它會試圖淨化空氣中所有危險毒素，消除盤踞不散的毒雲所造成的持續性影響。"
+    },
+    {
+      "id": 499,
+      "en": "When used, it enchants a single target with the magical ability of reflection.  Any magical attack upon the enchanted character is copied and reflected back at the original caster. With each reflection, the enchantment grows weaker.",
+      "zh": "使用時，它會為單一目標附加魔法反射的能力。任何針對該受術角色的魔法攻擊都會被複製並反射回原施法者身上。每反射一次，這項附魔的效果便會減弱一些。"
+    },
+    {
+      "id": 500,
+      "en": "Mirror Armor magically reflects physical attacks. Although the wearer still takes damage normally, any damage done to the Mirror Armor is also returned back to the attacker. (Spells and missile attacks are not reflected.)",
+      "zh": "鏡面護甲 (Mirror Armor) 能以魔法反射物理攻擊。雖然穿戴者仍會正常承受傷害，但所有打在鏡面護甲上的傷害也會一併反彈給攻擊者。（法術與遠程投射攻擊無法被反射。）"
+    },
+    {
+      "id": 514,
+      "en": "The note reads: \"I have failed. The tomb is locked, and they caught me before I could find the key. To make matters worse, the damn Higardi only feed me once a day! At this rate I will starve to death in a matter of days. Tell the Templars that the weapons are still a threat to Al-Sedexus.\"",
+      "zh": "紙條上寫著：「我失敗了。墓穴上了鎖，我還沒找到鑰匙就被他們抓住了。更糟的是，這群該死的海加迪人 (Higardi) 一天只給我吃一頓飯！照這樣下去，不出幾天我就會活活餓死。請轉告聖殿騎士 (Templars)，那些武器對艾爾塞德克薩斯 (Al-Sedexus) 依然構成威脅。」"
+    },
+    {
+      "id": 515,
+      "en": "For those who study from the Psionic spellbook, this tome communicates all knowledge required to cast the Slow spell and adds points to the Water realm.  Using Slow, the caster targets a group of opponents, hoping to reduce the speed at which a creature moves, making them less able to defend themselves and more likely to be hit. ",
+      "zh": "對研習靈能法術書的人而言，這本典籍能傳授施展「緩速術 (Slow)」法術所需的全部知識，並增加水系領域的法術點數。施展「緩速術」時，施法者會鎖定一群敵人，試圖降低生物的移動速度，使其更難防禦並更容易被擊中。"
+    },
+    {
+      "id": 516,
+      "en": "For those who study from Wizardry or Alchemy spellbooks, this tome communicates all knowledge required to cast the Sonic Boom spell and adds spell points to the Air realm.  Using Sonic Boom, the caster projects a painfully loud sound of such high decibel level that it may render opponents unconscious or numb with terror.",
+      "zh": "對研習奧術或鍊金術法術書的人而言，這本典籍能傳授施展「音爆術 (Sonic Boom)」法術所需的全部知識，並增加風系領域的法術點數。施展「音爆術」時，施法者會釋放出高分貝的刺耳巨響，可能使敵人陷入昏迷或因恐懼而麻木。"
+    },
+    {
+      "id": 517,
+      "en": "For those who study from Divine or Wizardry spellbooks, this tome communicates all knowledge required to cast the Web spell and adds spell points to the Earth realm.  Using Web, the caster conjures a sticky web which is fired in a cone and may restrain enemies in direction in which it is cast.",
+      "zh": "對研習神術或奧術法術書的人而言，這本典籍能傳授施展「蛛網術 (Web)」法術所需的全部知識，並增加土系領域的法術點數。施展「蛛網術」時，施法者會朝施法方向噴出一片錐形黏性蛛網，可能將敵人束縛在原地。"
+    },
+    {
+      "id": 518,
+      "en": "For those who study from Divine spellbook, this tome communicates all knowledge required to cast the Armor Plate spell and adds spell points to the Earth realm.  Using Armor Plate, the caster creates a magic armor plating around the party, improving their armor class.",
+      "zh": "對研習神術法術書的人而言，這本典籍能傳授施展「護甲術 (Armor Plate)」法術所需的全部知識，並增加土系領域的法術點數。施展「護甲術」時，施法者會在隊伍周身凝結一層魔法護甲，提升隊員的護甲等級。"
+    },
+    {
+      "id": 519,
+      "en": "For those who study from Psionic or Alchemy spellbooks, this tome communicates all knowledge required to cast the Chameleon spell and adds spell points to the Earth realm.  Using Chameleon, the caster creates a subtle camouflage to make it more difficult to be seen, making it seem as if you appeared out of nowhere when finally noticed by your opponent.  Chameleon has no effect during combat.",
+      "zh": "對研習靈能或鍊金術法術書的人而言，這本典籍能傳授施展「變色龍術 (Chameleon)」法術所需的全部知識，並增加土系領域的法術點數。施展「變色龍術」時，施法者會製造一層隱蔽偽裝，使隊伍更難被察覺，在最終被敵人發現時彷彿憑空出現一般。「變色龍術」在戰鬥中無效。"
+    },
+    {
+      "id": 520,
+      "en": "For those who study from Divine or Alchemy spellbooks, this tome communicates all knowledge required to cast the Cure Paralysis spell and adds spell points to the Water realm.  Using Cure Paralysis, the caster attempts to cure the immobilizing conditions of paralysis and web from one character.",
+      "zh": "對研習神術或鍊金術法術書的人而言，這本典籍能傳授施展「解除麻痺 (Cure Paralysis)」法術所需的全部知識，並增加水系領域的法術點數。施展「解除麻痺」時，施法者會試圖解除單一角色因麻痺與蛛網所導致的行動受限狀態。"
+    },
+    {
+      "id": 521,
+      "en": "For those who study from Divine or Alchemy spellbooks, this tome communicates all knowledge required to cast the Cure Poison spell and adds spell points to the Air realm.  Using Cure Poison, the caster attempts to cure one character from poisoning.",
+      "zh": "對研習神術或鍊金術法術書的人而言，這本典籍能傳授施展「解毒術 (Cure Poison)」法術所需的全部知識，並增加風系領域的法術點數。施展「解毒術」時，施法者會試圖為單一角色解除中毒狀態。"
+    },
+    {
+      "id": 522,
+      "en": "For those who study from the Wizardry spellbook, this tome communicates all knowledge required to cast the Fireball spell and adds points to the Fire realm.  Using Fireball, the caster launches blazing fireballs to burn opponents within the range of the detonation spot.",
+      "zh": "對研習奧術法術書的人而言，這本典籍能傳授施展「火球術 (Fireball)」法術所需的全部知識，並增加火系領域的法術點數。施展「火球術」時，施法者會發射熊熊燃燒的火球，灼傷爆炸點範圍內的所有敵人。"
+    },
+    {
+      "id": 523,
+      "en": "For those who study from the Wizardry spellbook, this tome communicates all knowledge required to cast the Freeze Flesh spell and adds points to the Water realm.  Using Freeze Flesh, the caster attempts to solidly freeze a group of monsters, causing paralysis.",
+      "zh": "對研習奧術法術書的人而言，這本典籍能傳授施展「凍結血肉 (Freeze Flesh)」法術所需的全部知識，並增加水系領域的法術點數。施展「凍結血肉」時，施法者會試圖將一群怪物徹底冰封，使其陷入麻痺狀態。"
+    },
+    {
+      "id": 524,
+      "en": "For those who study from the Psionic spellbook, this tome communicates all knowledge required to cast the Hypnotic Lure spell and adds points to the Fire realm.  Using Hypnotic Lure, the caster conjures a strobing light to create an enticing lure which draws opponents mindlessly towards it. ",
+      "zh": "對研習靈能法術書的人而言，這本典籍能傳授施展「催眠誘光 (Hypnotic Lure)」法術所需的全部知識，並增加火系領域的法術點數。施展「催眠誘光」時，施法者會喚出一道閃爍光芒製造誘人的陷阱，使敵人失去理智般朝光芒走去。"
+    },
+    {
+      "id": 525,
+      "en": "For those who study from Divine spellbook, this tome communicates all knowledge required to cast the Magic Screen spell and adds spell points to the Divine realm.  Using Magic Screen, the caster increases the party's resistance to magic from all 6 realms.",
+      "zh": "對研習神術法術書的人而言，這本典籍能傳授施展「魔法屏障 (Magic Screen)」法術所需的全部知識，並增加神聖領域的法術點數。施展「魔法屏障」時，施法者會提升全體隊員對六大領域魔法的抗性。"
+    },
+    {
+      "id": 526,
+      "en": "For those who study from the Psionic spellbook, this tome communicates all knowledge required to cast the Mindread spell and adds points to the Mental realm.  Using Mindread, the caster tries to magically draw thoughts from the head of an NPC.",
+      "zh": "對研習靈能法術書的人而言，這本典籍能傳授施展「讀心術 (Mindread)」法術所需的全部知識，並增加心靈領域的法術點數。施展「讀心術」時，施法者會試圖以魔法從 NPC 的腦海中探取想法。"
+    },
+    {
+      "id": 527,
+      "en": "For those who study from Wizardry or Alchemy spellbooks, this tome communicates all knowledge required to cast the Noxious Fumes spell and adds spell points to the Air realm.  Using Noxious Fumes, the caster conjures putrid odors to assault opponents within range of the target area, painfully searing their lungs and possibly causing nausea or unconsciousness.",
+      "zh": "對研習奧術或鍊金術法術書的人而言，這本典籍能傳授施展「劇毒瘴氣 (Noxious Fumes)」法術所需的全部知識，並增加風系領域的法術點數。施展「劇毒瘴氣」時，施法者會喚出惡臭毒氣襲擊目標區域範圍內的敵人，劇烈灼傷他們的肺部，並可能造成噁心或昏迷。"
+    },
+    {
+      "id": 528,
+      "en": "For those who study from the Psionic spellbook, this tome communicates all knowledge required to cast the Psionic Fire spell and adds points to the Fire realm.  Using Psionic Fire, the caster projects a flaring cone of mental power, singeing the brains of creatures within range.",
+      "zh": "對研習靈能法術書的人而言，這本典籍能傳授施展「靈能之火 (Psionic Fire)」法術所需的全部知識，並增加火系領域的法術點數。施展「靈能之火」時，施法者會釋放一道熾熱的錐形心靈力量，炙烤範圍內生物的大腦。"
+    },
+    {
+      "id": 529,
+      "en": "For those who study from the Wizardry spellbook, this tome communicates all knowledge required to cast the Shadow Hound spell and adds points to the Air realm.  Using Shadow Hound, the caster summons ghostly watchdogs to alert the party to approaching monsters, awakening sleeping members and reducing the chance of being surprised.",
+      "zh": "對研習奧術法術書的人而言，這本典籍能傳授施展「暗影獵犬 (Shadow Hound)」法術所需的全部知識，並增加風系領域的法術點數。施展「暗影獵犬」時，施法者會召喚幽靈看門犬，在怪物逼近時向隊伍示警，喚醒沉睡中的隊員並降低遭到偷襲的機率。"
+    },
+    {
+      "id": 530,
+      "en": "For those who study from Divine or Psionic spellbooks, this tome communicates all knowledge required to cast the Silence spell and adds spell points to the Air realm.  Using Silence, the caster deadens the air surrounding affected creatures, eliminating the transfer of sound waves thus preventing their use of vocal magic.",
+      "zh": "對研習神術或靈能法術書的人而言，這本典籍能傳授施展「沉默術 (Silence)」法術所需的全部知識，並增加風系領域的法術點數。施展「沉默術」時，施法者會令受影響生物周圍的空氣歸於死寂，阻斷音波傳遞，從而阻止他們施展需要詠唱的魔法。"
+    },
+    {
+      "id": 531,
+      "en": "For those who study from Wizardry or Alchemy spellbooks, this tome communicates all knowledge required to cast the Whipping Rocks spell and adds spell points to the Earth realm.  Using Whipping Rocks, a vortex of stones emanates from the caster in a cone shaped barrage of pellets, doing damage to multiple targets.",
+      "zh": "對研習奧術或鍊金術法術書的人而言，這本典籍能傳授施展「狂石風暴 (Whipping Rocks)」法術所需的全部知識，並增加土系領域的法術點數。施展「狂石風暴」時，一股碎石漩渦會從施法者身前以錐形彈雨之勢呼嘯而出，對多個目標造成傷害。"
+    },
+    {
+      "id": 532,
+      "en": "For those who study from Alchemy spellbook, this tome communicates all knowledge required to cast the Acid Bomb spell and adds spell points to the Water realm.  Using Acid Bomb, the caster conjures an acidic cloud to drift over enemies within the target area causing persistent damage over time.",
+      "zh": "對研習鍊金術法術書的人而言，這本典籍能傳授施展「酸液炸彈 (Acid Bomb)」法術所需的全部知識，並增加水系領域的法術點數。施展「酸液炸彈」時，施法者會喚出一團酸性毒雲飄散在目標區域的敵人上空，隨著時間造成持續傷害。"
+    },
+    {
+      "id": 533,
+      "en": "For those who study from the Psionic or Wizardry spellbooks, this tome communicates all knowledge required to cast the Armormelt spell and adds points to the Earth realm.  Using Armormelt, the caster thins the armor and softens the skins of creatures making it easier for weapons to penetrate.",
+      "zh": "對研習靈能或奧術法術書的人而言，這本典籍能傳授施展「融甲術 (Armormelt)」法術所需的全部知識，並增加土系領域的法術點數。施展「融甲術」時，施法者會削薄敵人的護甲並軟化生物的皮膚，使武器更容易穿透防禦。"
+    },
+    {
+      "id": 534,
+      "en": "For those who study from Wizardry or Alchemy spellbooks, this tome communicates all knowledge required to cast the Crush spell and adds spell points to the Earth realm.  Using Crush, the caster conjures a gigantic stone to fall from above, squashing a single opponent.",
+      "zh": "對研習奧術或鍊金術法術書的人而言，這本典籍能傳授施展「巨石壓碎 (Crush)」法術所需的全部知識，並增加土系領域的法術點數。施展「巨石壓碎」時，施法者會召喚一塊巨石從天而降，狠狠壓垮單一敵人。"
+    },
+    {
+      "id": 535,
+      "en": "For those who study from Divine or Alchemy spellbooks, this tome communicates all knowledge required to cast the Cure Disease spell and adds spell points to the Water realm.  Using Cure Disease, the caster attempts to cure one character infected with disease.",
+      "zh": "對研習神術或鍊金術法術書的人而言，這本典籍能傳授施展「治療疾病 (Cure Disease)」法術所需的全部知識，並增加水系領域的法術點數。施展「治療疾病」時，施法者會試圖治癒單一感染疾病的角色。"
+    },
+    {
+      "id": 536,
+      "en": "For those who study from the Psionic spellbook, this tome communicates all knowledge required to cast the Ego Whip spell and adds points to the Mental realm.  Using Ego Whip, strands of mental energy lash enemies in the direction in which the spell is cast, inflicting damage.",
+      "zh": "對研習靈能法術書的人而言，這本典籍能傳授施展「自我鞭笞 (Ego Whip)」法術所需的全部知識，並增加心靈領域的法術點數。施展「自我鞭笞」時，數道心靈能量長鞭會朝施法方向抽打敵人，造成傷害。"
+    },
+    {
+      "id": 537,
+      "en": "For those who study from Wizardry or Alchemy spellbooks, this tome communicates all knowledge required to cast the Element Shield spell and adds spell points to the Earth realm.  Using Element Shield, the caster enhances the party's resistance to elemental magic coming from the Earth, Air, Fire & Water realms.",
+      "zh": "對研習奧術或鍊金術法術書的人而言，這本典籍能傳授施展「元素護盾 (Element Shield)」法術所需的全部知識，並增加土系領域的法術點數。施展「元素護盾」時，施法者會強化全體隊員對來自土系、風系、火系與水系領域元素魔法的抗性。"
+    },
+    {
+      "id": 538,
+      "en": "For those who study from the Psionic spellbook, this tome communicates all knowledge required to cast the Eye for an Eye spell and adds points to the Divine realm.  Using Eye for an Eye, any magical attack upon the enchanted character is copied and reflected back at the original caster. With each reflection, the enchantment grows weaker.",
+      "zh": "對研習靈能法術書的人而言，這本典籍能傳授施展「以眼還眼 (Eye for an Eye)」法術所需的全部知識，並增加神聖領域的法術點數。施展「以眼還眼」時，任何針對受術角色的魔法攻擊都會被複製並反射回原施法者身上。每反射一次，這項附魔的效果便會減弱一些。"
+    },
+    {
+      "id": 539,
+      "en": "For those who study from Alchemy spellbook, this tome communicates all knowledge required to cast the Fire Bomb spell and adds spell points to the Fire realm.  Using Fire Bomb, a volatile mix of ingredients explodes damaging opponents within range of the detonation spot.",
+      "zh": "對研習鍊金術法術書的人而言，這本典籍能傳授施展「火焰炸彈 (Fire Bomb)」法術所需的全部知識，並增加火系領域的法術點數。施展「火焰炸彈」時，一團極不穩定的混合原料會猛烈引爆，傷害爆炸點範圍內的敵人。"
+    },
+    {
+      "id": 540,
+      "en": "For those who study from the Wizardry spellbook, this tome communicates all knowledge required to cast the Iceball spell and adds points to the Water realm.  Using Iceball, frigid balls of ice explode in a flurry of stinging pellets damaging opponents within range of the detonation spot.",
+      "zh": "對研習奧術法術書的人而言，這本典籍能傳授施展「冰球術 (Iceball)」法術所需的全部知識，並增加水系領域的法術點數。施展「冰球術」時，極寒冰球會爆裂成漫天刺骨冰雹，傷害爆炸點範圍內的敵人。"
+    },
+    {
+      "id": 541,
+      "en": "For those who study from Divine or Psionic spellbooks, this tome communicates all knowledge required to cast the Soul Shield spell and adds spell points to the Divine realm.  Using Soul Shield, the caster enhances the party's resistance to magic from the Divine and Mental realms.",
+      "zh": "對研習神術或靈能法術書的人而言，這本典籍能傳授施展「靈魂護盾 (Soul Shield)」法術所需的全部知識，並增加神聖領域的法術點數。施展「靈魂護盾」時，施法者會強化全體隊員對神聖與心靈領域魔法的抗性。"
+    },
+    {
+      "id": 542,
+      "en": "For those who study from Wizardry or Alchemy spellbooks, this tome communicates all knowledge required to cast the Summon Elemental spell and adds spell points to the Divine realm.  Using Summon Elemental, the caster calls to the realms of Earth, Air, Fire and Water to draw an elemental from one realm to fight for the party.  Each caster may sustain only one elemental at a time.",
+      "zh": "對研習奧術或鍊金術法術書的人而言，這本典籍能傳授施展「召喚元素 (Summon Elemental)」法術所需的全部知識，並增加神聖領域的法術點數。施展「召喚元素」時，施法者會呼喚土系、風系、火系或水系領域，從其中一個領域召來元素生物為隊伍作戰。每位施法者一次只能維持一隻元素生物。"
+    },
+    {
+      "id": 543,
+      "en": "For those who study from Divine spellbook, this tome communicates all knowledge required to cast the Superman spell and adds spell points to the Water realm.  Using Superman, the caster empowers a single target with a heroic burst of energy, increasing the chance to hit and damage an opponent, and enhancing the speed and armor class. ",
+      "zh": "對研習神術法術書的人而言，這本典籍能傳授施展「超人術 (Superman)」法術所需的全部知識，並增加水系領域的法術點數。施展「超人術」時，施法者會為單一目標注入一股英勇的能量爆發，提高命中率與對敵人的傷害，同時強化速度與護甲等級。"
+    },
+    {
+      "id": 544,
+      "en": "For those who study from Alchemy spellbook, this tome communicates all knowledge required to cast the Ring of Fire spell and adds spell points to the Fire realm.  Using Ring of Fire, the caster surrounds the party with a protective ring of fire which singes any opponent trying to get close.",
+      "zh": "對研習鍊金術法術書的人而言，這本典籍能傳授施展「烈焰之環 (Ring of Fire)」法術所需的全部知識，並增加火系領域的法術點數。施展「烈焰之環」時，施法者會在隊伍周圍築起一道具保護作用的火焰環，灼傷任何試圖靠近的敵人。"
+    },
+    {
+      "id": 545,
+      "en": "For those who study from Divine spellbook, this tome communicates all knowledge required to cast the Whirlwind spell and adds spell points to the Air realm.  Using Whirlwind, a swirling tornado cuts a path of destruction through creatures in front of the caster.",
+      "zh": "對研習神術法術書的人而言，這本典籍能傳授施展「旋風術 (Whirlwind)」法術所需的全部知識，並增加風系領域的法術點數。施展「旋風術」時，一道呼嘯旋轉的龍捲風會席捲施法者前方的生物，留下一道毀滅之路。"
+    },
+    {
+      "id": 546,
+      "en": "For those who study from the Wizardry spellbook, this tome communicates all knowledge required to cast the X-ray spell and adds points to the Mental realm.  Using X-ray, the caster magically reveals the position of creatures or other beings, and items, to the party in the form of small icons on the radar indicator. ",
+      "zh": "對研習奧術法術書的人而言，這本典籍能傳授施展「透視術 (X-ray)」法術所需的全部知識，並增加心靈領域的法術點數。施展「透視術」時，施法者會以魔法將周遭生物、其他存在與物品的位置，以小圖示的形式顯示在隊伍的雷達指示器上。"
+    },
+    {
+      "id": 547,
+      "en": "For those who study from the Alchemy spellbook, this tome communicates all knowledge required to cast the Body of Stone spell and adds points to the Earth realm.  Using Body of Stone, the caster creates a rock-hard shell to significantly improve the armor class of the protected target and absorb some of the damage from the attacks that do get through.",
+      "zh": "對研習鍊金術法術書的人而言，這本典籍能傳授施展「石化之軀 (Body of Stone)」法術所需的全部知識，並增加土系領域的法術點數。施展「石化之軀」時，施法者會造出一層堅如磐石的外殼，大幅提升受保護目標的護甲等級，並吸收部分穿透防禦的攻擊傷害。"
+    },
+    {
+      "id": 548,
+      "en": "For those who study from the Wizardry spellbook, this tome communicates all knowledge required to cast the Dehydrate spell and adds points to the Water realm.  Using Dehydrate, the caster evaporates the fluids which sustain life doing serious damage to a single opponent.",
+      "zh": "對研習奧術法術書的人而言，這本典籍能傳授施展「脫水術 (Dehydrate)」法術所需的全部知識，並增加水系領域的法術點數。施展「脫水術」時，施法者會蒸發維繫生命所需的體液，對單一敵人造成嚴重傷害。"
+    },
+    {
+      "id": 549,
+      "en": "For those who study from the Wizardry spellbook, this tome communicates all knowledge required to cast the Freeze All spell and adds points to the Water realm.  Using Freeze All, the caster tries to flash freeze all nearby opponents into a state of paralysis.",
+      "zh": "對研習奧術法術書的人而言，這本典籍能傳授施展「全體凍結 (Freeze All)」法術所需的全部知識，並增加水系領域的法術點數。施展「全體凍結」時，施法者會試圖將附近所有敵人瞬間冰封，使其陷入麻痺狀態。"
+    },
+    {
+      "id": 550,
+      "en": "For those who study from Divine spellbook, this tome communicates all knowledge required to cast the Heal All spell and adds spell points to the Divine realm.  Using Heal All, the caster magically soothes the wounds of all party members.",
+      "zh": "對研習神術法術書的人而言，這本典籍能傳授施展「全體治療 (Heal All)」法術所需的全部知識，並增加神聖領域的法術點數。施展「全體治療」時，施法者會以魔法撫平全體隊員的傷勢。"
+    },
+    {
+      "id": 551,
+      "en": "For those who study from the Psionic or Wizardry spellbooks, this tome communicates all knowledge required to cast the Hex spell and adds points to the Mental realm.  Using Hex, A dark cloud of bad luck descends over opponents in the affected area, cursing every aspect of their performance.",
+      "zh": "對研習靈能或奧術法術書的人而言，這本典籍能傳授施展「厄運詛咒 (Hex)」法術所需的全部知識，並增加心靈領域的法術點數。施展「厄運詛咒」時，一團代表厄運的黑雲會籠罩在受影響區域的敵人頭頂，詛咒其各方面的戰鬥表現。"
+    },
+    {
+      "id": 552,
+      "en": "For those who study from Divine spellbook, this tome communicates all knowledge required to cast the Instant Death spell and adds spell points to the Divine realm.  Using Instant Death, the caster attempts to instantly kill a single opponent.",
+      "zh": "對研習神術法術書的人而言，這本典籍能傳授施展「即死術 (Instant Death)」法術所需的全部知識，並增加神聖領域的法術點數。施展「即死術」時，施法者會試圖瞬間奪走單一敵人的性命。"
+    },
+    {
+      "id": 553,
+      "en": "For those who study from the Psionic spellbook, this tome communicates all knowledge required to cast the Psionic Blast spell and adds points to the Mental realm.  Using Psionic Blast, a blast of mental energy sears the brains of a group of opponents causing damage and possibly leaving them insane.",
+      "zh": "對研習靈能法術書的人而言，這本典籍能傳授施展「靈能衝擊 (Psionic Blast)」法術所需的全部知識，並增加心靈領域的法術點數。施展「靈能衝擊」時，一道心靈能量衝擊會灼傷一群敵人的大腦，造成傷害並可能使其陷入瘋狂。"
+    },
+    {
+      "id": 554,
+      "en": "For those who study from Divine or Alchemy spellbooks, this tome communicates all knowledge required to cast the Purify Air spell and adds spell points to the Air realm.  Using Purify Air, the caster tries to clear the air of any dangerous toxins, relieving the persistent effects caused by lingering clouds.",
+      "zh": "對研習神術或鍊金術法術書的人而言，這本典籍能傳授施展「淨化空氣 (Purify Air)」法術所需的全部知識，並增加風系領域的法術點數。施展「淨化空氣」時，施法者會試圖清除空氣中所有危險毒素，消除盤踞不散的毒雲所造成的持續性影響。"
+    },
+    {
+      "id": 555,
+      "en": "For those who study from any of the four spellbooks, this tome communicates all knowledge required to cast the Return to Portal spell and adds spell points to the Air realm.  Using Return to Portal, the party is returned to the personal portal position of the casting character.",
+      "zh": "對研習四大法術書任一系的人而言，這本典籍能傳授施展「返回傳送門 (Return to Portal)」法術所需的全部知識，並增加風系領域的法術點數。施展「返回傳送門」時，隊伍會傳送回施法角色所設定的個人傳送門位置。"
+    },
+    {
+      "id": 556,
+      "en": "For those who study from Divine or Psionic spellbooks, this tome communicates all knowledge required to cast the Sane Mind spell and adds spell points to the Mental realm.  Using Sane Mind, the caster attempts to restore sanity to an insane or turncoated character.",
+      "zh": "對研習神術或靈能法術書的人而言，這本典籍能傳授施展「恢復理智 (Sane Mind)」法術所需的全部知識，並增加心靈領域的法術點數。施展「恢復理智」時，施法者會試圖讓陷入瘋狂或叛變狀態的角色恢復神智。"
+    },
+    {
+      "id": 557,
+      "en": "For those who study from any of the four spellbooks, this tome communicates all knowledge required to cast the Set Portal spell and adds spell points to the Air realm.  Using Set Portal, a personal portal position is set for the casting character and, when not in battle, it may be returned to using Return to Portal.",
+      "zh": "對研習四大法術書任一系的人而言，這本典籍能傳授施展「設定傳送門 (Set Portal)」法術所需的全部知識，並增加風系領域的法術點數。施展「設定傳送門」時，會為施法角色標記一處個人傳送門位置，在非戰鬥狀態下可使用「返回傳送門 (Return to Portal)」回到此處。"
+    },
+    {
+      "id": 558,
+      "en": "For those who study from Alchemy spellbook, this tome communicates all knowledge required to cast the Toxic Cloud spell and adds spell points to the Air realm.  Using Toxic Cloud, A toxic cloud descends over the target area, inflicting opponents with oozing wounds and possibly causing nausea, poisoning or unconsciousness.",
+      "zh": "對研習鍊金術法術書的人而言，這本典籍能傳授施展「劇毒雲霧 (Toxic Cloud)」法術所需的全部知識，並增加風系領域的法術點數。施展「劇毒雲霧」時，一團毒雲會籠罩在目標區域上空，使敵人出現潰爛傷口，並可能導致噁心、中毒或昏迷。"
+    },
+    {
+      "id": 564,
+      "en": "An aged magical item used to summon creatures.",
+      "zh": "一件年代久遠的魔法道具，用來召喚生物。"
+    },
+    {
+      "id": 565,
+      "en": "These innocent pipes procure a piercing cone of high frequency sound waves to injure opponents in the targeted range.",
+      "zh": "這組看似無害的排笛能吹奏出刺耳的錐形高頻音波，傷害目標範圍內的敵人。"
+    },
+    {
+      "id": 567,
+      "en": "A top-heavy, rusted sledgehammer with a rotten wood handle. Might be sturdy enough to withstand a blow or two.",
+      "zh": "一把頭重腳輕、生鏽的長柄大錘，配著腐朽的木柄。或許還夠結實，能撐過一兩下重擊。"
+    },
+    {
+      "id": 569,
+      "en": "Crafted by Marten himself, this helm helps resist against insanity and other mental afflictions.",
+      "zh": "由馬丁 (Marten) 親手打造的頭盔，有助於抵抗瘋狂與其他心靈異常狀態。"
+    },
+    {
+      "id": 576,
+      "en": "It's easy to see how this shiny object caught the Trynnies' attention. Looking carefully at the ball, you spot three letters etched on it: \"H.L.L.\"",
+      "zh": "不難看出這件閃亮的小玩意為何會吸引特林尼族 (Trynnie) 的目光。仔細端詳這顆球體，你會發現上面刻著三個字母：「H.L.L.」。"
+    },
+    {
+      "id": 577,
+      "en": "The battered remains of a flight recorder black box are damaged beyond repair.",
+      "zh": "一具殘破不堪的飛航紀錄黑盒子殘骸，已徹底損毀無法修復。"
+    },
+    {
+      "id": 578,
+      "en": "A strange feeling of power emanates from this crystal globe.",
+      "zh": "這顆水晶球散發出一股奇異的力量感。"
+    },
+    {
+      "id": 579,
+      "en": "You experience a strange sensation as you examine the metal plate, like a sound that you can't quite make out. It's almost as if the plate were talking to you....",
+      "zh": "檢視這塊金屬板時，你感受到一種奇異的感覺，彷彿聽見一陣難以辨識的聲音，簡直就像這塊金屬板正在對你說話一樣……"
+    },
+    {
+      "id": 580,
+      "en": "You sense an unsettling pulse of power within the globe. Your eyes unfocus and your lose you balance. Whatever this is, it's powerful.",
+      "zh": "你感應到球體內部傳來一陣令人不安的能量脈動，頓時雙眼失焦、失去平衡。無論這究竟是什麼，它都蘊含著強大的力量。"
+    },
+    {
+      "id": 584,
+      "en": "The ponderous tones of this instrument quickly affect the mood of a group of enemies.  Those affected by the labored sound move at a slower speed and are less able to defend themselves and more likely to be hit.",
+      "zh": "這件樂器沉重遲緩的音調能迅速影響一群敵人的情緒。受此沉重樂聲影響的目標移動速度會變慢，更難以防禦，也更容易遭到擊中。"
+    },
+    {
+      "id": 585,
+      "en": "Both spirit and psyche are protected by the melodious tones of this instrument.  With each note, the party's resistance to magic from the Divine and Mental realms is enhanced.",
+      "zh": "這件樂器悠揚的樂音能同時護佑靈魂與心智。隨著每個音符響起，全體隊員對神聖與心靈領域魔法的抗性都會隨之提升。"
+    },
+    {
+      "id": 586,
+      "en": "When not involved in actual battle, an ambivalent entity may be so distracted by the harmonious sounds of this song that they may forget their reticence and become more friendly toward the party.",
+      "zh": "在非戰鬥狀態下，態度搖擺不定的對象可能會被這首曲子和諧的樂聲吸引，忘卻戒心，進而對隊伍變得更加友善。"
+    },
+    {
+      "id": 587,
+      "en": "Although the bullroarer is nothing more than a piece of wood on a string, the bellowing tones it produces are enough to move air itself.  A swirling tornado is created to cut a path of destruction through creatures in the targeted area.",
+      "zh": "雖然牛吼器 (Bullroarer) 不過是繫在繩子上的一片木板，但它發出的低沉咆哮聲足以撼動空氣本身，捲起一道龍捲風，在目標區域的生物間殺出一道毀滅之路。"
+    },
+    {
+      "id": 590,
+      "en": "The cacophony produced by this instrument may meddle with the mental perspective of a group of creatures, causing fear, which reduces their ability to fight, or in extreme cases, complete unconsciousness.  Terrified opponents may cower in fear or flee in terror.",
+      "zh": "這件樂器發出的刺耳噪音會干擾一群生物的心智感知，引發恐懼並削弱其戰鬥能力，在極端情況下甚至會使其徹底昏迷。陷入驚恐的敵人可能會畏縮不前，或驚慌逃竄。"
+    },
+    {
+      "id": 591,
+      "en": "When used, it causes violent ground tremors which cause severe damage to every opponent in the surrounding area.",
+      "zh": "使用時會引發劇烈地震，對周遭區域的每一名敵人造成嚴重傷害。"
+    },
+    {
+      "id": 592,
+      "en": "When used, it generates a jolting spark of electrical energy to zap one creature.",
+      "zh": "使用時會產生一道猛烈的電流火花，電擊單一生物。"
+    },
+    {
+      "id": 593,
+      "en": "When used, it generates a jolting spark of electrical energy to zap one creature.",
+      "zh": "使用時會產生一道猛烈的電流火花，電擊單一生物。"
+    },
+    {
+      "id": 595,
+      "en": "A flight recorder black box from a space ship.",
+      "zh": "一具來自太空船的飛航紀錄黑盒子。"
+    },
+    {
+      "id": 596,
+      "en": "Leather boots with hard metal spikes, particularly useful in slippery environments.",
+      "zh": "附有堅硬金屬釘爪的皮靴，在濕滑的環境中特別實用。"
+    },
+    {
+      "id": 597,
+      "en": "This astounding fluid seems adjust in supply to just satisfy the needs of each character, and when consumed, magically increases the party's armor class and aids their chances of hitting their targets.",
+      "zh": "這種令人驚奇的液體似乎會自動調整份量，恰好滿足每位角色的所需；飲用後能以魔法提升隊伍的護甲等級，並提高命中目標的機率。"
+    },
+    {
+      "id": 598,
+      "en": "A diabolical brew creates a guardian angel to absorb the damage from any attack.  ",
+      "zh": "一種邪門的秘釀，能喚出守護天使來吸收來自任何攻擊的傷害。"
+    },
+    {
+      "id": 599,
+      "en": "A base model Omnigun.",
+      "zh": "基本款的萬能槍 (Omnigun)。"
+    },
+    {
+      "id": 600,
+      "en": "An Omnigun adjusted to improve accuracy and speed. Additions: Dart Attachment.",
+      "zh": "經過調校以提升精準度與射速的萬能槍 (Omnigun)。加裝配件：飛鏢配件。"
+    },
+    {
+      "id": 601,
+      "en": "An Omnigun adjusted to improve speed. The built-in LaserFlash unit adds a small chance of blinding the target. Additions: Dart Attachment, LaserFlash Unit.",
+      "zh": "經過調校以提升射速的萬能槍 (Omnigun)。內建的雷射閃光裝置能帶來些微使目標目盲的機率。加裝配件：飛鏢配件、雷射閃光裝置。"
+    },
+    {
+      "id": 602,
+      "en": "An Omnigun adjusted to improve accuracy. The Blades Attachment allows you to use throwing knives as ammunition. Additions: Dart Attachment, LaserFlash Unit, Blades Attachment.",
+      "zh": "經過調校以提升精準度的萬能槍 (Omnigun)。飛刀配件讓你能夠將飛刀當作彈藥發射。加裝配件：飛鏢配件、雷射閃光裝置、飛刀配件。"
+    },
+    {
+      "id": 603,
+      "en": "An Omnigun adjusted to improve speed.  The enhanced LaserFlash unit gives a higher chance of blinding the enemy. Additions: Dart Attachment, LaserFlash Unit, Blades Attachment.",
+      "zh": "經過調校以提升射速的萬能槍 (Omnigun)。強化後的雷射閃光裝置提供更高的機率使敵人目盲。加裝配件：飛鏢配件、雷射閃光裝置、飛刀配件。"
+    },
+    {
+      "id": 604,
+      "en": "An Omnigun adjusted to improve speed. The K.O. Attachment gives you a small chance of knocking the enemy unconscious. Additions: Dart Attachment, LaserFlash Unit, Blades Attachment, K.O. Attachment .",
+      "zh": "經過調校以提升射速的萬能槍 (Omnigun)。擊暈配件讓你有些微機率將敵人打昏。加裝配件：飛鏢配件、雷射閃光裝置、飛刀配件、擊暈配件。"
+    },
+    {
+      "id": 605,
+      "en": "An Omnigun adjusted to improve accuracy. The Repeater gives you an additional shot per round. Additions: Dart Attachment, LaserFlash Unit, Blades Attachment, K.O. Attachment, Repeater.",
+      "zh": "經過調校以提升精準度的萬能槍 (Omnigun)。連發裝置讓你每回合能額外多射擊一次。加裝配件：飛鏢配件、雷射閃光裝置、飛刀配件、擊暈配件、連發裝置。"
+    },
+    {
+      "id": 606,
+      "en": "An Omnigun adjusted to improve speed. The Arrow and Quarrel attachment allows you to fire arrows and quarrels. Additions: Dart Attachment, LaserFlash Unit, Blades Attachment, Repeater, Arrow and Quarrel Attachment, K.O. Attachment.",
+      "zh": "經過調校以提升射速的萬能槍 (Omnigun)。弓箭與弩矢配件讓你能夠發射箭矢與弩矢。加裝配件：飛鏢配件、雷射閃光裝置、飛刀配件、連發裝置、弓箭與弩矢配件、擊暈配件。"
+    },
+    {
+      "id": 607,
+      "en": "An Omnigun adjusted to improve accuracy. The Kill Attachment gives you a small chance of killing your opponent in one shot. Additions: Dart Attachment, LaserFlash Unit, Blades Attachment, Repeater, Arrow and Quarrel Attachment, K.O. Attachment, Kill Attachment.",
+      "zh": "經過調校以提升精準度的萬能槍 (Omnigun)。必殺配件讓你有些微機率一槍擊斃敵人。加裝配件：飛鏢配件、雷射閃光裝置、飛刀配件、連發裝置、弓箭與弩矢配件、擊暈配件、必殺配件。"
+    },
+    {
+      "id": 608,
+      "en": "An Omnigun adjusted to improve accuracy and speed. Additions: Dart Attachment, LaserFlash Unit, Blades Attachment, Repeater, Arrow and Quarrel Attachment, K.O. Attachment, Kill Attachment.",
+      "zh": "經過調校以提升精準度與射速的萬能槍 (Omnigun)。加裝配件：飛鏢配件、雷射閃光裝置、飛刀配件、連發裝置、弓箭與弩矢配件、擊暈配件、必殺配件。"
+    },
+    {
+      "id": 609,
+      "en": "An Omnigun adjusted to improve speed. The enhanced Kill Attachment doubles your chance of an instant kill. Additions: Dart Attachment, LaserFlash Unit, Blades Attachment, Repeater, Arrow and Quarrel Attachment, K.O. Attachment, Kill Attachment.",
+      "zh": "經過調校以提升射速的萬能槍 (Omnigun)。強化後的必殺配件使你觸發一擊必殺的機率加倍。加裝配件：飛鏢配件、雷射閃光裝置、飛刀配件、連發裝置、弓箭與弩矢配件、擊暈配件、必殺配件。"
+    },
+    {
+      "id": 610,
+      "en": "An Omnigun adjusted to improve accuracy. The Armageddon Attachment gives you a small chance of inflicting a wide variety of conditions. Additions: Dart Attachment, Faster LaserFlash Unit, Blades Attachment, Repeater, Arrow and Quarrel Attachment, K.O. Attachment, Kill Attachment, Armageddon Attachment. Having finished your masterpiece, you're grateful you don't have to license it. It is now the perfect machine.",
+      "zh": "經過調校以提升精準度的萬能槍 (Omnigun)。末日配件讓你有些微機率對敵人附加各式各樣的異常狀態。加裝配件：飛鏢配件、疾速雷射閃光裝置、飛刀配件、連發裝置、弓箭與弩矢配件、擊暈配件、必殺配件、末日配件。完成這件曠世傑作後，你暗自慶幸不必去申請執照——它如今已是完美的終極機械。"
+    },
+    {
+      "id": 612,
+      "en": "The crystal globe feels lifeless and cheap in your hands. ",
+      "zh": "這顆水晶球握在手中顯得毫無生氣又廉價。"
+    },
+    {
+      "id": 627,
+      "en": "\"The T'Rang Empire is considering a truce with the Umpani for the purpose of exterminating the Dark Savant. How does the IUF respond? -- Z'Ant T'Rang.\"",
+      "zh": "「泰朗帝國 (T'Rang Empire) 正考慮與安帕尼族 (Umpani) 停戰，以共同殲滅黑暗智者 (Dark Savant)。安帕尼帝國聯邦 (IUF) 對此作何回應？——贊特‧泰朗 (Z'Ant T'Rang)。」"
+    },
+    {
+      "id": 628,
+      "en": "\"The Imperial Umpani Federation extends a limited offer of alliance with the T'Rang to help defeat the Dark Savant. We shall require your agreement. -- General Yamir.\"",
+      "zh": "「安帕尼帝國聯邦 (Imperial Umpani Federation) 謹向泰朗族 (T'Rang) 提出有限度同盟提議，以合力擊敗黑暗智者 (Dark Savant)。此事須獲貴方同意。——亞米爾將軍 (General Yamir)。」"
+    },
+    {
+      "id": 629,
+      "en": "\"Yes, Yamir, the T'Rang Empire agrees. This day, we shall accomplish what many thought impossible. -- Z'Ant T'Rang.\"",
+      "zh": "「是的，亞米爾 (Yamir)，泰朗帝國 (T'Rang Empire) 同意。今日，我們將成就眾人眼中的不可能。——贊特‧泰朗 (Z'Ant T'Rang)。」"
+    },
+    {
+      "id": 630,
+      "en": "\"On behalf of the Imperial Umpani Federation, I extend an offer of alliance between the Mook and the Umpani. Should such an alliance be acceptable, I should like to hear from you. General Yamir, IUF.",
+      "zh": "「本人謹代表安帕尼帝國聯邦 (Imperial Umpani Federation)，提議穆克人 (Mook) 與安帕尼族 (Umpani) 締結同盟。若貴方願接受此盟約，盼早日賜覆。安帕尼帝國聯邦 (IUF) 亞米爾將軍 (General Yamir)。」"
+    },
+    {
+      "id": 631,
+      "en": "\"The Mook Empire is grateful to receive your offer of an alliance. We gladly accept. -- Screg, Chief Officer, Mook Empire.\"",
+      "zh": "「穆克帝國 (Mook Empire) 非常感謝貴方提出的同盟提議，我們欣然接受。——穆克帝國首席官員‧斯克雷格 (Screg)。」"
+    },
+    {
+      "id": 632,
+      "en": "An EMP (Electro Magnetic Pulse) device specially programmed to bypass other electronic devices. It bears a small label reading: \"Property of the IUF.\"",
+      "zh": "一只經過特殊程式設定的電磁脈衝 (EMP) 裝置，能避開其他電子設備的干擾。上面貼著一張小標籤，寫著：「安帕尼帝國聯邦 (IUF) 財產。」"
+    },
+    {
+      "id": 634,
+      "en": "A collection of military ID tags bearing various names of soldiers, all now sadly missing in action.",
+      "zh": "一串軍籍識別牌，上面刻著多名士兵的名字，可惜他們如今全都於行動中失蹤。"
+    },
+    {
+      "id": 635,
+      "en": "An old, old badge bearing the insignia of the Higardi Lunar Legion and the name \"Marten\".",
+      "zh": "一枚非常古老的徽章，上面印有海加迪月神軍團 (Higardi Lunar Legion) 的紋章以及「馬丁 (Marten)」之名。"
+    },
+    {
+      "id": 637,
+      "en": "This is a STICK UP! Hand over ALL your money, or we'll blow your face off!",
+      "zh": "打劫！把所有的錢通通交出來，否則我們就轟爛你的臉！"
+    },
+    {
+      "id": 641,
+      "en": "A venom-filled sac from a Poison Seeker.",
+      "zh": "取自毒液追獵者 (Poison Seeker) 體內、裝滿毒液的毒囊。"
+    },
+    {
+      "id": 657,
+      "en": "Upon the base of the old stone idol, you read \"Beware the Crock!\"",
+      "zh": "在這尊古老石像的底座上，你讀到一行字：「小心克羅克 (Crock)！」"
+    },
+    {
+      "id": 658,
+      "en": "All that remains of the once-fearsome Raven Rapax.",
+      "zh": "昔日令人聞風喪膽的渡鴉拉帕克斯 (Raven Rapax) 所遺留的一切。"
+    },
+    {
+      "id": 659,
+      "en": "Party members will march to the beat of this drum to gain the benefits of extra speed and counteract the effects of being Slowed.",
+      "zh": "隊員隨著這面戰鼓的節拍行進時，將獲得額外速度加成，並抵消緩速效果。"
+    },
+    {
+      "id": 671,
+      "en": "A viscous, oily fluid. A small label bears the text: \"For Repair of RFS-class Android. Improper use voids all warranties.\"",
+      "zh": "一種濃稠油膩的液體。小標籤上印著：「專供 RFS 級仿生人 (RFS-class Android) 維修使用。不當使用將導致所有保固失效。」"
+    },
+    {
+      "id": 672,
+      "en": "\"The T'Rang Empire has learned that you possess a most interesting device. We extend the protection of our vast army of Watchers to you in return for your cooperation. Of course, we will need to view the object first. Yours, Z'Ant T'Rang.\"",
+      "zh": "「泰朗帝國 (T'Rang Empire) 獲悉你們持有一件極具價值的裝置。作為合作的回報，我們願派遣龐大的守望者 (Watchers) 大軍為你們提供庇護。當然，我們必須先檢視該物品。順頌時祺，贊特‧泰朗 (Z'Ant T'Rang)。」"
+    },
+    {
+      "id": 675,
+      "en": "When used, it attempts to instantly kill a single opponent.",
+      "zh": "使用時，它會試圖瞬間奪走單一敵人的性命。"
+    },
+    {
+      "id": 676,
+      "en": "A dagger so sharp and swift, it sometimes allows the user an extra swing during combat!",
+      "zh": "一把鋒利無比又迅捷的匕首，在戰鬥中有時能讓使用者額外多揮砍一次！"
+    },
+    {
+      "id": 682,
+      "en": "Duct tape is a Gadgeteers' best friend, even in combat. When thrown onto a nearby opponent, the sticky tape prevents the enemy from attacking. This can effectively paralyze the creature for several rounds while it attempts to remove the tape.",
+      "zh": "萬用膠帶是技師最得力的好夥伴，即使在戰鬥中也不例外。朝附近的敵人擲出後，黏性極強的膠帶能阻止敵人發動攻擊，在其設法撕除膠帶的數回合內有效使其陷入麻痺狀態。"
+    },
+    {
+      "id": 683,
+      "en": "The lightning rod stores up static electricity and releases it in a powerful burst at a single target.",
+      "zh": "這根避雷針能積蓄靜電，並朝單一目標釋放出威力強大的電流爆發。"
+    },
+    {
+      "id": 684,
+      "en": "Gadgeteers have modified this simple toy into a devilish way of distracting the enemy. By adding some suitably amplified sound effects, a gadgeteer's jack-in-the-box can strike terror into a large group of opponents.  In extreme cases, opponents may be rendered totally unconscious.",
+      "zh": "技師將這個簡單的玩具改造成一種狡猾的干擾裝置。加上恰到好處的擴音效果後，技師的驚嚇盒能讓一大群敵人心生恐懼；在極端情況下，甚至能令敵人徹底昏迷。"
+    },
+    {
+      "id": 685,
+      "en": "This high-powered flashlight allows gadgeteers to easily detect hidden items and other secrets.",
+      "zh": "這支高功率手電筒能讓技師輕鬆偵測隱藏物品與其他秘密。"
+    },
+    {
+      "id": 686,
+      "en": "With sophisticated trickery, the Gadgeteer projects a duplicate image to act as guardian angel and absorb damage from any attack against the protected character. The amount of damage that is absorbed by the guardian angel is dependent on the skill of the Gadgeteer.",
+      "zh": "技師運用精密的機關巧思投射出一個分身影像，宛如守護天使般為受保護的角色吸收來自任何攻擊的傷害。分身所能吸收的傷害量取決於技師的技能水準。"
+    },
+    {
+      "id": 687,
+      "en": "A seemingly empty bottle instead holds contents under such high pressure that, when released, produces a painfully loud sound of such high decibel level that it may render opponents unconscious or numb with terror.",
+      "zh": "這只看似空無一物的瓶子，其實封存著極高壓的氣體；一旦釋放，便會爆發出高分貝的刺耳巨響，可能使敵人陷入昏迷或因恐懼而麻木。"
+    },
+    {
+      "id": 688,
+      "en": "This sensitive device monitors the surrounding area for approaching monsters, awakening sleeping party members and reducing the chance of being surprised should any intruders attempt to disturb the party.",
+      "zh": "這個靈敏的裝置會持續監控周遭區域是否有怪物逼近，當任何不速之客試圖騷擾隊伍時，便會喚醒沉睡中的隊員，並降低遭到偷襲的機率。"
+    },
+    {
+      "id": 689,
+      "en": "This soothing device creates an enticing lure, drawing opponents mindlessly towards its comforting glow.",
+      "zh": "這個令人放鬆的裝置能散發出誘人的柔和光芒，吸引敵人失去理智般朝它走去。"
+    },
+    {
+      "id": 690,
+      "en": "With technical wizardry, the crafty Gadgeteer bends energy itself to create a protective armor plating around the party, improving their armor class. ",
+      "zh": "心靈手巧的技師運用巧奪天工的技術扭曲能量本身，在隊伍周身構築出一層防護裝甲，藉此提升隊員的護甲等級。"
+    },
+    {
+      "id": 691,
+      "en": "With an astounding ability to look through the molecular structure of any object, this unusual device reveals the position of creatures or other beings, and items, to the party in the form of small icons on the radar indicator.",
+      "zh": "這具奇特的裝置擁有穿透任何物體分子結構的驚人能力，能將生物、其他存在與物品的位置，以小圖示的形式顯示在隊伍的雷達指示器上。"
+    },
+    {
+      "id": 692,
+      "en": "With no need to look further than the results, this miraculous accessory empowers a single target with a heroic burst of energy, increasing the chance to hit and damage an opponent, and enhancing the speed and armor class. ",
+      "zh": "無須究其原理，單看成效便足以稱奇——這件神奇配件能為單一目標注入一股英勇的能量爆發，提高命中率與對敵人的傷害，同時強化速度與護甲等級。"
+    },
+    {
+      "id": 693,
+      "en": "A little bit of polish can go a long way, especially when it's magic polish.  Skillfully applied to a shiny surface, this magical device can be used to enchant a single target with the ability to copy any magical attack and reflect it back at the original caster. With each reflection, the enchantment grows weaker.",
+      "zh": "一點點拋光就能發揮莫大作用，尤其是魔法拋光劑。只要巧妙塗抹在光亮表面上，這具魔法裝置便能賦予單一目標複製任何魔法攻擊並反射回原施法者身上的能力。每反射一次，這項附魔的效果便會減弱一些。"
+    },
+    {
+      "id": 694,
+      "en": "Getting right to the point, this deadly device attempts to instantly kill a single opponent.",
+      "zh": "直切要害，毫不囉唆——這具致命裝置會試圖瞬間奪走單一敵人的性命。"
+    },
+    {
+      "id": 695,
+      "en": "Taking the Jack in the Box one step further, this advanced version goes beyond terror into pure insanity, doling out a hit a damage to a group of opponents in the process.",
+      "zh": "將驚嚇盒的創意推向極致，這個進階版本早已超越單純的恐懼，直逼徹底的瘋狂，同時還會對一群敵人造成實質傷害。"
+    },
+    {
+      "id": 696,
+      "en": "The aura of this miraculous stone soothes the wounds of all party members.",
+      "zh": "這顆神奇寶石散發的光暈能撫平全體隊員的傷勢。"
+    },
+    {
+      "id": 697,
+      "en": "A Gadgeteer's penchant for tinkering pays off in this creation.  When used on a single target, this nasty little object painfully raises the internal temperature of the entity, who if killed, will violently explode causing burning damage to any opponent unlucky enough to be standing nearby. ",
+      "zh": "技師熱愛敲敲打打的癖好在這件發明上開花結果。對單一目標使用後，這個狠毒的小玩意會劇烈升高目標體內溫度；若目標因此斃命，更會猛烈爆炸，對附近倒楣的敵人造成灼燒傷害。"
+    },
+    {
+      "id": 698,
+      "en": "This device delivers intense and highly concentrated beams of light that fire at opponents in front of the caster.  Only the Gadgeteer knows by what phenomenon this causes any number of conditions or painful injuries.",
+      "zh": "這具裝置會朝使用者前方的敵人發射強烈且高度集中的光束。至於這究竟是透過何種物理現象引發各式異常狀態或劇烈傷痛，恐怕只有技師自己才知道。"
+    },
+    {
+      "id": 699,
+      "en": "A little bit of science and a little bit of magic work together in this device which tries to restore life to a dead character",
+      "zh": "這具裝置結合了一點科學與一點魔法，試圖為陣亡的角色重喚生機。"
+    },
+    {
+      "id": 700,
+      "en": "The power of water should never be underestimated after the Gadgeteer turns this contraption on opponents to deliver an extreme tidal force causing extreme damage to enemies in the target area.",
+      "zh": "一旦技師啟動這具精巧裝置，釋放出排山倒海的狂潮力量，對目標區域的敵人造成毀滅性打擊，就再也沒人敢小覷水之威力了。"
+    },
+    {
+      "id": 701,
+      "en": "This handy little gizmo creates negative air pressure around all nearby opponents causing instant suffocation if successful.",
+      "zh": "這個輕巧實用的小裝置會在附近所有敵人周圍製造負氣壓，一旦成功便會令他們瞬間窒息。"
+    },
+    {
+      "id": 702,
+      "en": "The Gadgeteer can really shake things up with this all powerful hammer.  With a skillful touch, the Gadgeteer creates violent ground tremors causing severe damage to every opponent in the surrounding area.",
+      "zh": "技師靠這把威力驚人的重錘真能掀起一番天搖地動。只要手法得宜，就能引發劇烈地震，對周遭區域的每一名敵人造成嚴重傷害。"
+    },
+    {
+      "id": 712,
+      "en": "The liquid in the bottle emits an oddly soothing glow. However, the stuff smells so horrid that you'd never dream of drinking it.",
+      "zh": "瓶中的液體散發出一種奇異而令人安適的光芒。然而這東西聞起來實在臭得要命，你作夢也不會想喝下去。"
+    },
+    {
+      "id": 713,
+      "en": "The bottle contains a flourescent orange goo, which both looks and smells absolutely revolting. You'd rather swallow Hogar spit than drink this.",
+      "zh": "瓶子裡裝著一種螢光橘色的黏稠液體，無論外觀還是氣味都令人作嘔至極。你寧願吞下霍加獸 (Hogar) 的口水，也不願喝這玩意。"
+    },
+    {
+      "id": 743,
+      "en": "While most brews only give the drinker the illusion that he's twice the man he used to be, the remarkable thing about Doubleman Draught is that it actually works. Quaffing a Draught gives the drinker enhanced abilities for a short time.",
+      "zh": "大多數酒類只會讓飲者產生自己變強一倍的錯覺，但雙倍猛男特飲 (Doubleman Draught) 了不起的地方在於它真的有效。一飲而盡後，飲者的各項能力將在短時間內獲得強化。"
+    },
+    {
+      "id": 744,
+      "en": "It's perfectly normal for the world to look blurred and fuzzy after a few drinks. After drinking the Tincture of Shadows, however, your own vision remains perfectly clear. What changes is the way others see you: all they see is a fuzzy, wavering blob.  This makes the Tincture the favorite drink of thieves, assassins, and others who do not wish to be seen.",
+      "zh": "喝上幾杯後覺得整個世界模糊晃動再正常不過了，但飲下暗影藥酒 (Tincture of Shadows) 後，你自己的視線依然清晰無比；改變的是別人看你的方式——在他們眼中，你只是一團模糊晃動的黑影。這使得這款藥酒成為盜賊、刺客與其他不願曝光之人的最愛。"
+    },
+    {
+      "id": 745,
+      "en": "Two wires - one red, one yellow - that you scavenged from a dead T'Rang in the Marten's Bluff fortress. ",
+      "zh": "兩條電線——一條紅色、一條黃色——是你在馬丁斷崖 (Marten's Bluff) 要塞中從一具泰朗族 (T'Rang) 屍體上搜刮來的。"
+    },
+    {
+      "id": 746,
+      "en": "The label on this ancient bottle says that this is \"Eau D'Rapax number 10. Now with extra phermones!\"  Whatever it is, it smells really, really bad. You'd no sooner put this on your body than you would go skinny dipping in skunk juice.",
+      "zh": "這只古老瓶子上的標籤寫著：「拉帕克斯香水十號 (Eau D'Rapax number 10)，現已添加額外費洛蒙！」不管這究竟是什麼，它聞起來實在臭不可聞。你寧可去臭鼬液裡裸泳，也絕不會把這東西往身上擦。"
+    },
+    {
+      "id": 747,
+      "en": "A vivid blue flower that you found inside the fortress on Marten's Bluff.",
+      "zh": "一朵色澤鮮豔的藍色花朵，是你在馬丁斷崖 (Marten's Bluff) 要塞內找到的。"
+    },
+    {
+      "id": 750,
+      "en": "7--",
+      "zh": "7--"
+    },
+    {
+      "id": 751,
+      "en": "-4-",
+      "zh": "-4-"
+    },
+    {
+      "id": 752,
+      "en": "--0",
+      "zh": "--0"
+    },
+    {
+      "id": 753,
+      "en": "When used, it summons an intense incendiary force, severely injuring all enemies in the surrounding area.",
+      "zh": "使用時會召喚出一股猛烈的烈焰之力，重創周遭區域內的所有敵人。"
+    },
+    {
+      "id": 755,
+      "en": "When used, it attempts to magically influence someone who refuses to talk to the party to become more friendly.",
+      "zh": "使用時，它會試圖以魔法影響不願與隊伍交談的對象，使其態度變得更友善。"
+    },
+    {
+      "id": 758,
+      "en": "All Rapax are required to be familiar with the sword, and mages are no exception. Special blades are forged for spellcasters, blades that tap directly into the wielder's soul. For this reason, no Rapax mage will ever surrender his Mageblade.",
+      "zh": "所有拉帕克斯族 (Rapax) 都必須熟習劍術，法師也不例外。為施法者特別鍛造的利刃會直接連結持有者的靈魂。正因如此，沒有任何拉帕克斯法師會交出自己的法師之刃 (Mageblade)。"
+    },
+    {
+      "id": 759,
+      "en": "This tiny piece of leg armor was adorned some kind of doll or figurine. It's far too small for an ordinary person.",
+      "zh": "這件袖珍護腿曾裝飾在某種人偶或雕像上，對一般人而言實在太小了。"
+    },
+    {
+      "id": 760,
+      "en": "These tiny gloves once adorned some kind of doll or figurine. They're far too small for an ordinary person.",
+      "zh": "這雙袖珍手套曾裝飾在某種人偶或雕像上，對一般人而言實在太小了。"
+    },
+    {
+      "id": 763,
+      "en": "Magically trained shurikens which come back - gently - to their owner when thrown.",
+      "zh": "經過魔法馴服的手裡劍，擲出後會輕巧地飛回主人手中。"
+    },
+    {
+      "id": 770,
+      "en": "When used, a sweeping cloud of flaming cinders descends over targeted opponents causing lingering burning damage.",
+      "zh": "使用時，一大片燃燒的餘燼雲霧會籠罩在目標敵人上空，造成持續性的灼燒傷害。"
+    },
+    {
+      "id": 772,
+      "en": "When used, a gigantic stone falls from above, squashing a single opponent.",
+      "zh": "使用時，一塊巨石會從天而降，狠狠壓垮單一敵人。"
+    },
+    {
+      "id": 812,
+      "en": "When used, the power harnessed in this ring will instantly restore lost magic energy to a single target.",
+      "zh": "使用時，這枚戒指蘊含的力量會立即為單一目標恢復流失的魔法能量。"
+    },
+    {
+      "id": 818,
+      "en": "When used, a dark cloud of bad luck is summoned to descend over opponents in the affected area, cursing every aspect of their performance.",
+      "zh": "使用時，一團代表厄運的黑雲會被召喚至受影響區域的敵人頭頂，詛咒其各方面的戰鬥表現。"
+    }
+  ]
+}

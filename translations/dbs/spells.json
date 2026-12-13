@@ -1,0 +1,870 @@
+{
+  "file": "SPELLTABLES.DBS",
+  "count": 150,
+  "entries": [
+    {
+      "id": 0,
+      "max_len": 63,
+      "en": "None",
+      "zh": "無"
+    },
+    {
+      "id": 1,
+      "max_len": 63,
+      "en": "Acid Splash",
+      "zh": "強酸飛濺"
+    },
+    {
+      "id": 2,
+      "max_len": 63,
+      "en": "Bless",
+      "zh": "祝福術"
+    },
+    {
+      "id": 3,
+      "max_len": 63,
+      "en": "Charm",
+      "zh": "魅惑術"
+    },
+    {
+      "id": 4,
+      "max_len": 63,
+      "en": "Frost",
+      "zh": "寒霜術"
+    },
+    {
+      "id": 5,
+      "max_len": 63,
+      "en": "Energy Blast",
+      "zh": "能量衝擊"
+    },
+    {
+      "id": 6,
+      "max_len": 63,
+      "en": "Heal Wounds",
+      "zh": "治療傷勢"
+    },
+    {
+      "id": 7,
+      "max_len": 63,
+      "en": "Itching Skin",
+      "zh": "皮膚搔癢"
+    },
+    {
+      "id": 8,
+      "max_len": 63,
+      "en": "Light",
+      "zh": "照明術"
+    },
+    {
+      "id": 9,
+      "max_len": 63,
+      "en": "Make Wounds",
+      "zh": "創傷術"
+    },
+    {
+      "id": 10,
+      "max_len": 63,
+      "en": "Mind Stab",
+      "zh": "心靈刺擊"
+    },
+    {
+      "id": 11,
+      "max_len": 63,
+      "en": "Paralyze",
+      "zh": "麻痺術"
+    },
+    {
+      "id": 12,
+      "max_len": 63,
+      "en": "Sleep",
+      "zh": "睡眠術"
+    },
+    {
+      "id": 13,
+      "max_len": 63,
+      "en": "Stamina",
+      "zh": "耐力回復"
+    },
+    {
+      "id": 14,
+      "max_len": 63,
+      "en": "Terror",
+      "zh": "恐懼術"
+    },
+    {
+      "id": 15,
+      "max_len": 63,
+      "en": "Blinding Flash",
+      "zh": "致盲閃光"
+    },
+    {
+      "id": 16,
+      "max_len": 63,
+      "en": "Cure Lesser Cond",
+      "zh": "治癒輕微異常"
+    },
+    {
+      "id": 17,
+      "max_len": 63,
+      "en": "Detect Secrets",
+      "zh": "偵測隱密"
+    },
+    {
+      "id": 18,
+      "max_len": 63,
+      "en": "Divine Trap",
+      "zh": "探查陷阱"
+    },
+    {
+      "id": 19,
+      "max_len": 63,
+      "en": "Dracon Breath",
+      "zh": "龍裔吐息"
+    },
+    {
+      "id": 20,
+      "max_len": 63,
+      "en": "Enchanted Blade",
+      "zh": "附魔利刃"
+    },
+    {
+      "id": 21,
+      "max_len": 63,
+      "en": "Guardian Angel",
+      "zh": "守護天使"
+    },
+    {
+      "id": 22,
+      "max_len": 63,
+      "en": "Holy Water",
+      "zh": "聖水術"
+    },
+    {
+      "id": 23,
+      "max_len": 63,
+      "en": "Identify Item",
+      "zh": "鑑定物品"
+    },
+    {
+      "id": 24,
+      "max_len": 63,
+      "en": "Insanity",
+      "zh": "瘋狂術"
+    },
+    {
+      "id": 25,
+      "max_len": 63,
+      "en": "Magic Missiles",
+      "zh": "魔法飛彈"
+    },
+    {
+      "id": 26,
+      "max_len": 63,
+      "en": "Missile Shield",
+      "zh": "飛彈護盾"
+    },
+    {
+      "id": 27,
+      "max_len": 63,
+      "en": "Razor Cloak",
+      "zh": "利刃斗篷"
+    },
+    {
+      "id": 28,
+      "max_len": 63,
+      "en": "Shrill Sound",
+      "zh": "尖銳音波"
+    },
+    {
+      "id": 29,
+      "max_len": 63,
+      "en": "Slow",
+      "zh": "緩速術"
+    },
+    {
+      "id": 30,
+      "max_len": 63,
+      "en": "Sonic Boom",
+      "zh": "音爆"
+    },
+    {
+      "id": 31,
+      "max_len": 63,
+      "en": "Web",
+      "zh": "蛛網術"
+    },
+    {
+      "id": 32,
+      "max_len": 63,
+      "en": "Armorplate",
+      "zh": "魔法護甲"
+    },
+    {
+      "id": 33,
+      "max_len": 63,
+      "en": "Chameleon",
+      "zh": "變色龍"
+    },
+    {
+      "id": 34,
+      "max_len": 63,
+      "en": "Cure Paralysis",
+      "zh": "解除麻痺"
+    },
+    {
+      "id": 35,
+      "max_len": 63,
+      "en": "Cure Poison",
+      "zh": "解毒術"
+    },
+    {
+      "id": 36,
+      "max_len": 63,
+      "en": "Fireball",
+      "zh": "火球術"
+    },
+    {
+      "id": 37,
+      "max_len": 63,
+      "en": "Freeze Flesh",
+      "zh": "冰凍身軀"
+    },
+    {
+      "id": 38,
+      "max_len": 63,
+      "en": "Hypnotic Lure",
+      "zh": "催眠誘餌"
+    },
+    {
+      "id": 39,
+      "max_len": 63,
+      "en": "Knock Knock",
+      "zh": "開鎖術"
+    },
+    {
+      "id": 40,
+      "max_len": 63,
+      "en": "Magic Screen",
+      "zh": "魔法屏障"
+    },
+    {
+      "id": 41,
+      "max_len": 63,
+      "en": "Mindread",
+      "zh": "讀心術"
+    },
+    {
+      "id": 42,
+      "max_len": 63,
+      "en": "Noxious Fumes",
+      "zh": "惡臭毒氣"
+    },
+    {
+      "id": 43,
+      "max_len": 63,
+      "en": "Psionic Fire",
+      "zh": "靈能之火"
+    },
+    {
+      "id": 44,
+      "max_len": 63,
+      "en": "Rest All",
+      "zh": "全體休整"
+    },
+    {
+      "id": 45,
+      "max_len": 63,
+      "en": "Shadow Hound",
+      "zh": "暗影獵犬"
+    },
+    {
+      "id": 46,
+      "max_len": 63,
+      "en": "Silence",
+      "zh": "沉默術"
+    },
+    {
+      "id": 47,
+      "max_len": 63,
+      "en": "Whipping Rocks",
+      "zh": "飛石風暴"
+    },
+    {
+      "id": 48,
+      "max_len": 63,
+      "en": "Acid Bomb",
+      "zh": "強酸炸彈"
+    },
+    {
+      "id": 49,
+      "max_len": 63,
+      "en": "Armormelt",
+      "zh": "融甲術"
+    },
+    {
+      "id": 50,
+      "max_len": 63,
+      "en": "Crush",
+      "zh": "巨石壓碎"
+    },
+    {
+      "id": 51,
+      "max_len": 63,
+      "en": "Cure Disease",
+      "zh": "治療疾病"
+    },
+    {
+      "id": 52,
+      "max_len": 63,
+      "en": "Ego Whip",
+      "zh": "心靈長鞭"
+    },
+    {
+      "id": 53,
+      "max_len": 63,
+      "en": "Element Shield",
+      "zh": "元素護盾"
+    },
+    {
+      "id": 54,
+      "max_len": 63,
+      "en": "Eye for an Eye",
+      "zh": "以眼還眼"
+    },
+    {
+      "id": 55,
+      "max_len": 63,
+      "en": "Fire Bomb",
+      "zh": "火焰炸彈"
+    },
+    {
+      "id": 56,
+      "max_len": 63,
+      "en": "Haste",
+      "zh": "加速"
+    },
+    {
+      "id": 57,
+      "max_len": 63,
+      "en": "Iceball",
+      "zh": "冰球術"
+    },
+    {
+      "id": 58,
+      "max_len": 63,
+      "en": "Remove Curse",
+      "zh": "解除詛咒"
+    },
+    {
+      "id": 59,
+      "max_len": 63,
+      "en": "Soul Shield",
+      "zh": "靈魂護盾"
+    },
+    {
+      "id": 60,
+      "max_len": 63,
+      "en": "Summon Elemental",
+      "zh": "召喚元素"
+    },
+    {
+      "id": 61,
+      "max_len": 63,
+      "en": "Superman",
+      "zh": "超人之力"
+    },
+    {
+      "id": 62,
+      "max_len": 63,
+      "en": "Ring of Fire",
+      "zh": "火焰之環"
+    },
+    {
+      "id": 63,
+      "max_len": 63,
+      "en": "Whirlwind",
+      "zh": "旋風術"
+    },
+    {
+      "id": 64,
+      "max_len": 63,
+      "en": "X-Ray",
+      "zh": "透視術"
+    },
+    {
+      "id": 65,
+      "max_len": 63,
+      "en": "Body of Stone",
+      "zh": "磐石之軀"
+    },
+    {
+      "id": 66,
+      "max_len": 63,
+      "en": "Dehydrate",
+      "zh": "脫水術"
+    },
+    {
+      "id": 67,
+      "max_len": 63,
+      "en": "Freeze All",
+      "zh": "全體冰凍"
+    },
+    {
+      "id": 68,
+      "max_len": 63,
+      "en": "Heal All",
+      "zh": "全體治療"
+    },
+    {
+      "id": 69,
+      "max_len": 63,
+      "en": "Hex",
+      "zh": "厄運詛咒"
+    },
+    {
+      "id": 70,
+      "max_len": 63,
+      "en": "Instant Death",
+      "zh": "即死術"
+    },
+    {
+      "id": 71,
+      "max_len": 63,
+      "en": "Psionic Blast",
+      "zh": "靈能爆破"
+    },
+    {
+      "id": 72,
+      "max_len": 63,
+      "en": "Purify Air",
+      "zh": "淨化空氣"
+    },
+    {
+      "id": 73,
+      "max_len": 63,
+      "en": "Return to Portal",
+      "zh": "返回傳送門"
+    },
+    {
+      "id": 74,
+      "max_len": 63,
+      "en": "Sane Mind",
+      "zh": "恢復理智"
+    },
+    {
+      "id": 75,
+      "max_len": 63,
+      "en": "Set Portal",
+      "zh": "設定傳送門"
+    },
+    {
+      "id": 76,
+      "max_len": 63,
+      "en": "Toxic Cloud",
+      "zh": "劇毒雲霧"
+    },
+    {
+      "id": 77,
+      "max_len": 63,
+      "en": "Banish",
+      "zh": "放逐術"
+    },
+    {
+      "id": 78,
+      "max_len": 63,
+      "en": "Blizzard",
+      "zh": "暴風雪"
+    },
+    {
+      "id": 79,
+      "max_len": 63,
+      "en": "Boiling Blood",
+      "zh": "沸血術"
+    },
+    {
+      "id": 80,
+      "max_len": 63,
+      "en": "Draining Cloud",
+      "zh": "吸能雲霧"
+    },
+    {
+      "id": 81,
+      "max_len": 63,
+      "en": "Firestorm",
+      "zh": "火焰風暴"
+    },
+    {
+      "id": 82,
+      "max_len": 63,
+      "en": "Lifesteal",
+      "zh": "生命竊取"
+    },
+    {
+      "id": 83,
+      "max_len": 63,
+      "en": "Lightning",
+      "zh": "閃電術"
+    },
+    {
+      "id": 84,
+      "max_len": 63,
+      "en": "Might to Magic",
+      "zh": "生命轉魔"
+    },
+    {
+      "id": 85,
+      "max_len": 63,
+      "en": "Pandemonium",
+      "zh": "萬魔騷亂"
+    },
+    {
+      "id": 86,
+      "max_len": 63,
+      "en": "Prismic Ray",
+      "zh": "稜鏡射線"
+    },
+    {
+      "id": 87,
+      "max_len": 63,
+      "en": "Quicksand",
+      "zh": "流沙術"
+    },
+    {
+      "id": 88,
+      "max_len": 63,
+      "en": "Resurrection",
+      "zh": "復活術"
+    },
+    {
+      "id": 89,
+      "max_len": 63,
+      "en": "Turncoat",
+      "zh": "策反術"
+    },
+    {
+      "id": 90,
+      "max_len": 63,
+      "en": "Asphyxiation",
+      "zh": "窒息術"
+    },
+    {
+      "id": 91,
+      "max_len": 63,
+      "en": "Cerebral Hemorrhage",
+      "zh": "腦溢血"
+    },
+    {
+      "id": 92,
+      "max_len": 63,
+      "en": "Concussion",
+      "zh": "腦震盪"
+    },
+    {
+      "id": 93,
+      "max_len": 63,
+      "en": "Death Cloud",
+      "zh": "死亡雲霧"
+    },
+    {
+      "id": 94,
+      "max_len": 63,
+      "en": "Death Wish",
+      "zh": "死亡祈願"
+    },
+    {
+      "id": 95,
+      "max_len": 63,
+      "en": "Earthquake",
+      "zh": "地震術"
+    },
+    {
+      "id": 96,
+      "max_len": 63,
+      "en": "Falling Stars",
+      "zh": "流星墜落"
+    },
+    {
+      "id": 97,
+      "max_len": 63,
+      "en": "Mind Flay",
+      "zh": "心靈剝裂"
+    },
+    {
+      "id": 98,
+      "max_len": 63,
+      "en": "Nuclear Blast",
+      "zh": "核爆術"
+    },
+    {
+      "id": 99,
+      "max_len": 63,
+      "en": "Prismic Chaos",
+      "zh": "稜鏡混沌"
+    },
+    {
+      "id": 100,
+      "max_len": 63,
+      "en": "Restoration",
+      "zh": "復原術"
+    },
+    {
+      "id": 101,
+      "max_len": 63,
+      "en": "Tsunami",
+      "zh": "海嘯術"
+    },
+    {
+      "id": 102,
+      "max_len": 63,
+      "en": "<reserved>",
+      "zh": "<保留>"
+    },
+    {
+      "id": 103,
+      "max_len": 63,
+      "en": "<reserved>",
+      "zh": "<保留>"
+    },
+    {
+      "id": 104,
+      "max_len": 63,
+      "en": "<reserved>",
+      "zh": "<保留>"
+    },
+    {
+      "id": 105,
+      "max_len": 63,
+      "en": "<reserved>",
+      "zh": "<保留>"
+    },
+    {
+      "id": 106,
+      "max_len": 63,
+      "en": "<reserved>",
+      "zh": "<保留>"
+    },
+    {
+      "id": 107,
+      "max_len": 63,
+      "en": "<reserved>",
+      "zh": "<保留>"
+    },
+    {
+      "id": 108,
+      "max_len": 63,
+      "en": "<reserved>",
+      "zh": "<保留>"
+    },
+    {
+      "id": 109,
+      "max_len": 63,
+      "en": "<reserved>",
+      "zh": "<保留>"
+    },
+    {
+      "id": 110,
+      "max_len": 63,
+      "en": "<reserved>",
+      "zh": "<保留>"
+    },
+    {
+      "id": 111,
+      "max_len": 63,
+      "en": "<reserved>",
+      "zh": "<保留>"
+    },
+    {
+      "id": 112,
+      "max_len": 63,
+      "en": "<reserved>",
+      "zh": "<保留>"
+    },
+    {
+      "id": 113,
+      "max_len": 63,
+      "en": "<reserved>",
+      "zh": "<保留>"
+    },
+    {
+      "id": 114,
+      "max_len": 63,
+      "en": "Restore Health",
+      "zh": "回復生命"
+    },
+    {
+      "id": 115,
+      "max_len": 63,
+      "en": "Restore Magic",
+      "zh": "回復法力"
+    },
+    {
+      "id": 116,
+      "max_len": 63,
+      "en": "Smelling Salts",
+      "zh": "嗅鹽"
+    },
+    {
+      "id": 117,
+      "max_len": 63,
+      "en": "Rout",
+      "zh": "潰逃"
+    },
+    {
+      "id": 118,
+      "max_len": 63,
+      "en": "Boiling Blood Explosion",
+      "zh": "沸血爆裂"
+    },
+    {
+      "id": 119,
+      "max_len": 63,
+      "en": "Special Attack Cone",
+      "zh": "特殊錐形攻擊"
+    },
+    {
+      "id": 120,
+      "max_len": 63,
+      "en": "Renewal",
+      "zh": "全面回復"
+    },
+    {
+      "id": 121,
+      "max_len": 63,
+      "en": "Dagger Scatter",
+      "zh": "散射飛刀"
+    },
+    {
+      "id": 122,
+      "max_len": 63,
+      "en": "Poison Darts",
+      "zh": "毒鏢"
+    },
+    {
+      "id": 123,
+      "max_len": 63,
+      "en": "Alarm",
+      "zh": "警報"
+    },
+    {
+      "id": 124,
+      "max_len": 63,
+      "en": "Philosopher's Bane",
+      "zh": "賢者之禍"
+    },
+    {
+      "id": 125,
+      "max_len": 63,
+      "en": "Vampiric Vortex",
+      "zh": "吸血漩渦"
+    },
+    {
+      "id": 126,
+      "max_len": 63,
+      "en": "Heatwave",
+      "zh": "熱浪"
+    },
+    {
+      "id": 127,
+      "max_len": 63,
+      "en": "Anti-Magic",
+      "zh": "反魔法"
+    },
+    {
+      "id": 128,
+      "max_len": 63,
+      "en": "Death Curse",
+      "zh": "死亡詛咒"
+    },
+    {
+      "id": 129,
+      "max_len": 63,
+      "en": "Dispel Undead",
+      "zh": "驅散不死"
+    },
+    {
+      "id": 130,
+      "max_len": 63,
+      "en": "Booze",
+      "zh": "烈酒"
+    },
+    {
+      "id": 131,
+      "max_len": 63,
+      "en": "Rocket Blast",
+      "zh": "火箭爆破"
+    },
+    {
+      "id": 138,
+      "max_len": 63,
+      "en": "<unused>",
+      "zh": "<未使用>"
+    },
+    {
+      "id": 139,
+      "max_len": 63,
+      "en": "<reserved>",
+      "zh": "<保留>"
+    },
+    {
+      "id": 140,
+      "max_len": 63,
+      "en": "<reserved>",
+      "zh": "<保留>"
+    },
+    {
+      "id": 141,
+      "max_len": 63,
+      "en": "<reserved>",
+      "zh": "<保留>"
+    },
+    {
+      "id": 142,
+      "max_len": 63,
+      "en": "<reserved>",
+      "zh": "<保留>"
+    },
+    {
+      "id": 143,
+      "max_len": 63,
+      "en": "<reserved>",
+      "zh": "<保留>"
+    },
+    {
+      "id": 144,
+      "max_len": 63,
+      "en": "<reserved>",
+      "zh": "<保留>"
+    },
+    {
+      "id": 145,
+      "max_len": 63,
+      "en": "<reserved>",
+      "zh": "<保留>"
+    },
+    {
+      "id": 146,
+      "max_len": 63,
+      "en": "<reserved>",
+      "zh": "<保留>"
+    },
+    {
+      "id": 147,
+      "max_len": 63,
+      "en": "<reserved>",
+      "zh": "<保留>"
+    },
+    {
+      "id": 148,
+      "max_len": 63,
+      "en": "<reserved>",
+      "zh": "<保留>"
+    },
+    {
+      "id": 149,
+      "max_len": 63,
+      "en": "Retired Spell",
+      "zh": "停用法術"
+    }
+  ]
+}

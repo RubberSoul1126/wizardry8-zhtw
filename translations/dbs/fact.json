@@ -1,0 +1,2646 @@
+{
+  "file": "FACT.DBS",
+  "count": 807,
+  "entries": [
+    {
+      "id": 9,
+      "sym": "FACT_ANTONE_HAS_VENOM_CRAB_SHELL",
+      "alt_en": "Gave Antone a Venom Crab Shell",
+      "alt_zh": "已交給安東尼 (Antone) 一個毒蟹甲殼",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 10,
+      "sym": "FACT_ANTONE_HAS_SKULL",
+      "alt_en": "Gave Antone a Skull",
+      "alt_zh": "已交給安東尼 (Antone) 一個骷髏頭",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 11,
+      "sym": "FACT_ANTONE_HAS_SPIDER_SILK",
+      "alt_en": "Gave Antone Spider Silk",
+      "alt_zh": "已交給安東尼 (Antone) 蜘蛛絲",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 12,
+      "sym": "FACT_ANTONE_HAS_STEELHIDE_HIDE",
+      "alt_en": "Gave Antone the Hide from a Steelhide Croc",
+      "alt_zh": "已交給安東尼 (Antone) 鋼皮鱷皮革",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 13,
+      "sym": "FACT_ANTONE_HAS_VENOM_SAC",
+      "alt_en": "Gave Antone a Venom Sac",
+      "alt_zh": "已交給安東尼 (Antone) 一個毒囊",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 14,
+      "sym": "FACT_ANTONE_HAS_IRON_WEED_THORN",
+      "alt_en": "Gave Antone an Iron Weed Thorn",
+      "alt_zh": "已交給安東尼 (Antone) 一根鐵草荊棘",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 15,
+      "sym": "FACT_ANTONE_HAS_TANTO_WASP_WINGS",
+      "alt_en": "Gave Antone Tanto Wasp Wings",
+      "alt_zh": "已交給安東尼 (Antone) 短刀蜂翅",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 16,
+      "sym": "FACT_ANTONE_HAS_SNAKE_FEATHER",
+      "alt_en": "Gave Antone a Feather from a Plumed Serpent",
+      "alt_zh": "已交給安東尼 (Antone) 一根羽蛇之羽",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 18,
+      "sym": "FACT_ANTONE_HAS_CLEAVER",
+      "alt_en": "Gave Antone a Cleaver.",
+      "alt_zh": "已交給安東尼 (Antone) 一把切肉刀。",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 20,
+      "sym": "FACT_ANTONE_HAS_SPIRIT_STAFF",
+      "alt_en": "Gave Antone a Wood Spirit's Staff",
+      "alt_zh": "已交給安東尼 (Antone) 一根木靈法杖",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 21,
+      "sym": "FACT_ANTONE_HAS_EBON_GEM",
+      "alt_en": "Gave Antone an Ebon Gem",
+      "alt_zh": "已交給安東尼 (Antone) 一顆烏木寶石",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 22,
+      "sym": "FACT_ANTONE_HAS_MUMMY_DUST",
+      "alt_en": "Gave Antone Mummy Dust",
+      "alt_zh": "已交給安東尼 (Antone) 木乃伊塵埃",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 30,
+      "sym": "FACT_RAPAX_MYLES_FREED",
+      "alt_en": "Freed Myles from Rapax Jail.",
+      "alt_zh": "已從拉帕克斯族 (Rapax) 監牢救出邁爾斯 (Myles)。",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 51,
+      "sym": "FACT_CROCK_KIDNAPPED_PLAYER",
+      "alt_en": "A member of our party has been kidnapped!",
+      "alt_zh": "我們隊伍中有一名成員遭到綁架了！",
+      "alt_max": 99,
+      "desc_en": "Solved the kidnapping!",
+      "desc_zh": "已解決綁架事件！",
+      "desc_max": 107
+    },
+    {
+      "id": 58,
+      "sym": "FACT_ALIGNMENT_TRANG",
+      "alt_en": "Aligned with the T'Rang. Met Z'Ant.",
+      "alt_zh": "已與泰朗族 (T'Rang) 結盟，並見過贊特 (Z'Ant)。",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 60,
+      "sym": "FACT_ALIGNMENT_UMPANI",
+      "alt_en": "We've aligned with the Umpani.",
+      "alt_zh": "我們已與安帕尼族 (Umpani) 結盟。",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 108,
+      "sym": "FACT_UMISSION_IUFPASS_LEVEL5",
+      "alt_en": "Received Level 5 IUF Security Pass",
+      "alt_zh": "已取得 IUF 5級安全通行證",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 110,
+      "sym": "FACT_UMISSION_IUFPASS_LEVEL1",
+      "alt_en": "Received Level 1 IUF Security Pass",
+      "alt_zh": "已取得 IUF 1級安全通行證",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 111,
+      "sym": "FACT_UMISSION_IUFPASS_LEVEL3",
+      "alt_en": "Received Level 3 IUF Security Pass",
+      "alt_zh": "已取得 IUF 3級安全通行證",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 117,
+      "sym": "FACT_IMPORT",
+      "alt_en": "As an imported party, you gain 4 levels experience.",
+      "alt_zh": "身為繼承存檔的隊伍，你們獲得了相當於4個等級的經驗值。",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 137,
+      "sym": "FACT_UMISSION_IUFPASS_LEVEL4",
+      "alt_en": "Received Level 4 IUF Security Pass",
+      "alt_zh": "已取得 IUF 4級安全通行證",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 153,
+      "sym": "FACT_UMISSION_IUFPASS_LEVEL6",
+      "alt_en": "Received Level 6 IUF Security Pass",
+      "alt_zh": "已取得 IUF 6級安全通行證",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 157,
+      "sym": "FACT_UMISSION_IUFPASS_TOP",
+      "alt_en": "Received Top IUF Security Pass",
+      "alt_zh": "已取得 IUF 最高安全通行證",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 160,
+      "sym": "FACT_UMISSION_IUFPASS_LEVEL2",
+      "alt_en": "Received Level 2 IUF Security Pass",
+      "alt_zh": "已取得 IUF 2級安全通行證",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 174,
+      "sym": "FACT_ANTONE_HAS_MODAI_CLAW",
+      "alt_en": "Gave Antone a Modai Claw",
+      "alt_zh": "已交給安東尼 (Antone) 一根莫代爪",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 175,
+      "sym": "FACT_ANTONE_HAS_PICUS_EGG",
+      "alt_en": "Gave Antone a Picus Egg",
+      "alt_zh": "已交給安東尼 (Antone) 一顆皮庫斯鳥蛋",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 176,
+      "sym": "FACT_ZYNARYX_PLATE_COMPLETE",
+      "alt_en": "Antone has likely finished the Zynaryx plate.",
+      "alt_zh": "安東尼 (Antone) 應該已經打造好齊納里克斯板甲 (Zynaryx Plate) 了。",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 177,
+      "sym": "FACT_STEELHIDE_COMPLETE",
+      "alt_en": "Antone has likely finished the Steelhide plate.",
+      "alt_zh": "安東尼 (Antone) 應該已經打造好鋼皮胸甲 (Steelhide) 了。",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 178,
+      "sym": "FACT_FEATHERWEIGHT_COMPLETE",
+      "alt_en": "Antone has likely finished the Featherweight armor.",
+      "alt_zh": "安東尼 (Antone) 應該已經打造好羽量鎧甲 (Featherweight) 了。",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 179,
+      "sym": "FACT_BEASTSLAYER_COMPLETE",
+      "alt_en": "Antone has likely finished the Beastslayer.",
+      "alt_zh": "安東尼 (Antone) 應該已經打造好屠獸者 (Beastslayer) 了。",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 180,
+      "sym": "FACT_EBON_STAFF_COMPLETE",
+      "alt_en": "Antone has likely finished the Ebon Staff.",
+      "alt_zh": "安東尼 (Antone) 應該已經打造好烏木法杖 (Ebon Staff) 了。",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 183,
+      "sym": "FACT_MOOK_MOOK_PC_REMOVED",
+      "alt_en": "Mook removed from party!",
+      "alt_zh": "穆克人 (Mook) 隊員已暫離隊伍！",
+      "alt_max": 99,
+      "desc_en": "Mook returned to party... investigating what was learned.",
+      "desc_zh": "穆克人 (Mook) 隊員已歸隊……正探究他所得知的情報。",
+      "desc_max": 107
+    },
+    {
+      "id": 200,
+      "sym": "FACT_ANTONE_HAS_DJINN_EYE",
+      "alt_en": "Gave Antone a Djinn Eye",
+      "alt_zh": "已交給安東尼 (Antone) 一顆魔靈之眼",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 211,
+      "sym": "FACT_HELI_MYLES_OWES_MONEY_ACTIVE",
+      "alt_en": "There's that matter of Myles drinking debt...",
+      "alt_zh": "還得處理邁爾斯 (Myles) 的酒債問題……",
+      "alt_max": 99,
+      "desc_en": "Paid off Myles debt. We'll work it out of him.",
+      "desc_zh": "已還清邁爾斯 (Myles) 的酒債。之後會讓他抵債的。",
+      "desc_max": 107
+    },
+    {
+      "id": 232,
+      "sym": "FACT_MURAL_OPEN",
+      "alt_en": "Found secret area in Marten's Bluff!",
+      "alt_zh": "在馬丁斷崖 (Marten's Bluff) 發現了秘密區域！",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 262,
+      "sym": "FACT_HELI_KNOWS_YOU_ARE_DOUBLES",
+      "alt_en": "Double agent status discovered!",
+      "alt_zh": "雙面間諜身分曝光了！",
+      "alt_max": 99,
+      "desc_en": "Double agent status? Money buys silence.",
+      "desc_zh": "雙面間諜身分？花錢就能封口。",
+      "desc_max": 107
+    },
+    {
+      "id": 300,
+      "sym": "FACT_QUEST_TRANG_UMPANI_FLAG",
+      "alt_en": "Get Umpani Flag from Umpani Base.",
+      "alt_zh": "從安帕尼族 (Umpani) 基地取得安帕尼軍旗。",
+      "alt_max": 99,
+      "desc_en": "Got Umpani Flag! Base found!",
+      "desc_zh": "已取得安帕尼軍旗！基地位置已查明！",
+      "desc_max": 107
+    },
+    {
+      "id": 301,
+      "sym": "FACT_QUEST_TRANG_KILL_RAVEN",
+      "alt_en": "Kill Rapax assassin stalking T'Rang.",
+      "alt_zh": "解決潛伏跟蹤泰朗族 (T'Rang) 的拉帕克斯族 (Rapax) 刺客。",
+      "alt_max": 99,
+      "desc_en": "Rapax assassin killed!",
+      "desc_zh": "已擊殺拉帕克斯族 (Rapax) 刺客！",
+      "desc_max": 107
+    },
+    {
+      "id": 302,
+      "sym": "FACT_QUEST_TRANG_MOOK",
+      "alt_en": "Bring Z'Ant's Letter to Mook. Get device.",
+      "alt_zh": "將贊特 (Z'Ant) 的信交給穆克人 (Mook) 並取得裝置。",
+      "alt_max": 99,
+      "desc_en": "Got Callisto Device for T'Rang Empire!",
+      "desc_zh": "已替泰朗族 (T'Rang) 帝國取得卡利斯托裝置 (Callisto Device)！",
+      "desc_max": 107
+    },
+    {
+      "id": 303,
+      "sym": "FACT_QUEST_TRANG_SAVANT_LOCATION",
+      "alt_en": "Find Savant's ORBITAL coordinates.",
+      "alt_zh": "找出黑暗智者 (Savant) 的「軌道」座標。",
+      "alt_max": 99,
+      "desc_en": "Savant's orbital coordinates found!",
+      "desc_zh": "已找出黑暗智者 (Savant) 的軌道座標！",
+      "desc_max": 107
+    },
+    {
+      "id": 304,
+      "sym": "FACT_QUEST_TRANG_KILL_UMPANI",
+      "alt_en": "Infiltrate and Destroy Umpani.",
+      "alt_zh": "潛入並摧毀安帕尼族 (Umpani)。",
+      "alt_max": 99,
+      "desc_en": "Umpani Infiltrated and Destroyed!",
+      "desc_zh": "已成功潛入並摧毀安帕尼族 (Umpani)！",
+      "desc_max": 107
+    },
+    {
+      "id": 305,
+      "sym": "FACT_QUEST_TRANG_GOTO_AP",
+      "alt_en": "Collect items. Meet Z'Ant on Ascension Peak.",
+      "alt_zh": "集齊神器，前往飛昇峰 (Ascension Peak) 與贊特 (Z'Ant) 會合。",
+      "alt_max": 99,
+      "desc_en": "Found Z'Ant. He's dead.",
+      "desc_zh": "找到贊特 (Z'Ant) 了，但他已經身亡。",
+      "desc_max": 107
+    },
+    {
+      "id": 306,
+      "sym": "FACT_QUEST_PEACE_TRANG_TO_UMPANI",
+      "alt_en": "Bring Z'Ant's Alliance to Yamir.",
+      "alt_zh": "將贊特 (Z'Ant) 的結盟提議帶給亞米爾 (Yamir)。",
+      "alt_max": 99,
+      "desc_en": "Peace between T'Rang and Umpani!",
+      "desc_zh": "泰朗族 (T'Rang) 與安帕尼族 (Umpani) 達成和平！",
+      "desc_max": 107
+    },
+    {
+      "id": 307,
+      "sym": "FACT_QUEST_PEACE_GOTO_AP",
+      "alt_en": "Meet Z'Ant & Yamir at Ascension Peak.",
+      "alt_zh": "前往飛昇峰 (Ascension Peak) 與贊特 (Z'Ant) 及亞米爾 (Yamir) 會合。",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 308,
+      "sym": "FACT_QUEST_PEACE_UMPANI_TO_TRANG",
+      "alt_en": "Bring Yamir's alliance to Z'Ant.",
+      "alt_zh": "將亞米爾 (Yamir) 的結盟提議帶給贊特 (Z'Ant)。",
+      "alt_max": 99,
+      "desc_en": "Peace between T'Rang and Umpani!",
+      "desc_zh": "泰朗族 (T'Rang) 與安帕尼族 (Umpani) 達成和平！",
+      "desc_max": 107
+    },
+    {
+      "id": 309,
+      "sym": "FACT_JOURNAL_TRANG_LOOK_FOR_DRAZIC",
+      "alt_en": "Z'Ant wants me to keep an eye out for Drazic.",
+      "alt_zh": "贊特 (Z'Ant) 要我留意德拉齊克 (Drazic) 的下落。",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 312,
+      "sym": "FACT_QUEST_TRANG_UMPANI_FLAG_NORMAL",
+      "alt_en": "Umpani camp is at Mt. Gigas.",
+      "alt_zh": "安帕尼族 (Umpani) 營地位於吉加斯山 (Mt. Gigas)。",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 313,
+      "sym": "FACT_QUEST_TRANG_UMPANI_FLAG_EASY",
+      "alt_en": "Try to get flag without violence.",
+      "alt_zh": "盡量以非暴力方式取得軍旗。",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 314,
+      "sym": "FACT_QUEST_TRANG_KILL_RAVEN_NORMAL",
+      "alt_en": "Someone in the swamp knows about Rapax.",
+      "alt_zh": "沼澤區 (Swamp) 裡有人知道拉帕克斯族 (Rapax) 的情報。",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 315,
+      "sym": "FACT_QUEST_TRANG_KILL_RAVEN_EASY",
+      "alt_en": "Rapax figure probably needs some scent...",
+      "alt_zh": "拉帕克斯族 (Rapax) 雕像或許需要塗上某種氣味……",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 316,
+      "sym": "FACT_QUEST_TRANG_MOOK_NORMAL",
+      "alt_en": "The Mook are in Arnika.",
+      "alt_zh": "穆克人 (Mook) 就在亞尼卡 (Arnika)。",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 317,
+      "sym": "FACT_QUEST_TRANG_MOOK_EASY",
+      "alt_en": "The device probably has an alarm on it...",
+      "alt_zh": "那具裝置上很可能裝有警報器……",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 319,
+      "sym": "FACT_QUEST_TRANG_SAVANT_LOCATION_NORMAL",
+      "alt_en": "See if crashed ships have flight recorders...",
+      "alt_zh": "查查看墜毀的飛船上是否有飛航紀錄器……",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 320,
+      "sym": "FACT_QUEST_TRANG_SAVANT_LOCATION_EASY",
+      "alt_en": "The crash in Bayjin was probably less damaging...",
+      "alt_zh": "貝金灘 (Bayjin) 那艘墜機的損毀程度或許較輕……",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 321,
+      "sym": "FACT_JOURNAL_TRANG_BLACKBOX",
+      "alt_en": "Flightfield in Arnika might be able to read blackbox.",
+      "alt_zh": "亞尼卡 (Arnika) 的停機坪或許能讀取黑盒子。",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 322,
+      "sym": "FACT_QUEST_TRANG_KILL_UMPANI_NORMAL",
+      "alt_en": "Informant probably near edge of compound.",
+      "alt_zh": "線人可能就在基地外圍附近。",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 323,
+      "sym": "FACT_QUEST_TRANG_KILL_UMPANI_EASY",
+      "alt_en": "I'll mention the line to all Umpani...",
+      "alt_zh": "我會向所有安帕尼族 (Umpani) 提起那句暗號……",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 324,
+      "sym": "FACT_QUEST_TRANG_GOTO_AP_NORMAL",
+      "alt_en": "Need A.Dominae, D.Dominus and C.Moliri.",
+      "alt_zh": "需要星界主宰 (Astral Dominae)、命運主宰 (Destinae Dominus) 與混沌造物 (Chaos Moliri)。",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 328,
+      "sym": "FACT_QUEST_PEACE_GOTO_AP_NORMAL",
+      "alt_en": "Need A.Dominae, D.Dominus and C.Moliri.",
+      "alt_zh": "需要星界主宰 (Astral Dominae)、命運主宰 (Destinae Dominus) 與混沌造物 (Chaos Moliri)。",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 357,
+      "sym": "FACT_QUEST_GET_AD",
+      "alt_en": "Get the Astral Dominae",
+      "alt_zh": "取得星界主宰 (Astral Dominae)",
+      "alt_max": 99,
+      "desc_en": "Astral Dominae found!",
+      "desc_zh": "已找到星界主宰 (Astral Dominae)！",
+      "desc_max": 107
+    },
+    {
+      "id": 358,
+      "sym": "FACT_QUEST_GET_DD",
+      "alt_en": "Get Destinae Dominus",
+      "alt_zh": "取得命運主宰 (Destinae Dominus)",
+      "alt_max": 99,
+      "desc_en": "Destinae Dominus Found!",
+      "desc_zh": "已找到命運主宰 (Destinae Dominus)！",
+      "desc_max": 107
+    },
+    {
+      "id": 359,
+      "sym": "FACT_QUEST_GET_CM",
+      "alt_en": "Get Chaos Moliri",
+      "alt_zh": "取得混沌造物 (Chaos Moliri)",
+      "alt_max": 99,
+      "desc_en": "Chaos Moliri Found!",
+      "desc_zh": "已找到混沌造物 (Chaos Moliri)！",
+      "desc_max": 107
+    },
+    {
+      "id": 360,
+      "sym": "FACT_QUEST_SOLVE_TEMPLE_DD",
+      "alt_en": "Find the Temple of Knowledge",
+      "alt_zh": "尋找知識神殿 (Temple of Knowledge)",
+      "alt_max": 99,
+      "desc_en": "Temple of Knowledge Solved!",
+      "desc_zh": "已解開知識神殿 (Temple of Knowledge)！",
+      "desc_max": 107
+    },
+    {
+      "id": 361,
+      "sym": "FACT_QUEST_SOLVE_TEMPLE_CM",
+      "alt_en": "Find the Temple of Chaos",
+      "alt_zh": "尋找混沌神殿 (Temple of Chaos)",
+      "alt_max": 99,
+      "desc_en": "Temple of Chaos solved!",
+      "desc_zh": "已解開混沌神殿 (Temple of Chaos)！",
+      "desc_max": 107
+    },
+    {
+      "id": 362,
+      "sym": "FACT_QUEST_SOLVE_TEMPLE_AD",
+      "alt_en": "Find the Temple of Life",
+      "alt_zh": "尋找生命神殿 (Temple of Life)",
+      "alt_max": 99,
+      "desc_en": "Temple of Life solved!",
+      "desc_zh": "已解開生命神殿 (Temple of Life)！",
+      "desc_max": 107
+    },
+    {
+      "id": 363,
+      "sym": "FACT_QUEST_BOMB_ACTIVE",
+      "alt_en": "Met a messenger of the Dark Savant... ",
+      "alt_zh": "遇見了黑暗智者 (Dark Savant) 的使者……",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 367,
+      "sym": "FACT_BAYJIN_JANETTE_DEAD",
+      "alt_en": "Found Jan-ette too late. Savant shot their ship down.",
+      "alt_zh": "太晚找到珍妮特 (Jan-ette) 了。黑暗智者 (Savant) 擊落了他們的飛船。",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 386,
+      "sym": "FACT_ASTRAL_FAKE_POSSESS",
+      "alt_en": "Found a fake metallic globe. Looks like those artifacts.",
+      "alt_zh": "找到一顆假金屬球體，外觀很像那幾件神器。",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 456,
+      "sym": "FACT_QUEST_RAPAX_RAFE",
+      "alt_en": "Free Rafe and remove Mark of Death.",
+      "alt_zh": "救出雷夫 (Rafe) 並解除死亡印記。",
+      "alt_max": 99,
+      "desc_en": "Rafe freed! Learned way to Al-Sedexus Altar.",
+      "desc_zh": "已救出雷夫 (Rafe)！得知前往阿爾賽德克蘇斯 (Al-Sedexus) 祭壇之路。",
+      "desc_max": 107
+    },
+    {
+      "id": 458,
+      "sym": "FACT_MIRROR_ARMOR_COMPLETE",
+      "alt_en": "Ferro should have completed Mirror Armor now...",
+      "alt_zh": "費羅 (Ferro) 現在應該已經完成鏡面鎧甲 (Mirror Armor) 了……",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 459,
+      "sym": "FACT_IVORY_BLADE_COMPLETE",
+      "alt_en": "Ferro should have completed Ivory Blade now...",
+      "alt_zh": "費羅 (Ferro) 現在應該已經完成象牙之刃 (Ivory Blade) 了……",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 460,
+      "sym": "FACT_VAMPIRE_CHAIN_COMPLETE",
+      "alt_en": "Ferro should have completed Vampire Chain now...",
+      "alt_zh": "費羅 (Ferro) 現在應該已經完成吸血鏈甲 (Vampire Chain) 了……",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 467,
+      "sym": "FACT_FERRO_HAS_SILVER",
+      "alt_en": "Gave Ferro Silver Ore",
+      "alt_zh": "已交給費羅 (Ferro) 銀礦石",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 468,
+      "sym": "FACT_FERRO_HAS_OBSIDIAN",
+      "alt_en": "Gave Ferro Obsidian from the Rift",
+      "alt_zh": "已交給費羅 (Ferro) 裂谷黑曜石",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 469,
+      "sym": "FACT_FERRO_HAS_LOCKET",
+      "alt_en": "Gave Ferro a Locket of Reflection",
+      "alt_zh": "已交給費羅 (Ferro) 反射墜飾",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 470,
+      "sym": "FACT_FERRO_HAS_TUSK",
+      "alt_en": "Gave Ferro a Hogar's Tusk",
+      "alt_zh": "已交給費羅 (Ferro) 霍加獠牙",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 471,
+      "sym": "FACT_FERRO_HAS_CORAL",
+      "alt_en": "Gave Ferro Coral from the Sea Caves",
+      "alt_zh": "已交給費羅 (Ferro) 海蝕洞 (Sea Caves) 珊瑚",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 472,
+      "sym": "FACT_FERRO_HAS_MAGIC_RING",
+      "alt_en": "Gave Ferro a Ring of Protection",
+      "alt_zh": "已交給費羅 (Ferro) 保護之戒",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 473,
+      "sym": "FACT_FERRO_HAS_BAT_WING",
+      "alt_en": "Gave Ferro the Wing of a Vampire Bat",
+      "alt_zh": "已交給費羅 (Ferro) 吸血蝙蝠之翼",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 474,
+      "sym": "FACT_FERRO_HAS_CHAIN",
+      "alt_en": "Gave Ferro a Prisoner's Chain",
+      "alt_zh": "已交給費羅 (Ferro) 囚犯鎖鏈",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 475,
+      "sym": "FACT_FERRO_HAS_HEART",
+      "alt_en": "Gave Ferro the Heart of a Sorceress",
+      "alt_zh": "已交給費羅 (Ferro) 女巫之心",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 488,
+      "sym": "FACT_KING_IS_DEAD",
+      "alt_en": "We've killed the Rapax King!",
+      "alt_zh": "我們已經擊殺了拉帕克斯國王 (Rapax King)！",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 553,
+      "sym": "FACT_TRYNNIE_SHAMAN_DIES",
+      "alt_en": "The Rapax have destroyed Trynton...",
+      "alt_zh": "拉帕克斯族 (Rapax) 已經毀滅了特林頓 (Trynton)……",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 577,
+      "sym": "FACT_QUEST_RAPAX_LANDSLIDE",
+      "alt_en": "A Rapax Landslide blocks path to Ascension Peak.",
+      "alt_zh": "拉帕克斯族 (Rapax) 引發的山崩擋住了前往飛昇峰 (Ascension Peak) 的路。",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 578,
+      "sym": "FACT_QUEST_BRAFFIT_CIERDAN",
+      "alt_en": "Use Wheel Key from Crypt to get Cierdan's Weapons.",
+      "alt_zh": "用墓穴的齒輪鑰匙 (Wheel Key) 取得希爾丹的武器 (Cierdan's Weapons)。",
+      "alt_max": 99,
+      "desc_en": "Cierdan's Weapons found! The Rapax are in trouble...",
+      "desc_zh": "已找到希爾丹的武器 (Cierdan's Weapons)！拉帕克斯族 (Rapax) 這下麻煩大了……",
+      "desc_max": 107
+    },
+    {
+      "id": 579,
+      "sym": "FACT_QUEST_ANTONE_ZYNARYX_PLATE_ITEMS",
+      "alt_en": "Zynaryx Plate: Venom Crab Shell, Tomb Skull ",
+      "alt_zh": "齊納里克斯板甲 (Zynaryx Plate)：毒蟹甲殼、古墓骷髏頭",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 580,
+      "sym": "FACT_QUEST_ANTONE_STEELHIDE_ITEMS",
+      "alt_en": "Steelhide Armor: Steelhide Croc Hide, Poison ",
+      "alt_zh": "鋼皮鎧甲 (Steelhide)：鋼皮鱷皮革、",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 581,
+      "sym": "FACT_QUEST_ANTONE_FEATHERWEIGHT_ITEMS",
+      "alt_en": "Featherweight: Tanto Wasp Wings, Plumed Serpent ",
+      "alt_zh": "羽量鎧甲 (Featherweight)：短刀蜂翅、",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 582,
+      "sym": "FACT_QUEST_ANTONE_BEASTSLAYER_ITEMS",
+      "alt_en": "Beastslayer: Piercer Modai Claw, Wide Cleaver Blade",
+      "alt_zh": "屠獸者 (Beastslayer)：穿刺莫代爪、寬刃切肉刀",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 583,
+      "sym": "FACT_QUEST_ANTONE_EBON_STAFF_ITEMS",
+      "alt_en": "Ebon Staff: Wood Spirit Staff, Ebon Gem and",
+      "alt_zh": "烏木法杖 (Ebon Staff)：木靈法杖、烏木寶石與",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 584,
+      "sym": "FACT_QUEST_FUZZFAS_HELI_SAID_HELLO_EASY",
+      "alt_en": "Let Fuzzfas know He'li says hello...",
+      "alt_zh": "轉告弗茲法斯 (Fuzzfas)，赫莉 (He'Li) 向他問好……",
+      "alt_max": 99,
+      "desc_en": "He'li's message delivered. Picked up potions.",
+      "desc_zh": "已轉達赫莉 (He'Li) 的口信，並拿到了藥水。",
+      "desc_max": 107
+    },
+    {
+      "id": 586,
+      "sym": "FACT_QUEST_NEWS_RAPAX_SAVANT_ALIGN",
+      "alt_en": "The Dark Savant and the Rapax have aligned!",
+      "alt_zh": "黑暗智者 (Dark Savant) 與拉帕克斯族 (Rapax) 結盟了！",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 587,
+      "sym": "FACT_QUEST_RETURNED_DIAMOND",
+      "alt_en": "Returned stolen diamond to bank.",
+      "alt_zh": "已將失竊的鑽石歸還給銀行。",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 588,
+      "sym": "FACT_QUEST_MYLES_RESCUE_VI",
+      "alt_en": "On rescue for profit mission. Looking for Vi Domina.",
+      "alt_zh": "進行有償救援任務，正在尋找薇·多米娜 (Vi Domina)。",
+      "alt_max": 99,
+      "desc_en": "Rescued Vi Domina from Savant Troopers!",
+      "desc_zh": "已從智者機械兵 (Savant Trooper) 手中救出薇·多米娜 (Vi Domina)！",
+      "desc_max": 107
+    },
+    {
+      "id": 589,
+      "sym": "FACT_QUEST_MYLES_BANK_VAULT",
+      "alt_en": "Equity Liberation. Find tunnel from jail to vault.",
+      "alt_zh": "「資產解放」行動：找出從監牢通往銀行金庫的秘道。",
+      "alt_max": 99,
+      "desc_en": "Success! Broke into Bank Vault. Grabbed Loot.",
+      "desc_zh": "大功告成！成功闖入銀行金庫並搜刮了戰利品。",
+      "desc_max": 107
+    },
+    {
+      "id": 590,
+      "sym": "FACT_QUEST_MYLES_FIND_DIAMOND",
+      "alt_en": "Locate diamond between Monastery and Mt. Gigas.",
+      "alt_zh": "在修道院 (Monastery) 與吉加斯山 (Mt. Gigas) 之間尋找鑽石。",
+      "alt_max": 99,
+      "desc_en": "Found diamond!",
+      "desc_zh": "找到鑽石了！",
+      "desc_max": 107
+    },
+    {
+      "id": 591,
+      "sym": "FACT_QUEST_MYLES_WEAPONS_CACHE",
+      "alt_en": "Find Myles' weapons cache in cave near Rift.",
+      "alt_zh": "在拉帕克斯裂谷 (Rapax Rift) 附近的洞穴尋找邁爾斯 (Myles) 的武器庫。",
+      "alt_max": 99,
+      "desc_en": "Found the weapons cache!",
+      "desc_zh": "找到武器庫了！",
+      "desc_max": 107
+    },
+    {
+      "id": 592,
+      "sym": "FACT_QUEST_ARNIKA_SPACEPORT_BROKE",
+      "alt_en": "Computer in Spaceport missing tracking device.",
+      "alt_zh": "太空港 (Spaceport) 的電腦缺少追蹤裝置。",
+      "alt_max": 99,
+      "desc_en": "Found tracking device. Fixed Spaceport computer!",
+      "desc_zh": "已找到追蹤裝置，修好了太空港 (Spaceport) 的電腦！",
+      "desc_max": 107
+    },
+    {
+      "id": 593,
+      "sym": "FACT_QUEST_MOOK_ALLIANCE_NEEDED",
+      "alt_en": "Need to obtain alliance with Mook...",
+      "alt_zh": "需要與穆克人 (Mook) 建立同盟……",
+      "alt_max": 99,
+      "desc_en": "Secured an Alliance with the Mook!",
+      "desc_zh": "已成功與穆克人 (Mook) 結盟！",
+      "desc_max": 107
+    },
+    {
+      "id": 594,
+      "sym": "FACT_QUEST_MOOK_TRYNNIE_THEFT",
+      "alt_en": "Mook suspect Trynnie stole a device from Spaceport.",
+      "alt_zh": "穆克人 (Mook) 懷疑特林尼族 (Trynnie) 從太空港偷走了裝置。",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 595,
+      "sym": "FACT_QUEST_MOOK_ESCORT",
+      "alt_en": "The Mook require an escort for a field explorer.",
+      "alt_zh": "穆克人 (Mook) 需要人護送一名野外探險家。",
+      "alt_max": 99,
+      "desc_en": "We've hired on to escort Urq.",
+      "desc_zh": "我們已受僱護送厄克 (Urq)。",
+      "desc_max": 107
+    },
+    {
+      "id": 596,
+      "sym": "FACT_QUEST_SPACESHIP_CRASH_BAYJIN",
+      "alt_en": "The Mook learned of a spaceship crash near Bayjin.",
+      "alt_zh": "穆克人 (Mook) 得知有一艘飛船墜毀在貝金灘 (Bayjin) 附近。",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 597,
+      "sym": "FACT_QUEST_MOOK_HINT_MARTEN",
+      "alt_en": "The Mook believe Marten is in the Sea Caves.",
+      "alt_zh": "穆克人 (Mook) 認為馬丁 (Marten) 就在海蝕洞 (Sea Caves) 裡。",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 598,
+      "sym": "FACT_QUEST_WEAPON_IN_MONASTERY",
+      "alt_en": "Weapons in the Monastery used against Al-Sedexus.",
+      "alt_zh": "修道院 (Monastery) 藏有用來對付阿爾賽德克蘇斯 (Al-Sedexus) 的武器。",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 599,
+      "sym": "FACT_QUEST_SAVANT_TARGET_COORDINATES",
+      "alt_en": "TARGET coordinates of Savant's ship: 1X 1Y 2Z",
+      "alt_zh": "黑暗智者 (Savant) 飛船的目標座標：1X 1Y 2Z",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 600,
+      "sym": "FACT_QUEST_SAVANT_BOMB_DISCOVER",
+      "alt_en": "Found Savant's tower. Device warns of explosive.",
+      "alt_zh": "找到智者高塔 (Savant Tower)。裝置發出爆裂物警報。",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 601,
+      "sym": "FACT_QUEST_SAVANT_BOMB_DEACTIVATED",
+      "alt_en": "There is a dangerous device in the Arnika Tower...",
+      "alt_zh": "亞尼卡 (Arnika) 高塔裡有一具危險裝置……",
+      "alt_max": 99,
+      "desc_en": "Deactived Savant's Bomb!",
+      "desc_zh": "已解除黑暗智者 (Savant) 的炸彈！",
+      "desc_max": 107
+    },
+    {
+      "id": 602,
+      "sym": "FACT_QUEST_MET_CHILD",
+      "alt_en": "Met child today. No more affairs with demons.",
+      "alt_zh": "今天見到了那孩子。別再和惡魔扯上男女關係了。",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 603,
+      "sym": "FACT_QUEST_ASCEND_TO_CIRCLE",
+      "alt_en": "Ascend to the Cosmic Circle from Ascension Peak.",
+      "alt_zh": "從飛昇峰 (Ascension Peak) 飛昇前往星界之環 (Cosmic Circle)。",
+      "alt_max": 99,
+      "desc_en": "We've reached the Cosmic Circle at last!",
+      "desc_zh": "我們終於抵達星界之環 (Cosmic Circle) 了！",
+      "desc_max": 107
+    },
+    {
+      "id": 604,
+      "sym": "FACT_QUEST_UMPANI_GOTO_AP",
+      "alt_en": "Meet Yamir and IUF forces on Ascension Peak.",
+      "alt_zh": "前往飛昇峰 (Ascension Peak) 與亞米爾 (Yamir) 及 IUF 部隊會合。",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 605,
+      "sym": "FACT_QUEST_BURZ_MARTEN_TRYNTON",
+      "alt_en": "Burz says we need to go through Trynton to find Marten.",
+      "alt_zh": "伯茲 (Burz) 說要找馬丁 (Marten) 必須經過特林頓 (Trynton)。",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 606,
+      "sym": "FACT_QUEST_BURZ_REPORT_SHIP",
+      "alt_en": "Burz reported two ships crashing, here and in the south.",
+      "alt_zh": "伯茲 (Burz) 報告說有兩艘飛船墜毀，一艘在此地，一艘在南方。",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 607,
+      "sym": "FACT_QUEST_RATTUS_BANK_ROBBERY",
+      "alt_en": "Accepted bank job from guy named Rattus...",
+      "alt_zh": "接下了一名叫做拉圖斯 (Rattus) 的傢伙委託的銀行劫案……",
+      "alt_max": 99,
+      "desc_en": "Bank Robbery complete. Not our proudest moment.",
+      "desc_zh": "銀行劫案完成。這可不是我們最光彩的時刻。",
+      "desc_max": 107
+    },
+    {
+      "id": 608,
+      "sym": "FACT_RATTUS_GO_TO_MILANO",
+      "alt_en": "Rattus suggests I talk to Milano about the Dark Savant.",
+      "alt_zh": "拉圖斯 (Rattus) 建議我去向米蘭諾 (Milano) 打聽黑暗智者 (Dark Savant)。",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 609,
+      "sym": "FACT_QUEST_MILANO_RATTKIN_COLLECT",
+      "alt_en": "Milano says Rattkin will collect a debt from Savant.",
+      "alt_zh": "米蘭諾 (Milano) 說鼠人幫 (Rattkin) 要向黑暗智者 (Savant) 討債。",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 610,
+      "sym": "FACT_QUEST_MILANO_TALKS_ASTRAL",
+      "alt_en": "Milano says Savant got Astral Dominae on Guardia.",
+      "alt_zh": "米蘭諾 (Milano) 說黑暗智者 (Savant) 在瓜迪亞 (Guardia) 取得星界主宰 (Astral Dominae)。",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 611,
+      "sym": "FACT_QUEST_BARLONE_TALK_ASTRAL",
+      "alt_en": "Barlone will sell Astral Dominae... once he gets it.",
+      "alt_zh": "巴隆 (Barlone) 等到手後就會出售星界主宰 (Astral Dominae)……",
+      "alt_max": 99,
+      "desc_en": "Rattkin stole the Astral Dominae from Savant!",
+      "desc_zh": "鼠人幫 (Rattkin) 從黑暗智者 (Savant) 手中偷走了星界主宰 (Astral Dominae)！",
+      "desc_max": 107
+    },
+    {
+      "id": 612,
+      "sym": "FACT_QUEST_SHAMAN_DESTINY_ONE",
+      "alt_en": "7th bough... Our destiny is to find Destinae Dominus",
+      "alt_zh": "第七樹枝……我們的命運是尋找命運主宰 (Destinae Dominus)",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 613,
+      "sym": "FACT_QUEST_SHAMAN_DESTINY_TWO",
+      "alt_en": "7th bough... Go to Marten's Bluff. Get idol and words.",
+      "alt_zh": "第七樹枝……前往馬丁斷崖 (Marten's Bluff)，取得神像與文字。",
+      "alt_max": 99,
+      "desc_en": "Got idol! Got Marten's Diary!",
+      "desc_zh": "已取得神像！並找到馬丁 (Marten) 的日記！",
+      "desc_max": 107
+    },
+    {
+      "id": 614,
+      "sym": "FACT_QUEST_SHAMAN_DESTINY_TWO_EASY",
+      "alt_en": "Words? Shaman probably meant a diary...",
+      "alt_zh": "文字？薩滿 (Shaman) 指的大概是一本日記……",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 615,
+      "sym": "FACT_QUEST_SHAMAN_DESTINY_THREE",
+      "alt_en": "7th bough... After Bluff, meet Shaman on 6th bough.",
+      "alt_zh": "第七樹枝……去完斷崖後，在第六樹枝與薩滿 (Shaman) 會面。",
+      "alt_max": 99,
+      "desc_en": "Got Key of Serenity!",
+      "desc_zh": "已取得寧靜之鑰 (Key of Serenity)！",
+      "desc_max": 107
+    },
+    {
+      "id": 616,
+      "sym": "FACT_QUEST_MARTEN_DIARY",
+      "alt_en": "Marten's Diary: \"Eternal Trust Survives the Soul\"",
+      "alt_zh": "馬丁 (Marten) 的日記：「永恆的信賴超越靈魂」",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 617,
+      "sym": "FACT_QUEST_SHAMAN_GET_HELM",
+      "alt_en": "Get the Helm of Serenity.",
+      "alt_zh": "取得寧靜頭盔 (Helm of Serenity)。",
+      "alt_max": 99,
+      "desc_en": "Claimed the Helm of Serenity!",
+      "desc_zh": "已獲得寧靜頭盔 (Helm of Serenity)！",
+      "desc_max": 107
+    },
+    {
+      "id": 618,
+      "sym": "FACT_QUEST_SHAMAN_BRIDGE_EASY",
+      "alt_en": "Use Gooda Vines to make bridge.",
+      "alt_zh": "使用古達藤蔓 (Gooda Vines) 搭橋。",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 619,
+      "sym": "FACT_QUEST_SHAMAN_DD_HELM",
+      "alt_en": "To hold Destinae Dominus, wear Helm of Serenity.",
+      "alt_zh": "必須戴上寧靜頭盔 (Helm of Serenity) 才能持有命運主宰 (Destinae Dominus)。",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 620,
+      "sym": "FACT_QUEST_SHAMAN_FIND_MARTEN",
+      "alt_en": "Find Marten... disappeared long, long ago.",
+      "alt_zh": "尋找馬丁 (Marten)……他早在很久很久以前就失蹤了。",
+      "alt_max": 99,
+      "desc_en": "Found Marten!",
+      "desc_zh": "找到馬丁 (Marten) 了！",
+      "desc_max": 107
+    },
+    {
+      "id": 621,
+      "sym": "FACT_QUEST_GARI_TALKS_SECRET",
+      "alt_en": "Chief Gari told us of pact with Marten. See Shaman.",
+      "alt_zh": "加里酋長 (Gari) 告訴我們與馬丁 (Marten) 的約定。去見薩滿 (Shaman)。",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 622,
+      "sym": "FACT_QUEST_CHIEF_KILL_RATTS",
+      "alt_en": "Find Madras on fourth bough. Something about rats?",
+      "alt_zh": "到第四樹枝找馬德拉斯 (Madras)。好像和老鼠有關？",
+      "alt_max": 99,
+      "desc_en": "Found Madras!",
+      "desc_zh": "找到馬德拉斯 (Madras) 了！",
+      "desc_max": 107
+    },
+    {
+      "id": 623,
+      "sym": "FACT_QUEST_CHIEF_TO_MADRAS",
+      "alt_en": "Go to the 4th bough and find Madras.",
+      "alt_zh": "前往第四樹枝尋找馬德拉斯 (Madras)。",
+      "alt_max": 99,
+      "desc_en": "Found Madras!",
+      "desc_zh": "找到馬德拉斯 (Madras) 了！",
+      "desc_max": 107
+    },
+    {
+      "id": 624,
+      "sym": "FACT_QUEST_MADRAS_MARTEN_RUMOR",
+      "alt_en": "Madras thinks Marten might be in Sea Caves",
+      "alt_zh": "馬德拉斯 (Madras) 認為馬丁 (Marten) 可能在海蝕洞 (Sea Caves)",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 625,
+      "sym": "FACT_QUEST_MADRAS_MOOK_RUMOR",
+      "alt_en": "Madras thinks Mook want Umpani or T'Rang alliance.",
+      "alt_zh": "馬德拉斯 (Madras) 認為穆克人 (Mook) 想與安帕尼族 (Umpani) 或泰朗族 (T'Rang) 結盟。",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 626,
+      "sym": "FACT_QUEST_MADRAS_SEVEN_BOUGH",
+      "alt_en": "Madras says we can learn our destiny at 7th bough.",
+      "alt_zh": "馬德拉斯 (Madras) 說我們可以在第七樹枝知曉自己的命運。",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 627,
+      "sym": "FACT_QUEST_MADRAS_OPEXTERM",
+      "alt_en": "Kill Breeder Rats - Save Trynton!",
+      "alt_zh": "消滅繁育巨鼠——拯救特林頓 (Trynton)！",
+      "alt_max": 99,
+      "desc_en": "Destroyed the Rattkin Breeders! Saved Trynton!",
+      "desc_zh": "已消滅鼠人幫 (Rattkin) 的繁育巨鼠！拯救了特林頓 (Trynton)！",
+      "desc_max": 107
+    },
+    {
+      "id": 628,
+      "sym": "FACT_QUEST_MADRAS_CROCK_DD",
+      "alt_en": "Madras thinks Crock knows D.Dominus' location",
+      "alt_zh": "馬德拉斯 (Madras) 認為克洛克 (Crock) 知道命運主宰 (Destinae Dominus) 的下落",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 629,
+      "sym": "FACT_QUEST_FUZZFAS_SEVENTH_BOUGH",
+      "alt_en": "Go to 7th bough. Use Zuzu Petals and Mystery Potion.",
+      "alt_zh": "前往第七樹枝，使用祖祖花瓣 (Zuzu Petals) 與神秘藥水 (Mystery Potion)。",
+      "alt_max": 99,
+      "desc_en": "Finished 7th bough! Destiny revealed!",
+      "desc_zh": "完成第七樹枝的儀式！命運已然揭曉！",
+      "desc_max": 107
+    },
+    {
+      "id": 630,
+      "sym": "FACT_QUEST_RUMOR_MARTEN_DD",
+      "alt_en": "Word has it that Marten stole the Destinae Dominus.",
+      "alt_zh": "傳聞馬丁 (Marten) 偷走了命運主宰 (Destinae Dominus)。",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 633,
+      "sym": "FACT_QUEST_VIRGIN_1",
+      "alt_en": "Your ship has crashed, and Grimpak is dead.",
+      "alt_zh": "你們的飛船墜毀了，格林帕克 (Grimpak) 也已身亡。",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 634,
+      "sym": "FACT_QUEST_VIRGIN_2",
+      "alt_en": "Yet, at long last, you have arrived on Dominus.",
+      "alt_zh": "然而，你們終究還是抵達了多明納斯 (Dominus)。",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 635,
+      "sym": "FACT_QUEST_VIRGIN_3",
+      "alt_en": "Not the best beginning. It has to get better. Doesn't it?",
+      "alt_zh": "這算不上最理想的開局。接下來總會好轉的，對吧？",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 637,
+      "sym": "FACT_QUEST_SAVANT_MEET_1",
+      "alt_en": "Met the Dark Savant... briefly. Then, he disappeared.",
+      "alt_zh": "短暫遇見了黑暗智者 (Dark Savant)……隨後他便消失了。",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 638,
+      "sym": "FACT_QUEST_SAVANT_MEET_2",
+      "alt_en": "He claims we have stolen the Astral Dominae!",
+      "alt_zh": "他聲稱我們偷走了星界主宰 (Astral Dominae)！",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 639,
+      "sym": "FACT_QUEST_SAVANT_MEET_3",
+      "alt_en": "*We* haven't, but suspect the Rattkin have...",
+      "alt_zh": "*我們*沒偷，但懷疑是鼠人幫 (Rattkin) 幹的……",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 640,
+      "sym": "FACT_QUEST_CROCK_GET_TO_SEA",
+      "alt_en": "Crock says go through Bayjin to get to Sea Caves.",
+      "alt_zh": "克洛克 (Crock) 說要穿過貝金灘 (Bayjin) 才能抵達海蝕洞 (Sea Caves)。",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 641,
+      "sym": "FACT_QUEST_CROCK_WHERE_IS_MARTEN",
+      "alt_en": "According to Crock, Marten is in the Sea Caves!",
+      "alt_zh": "據克洛克 (Crock) 所說，馬丁 (Marten) 就在海蝕洞 (Sea Caves) 裡！",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 642,
+      "sym": "FACT_QUEST_CROCK_KILL_BREKEK",
+      "alt_en": "Kill Brekek and return to Crock with proof!",
+      "alt_zh": "殺死布雷克克 (Brekek) 並帶證據回去見克洛克 (Crock)！",
+      "alt_max": 99,
+      "desc_en": "Crock's mutant swamp frog is dead. Grow 'em big here.",
+      "desc_zh": "克洛克 (Crock) 的變異沼澤巨蛙已死。這地方的青蛙長得真大隻。",
+      "desc_max": 107
+    },
+    {
+      "id": 643,
+      "sym": "FACT_QUEST_ANDROID_FOUND",
+      "alt_en": "Found what seems to be a Savant Trooper.",
+      "alt_zh": "發現了一具似乎是智者機械兵 (Savant Trooper) 的東西。",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 644,
+      "sym": "FACT_QUEST_ANDROID_BROKEN",
+      "alt_en": "This Android doesn't seem to be working right...",
+      "alt_zh": "這具生化機械人 (Android) 似乎運作不太正常……",
+      "alt_max": 99,
+      "desc_en": "Fixed the Android! Can't wait to see what it knows...",
+      "desc_zh": "修好生化機械人 (Android) 了！迫不及待想知道它掌握了什麼情報……",
+      "desc_max": 107
+    },
+    {
+      "id": 645,
+      "sym": "FACT_QUEST_BAYJIN_JANETTE_HINT",
+      "alt_en": "Jan-ette's ship may hold clue to Savant's location.",
+      "alt_zh": "珍妮特 (Jan-ette) 的飛船上或許藏有黑暗智者 (Savant) 下落的線索。",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 646,
+      "sym": "FACT_QUEST_UMPANI_FIND_GLUMPH",
+      "alt_en": "Find Sgt. Glumph! Lost in Bayjin mission.",
+      "alt_zh": "尋找格蘭夫中士 (Glumph)！他在貝金灘 (Bayjin) 任務中失蹤。",
+      "alt_max": 99,
+      "desc_en": "Found Sgt. Glumph. Mission accomplished.",
+      "desc_zh": "已找到格蘭夫中士 (Glumph)。任務完成。",
+      "desc_max": 107
+    },
+    {
+      "id": 647,
+      "sym": "FACT_QUEST_UMPANI_ESCORT_GLUMPH",
+      "alt_en": "Escort Sgt. Glumph to Gen. Yamir.",
+      "alt_zh": "護送格蘭夫中士 (Glumph) 前往見亞米爾將軍 (Yamir)。",
+      "alt_max": 99,
+      "desc_en": "Job done! Brought Sgt. Glumph safely home.",
+      "desc_zh": "任務完成！已平安將格蘭夫中士 (Glumph) 帶回家。",
+      "desc_max": 107
+    },
+    {
+      "id": 648,
+      "sym": "FACT_QUEST_UMPANI_FIND_GLUMPH_TRANG",
+      "alt_en": "Freed an Umpani soldier, Sgt. Glumph in Bayjin.",
+      "alt_zh": "在貝金灘 (Bayjin) 救出了一名安帕尼族 (Umpani) 士兵——格蘭夫中士 (Glumph)。",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 649,
+      "sym": "FACT_QUEST_UMPANI_FIND_GLUMPH_NO_ALIGN",
+      "alt_en": "Freed Umpani soldier Sgt. Glumph.",
+      "alt_zh": "救出了安帕尼族 (Umpani) 士兵格蘭夫中士 (Glumph)。",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 650,
+      "sym": "FACT_QUEST_MARTEN_ON_SAVANT",
+      "alt_en": "Marten reveals our destiny is to fight the Savant.",
+      "alt_zh": "馬丁 (Marten) 揭示我們的命運就是與黑暗智者 (Savant) 一戰。",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 651,
+      "sym": "FACT_QUEST_MARTEN_ON_FORGE",
+      "alt_en": "Marten says the Cosmic Forge writes destiny itself!",
+      "alt_zh": "馬丁 (Marten) 說星界神筆 (Cosmic Forge) 能書寫命運本身！",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 652,
+      "sym": "FACT_QUEST_MARTEN_GET_HELM",
+      "alt_en": "Marten tells us we need the Helm of Serenity.",
+      "alt_zh": "馬丁 (Marten) 告訴我們需要寧靜頭盔 (Helm of Serenity)。",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 653,
+      "sym": "FACT_QUEST_ANSELM_ON_ASCENSION",
+      "alt_en": "Met Anselm. He believes we are the ones to ascend!",
+      "alt_zh": "見過安瑟姆 (Anselm)。他相信我們正是將要飛昇之人！",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 654,
+      "sym": "FACT_QUEST_RAPAX_KING_MINDREAD_QUEEN",
+      "alt_en": "Mindread Rapax King... the Queen is caged here.",
+      "alt_zh": "讀了拉帕克斯國王 (Rapax King) 的心……女王被囚禁在此處。",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 655,
+      "sym": "FACT_QUEST_RAPAX_FERRO_SEE_KING",
+      "alt_en": "Ferro tells us the Rapax King wishes to see us.",
+      "alt_zh": "費羅 (Ferro) 告訴我們拉帕克斯國王 (Rapax King) 想見我們。",
+      "alt_max": 99,
+      "desc_en": "We are now the official Rapax interrogators!",
+      "desc_zh": "我們現在成了拉帕克斯族 (Rapax) 的正式審訊官！",
+      "desc_max": 107
+    },
+    {
+      "id": 656,
+      "sym": "FACT_QUEST_RAPAX_KING_FIND_PRISONERS",
+      "alt_en": "Interrogate Umpani and T'Rang prisoners.",
+      "alt_zh": "審訊安帕尼族 (Umpani) 與泰朗族 (T'Rang) 俘虜。",
+      "alt_max": 99,
+      "desc_en": "Found prisoners. Interrogation, of sorts, complete.",
+      "desc_zh": "找到了俘虜。姑且算是完成審訊了吧。",
+      "desc_max": 107
+    },
+    {
+      "id": 657,
+      "sym": "FACT_QUEST_RAPAX_KING_VERIFIED_ALLIANCE",
+      "alt_en": "The King verified Savant and Rapax Alliance.",
+      "alt_zh": "國王證實了黑暗智者 (Savant) 與拉帕克斯族 (Rapax) 的同盟。",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 658,
+      "sym": "FACT_QUEST_RAPAX_KING_REVEALS_PLAN",
+      "alt_en": "The Rapax plan to destroy Trynton then Bayjin.",
+      "alt_zh": "拉帕克斯族 (Rapax) 計畫先毀滅特林頓 (Trynton)，再摧毀貝金灘 (Bayjin)。",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 659,
+      "sym": "FACT_QUEST_RAPAX_QUEEN_REVEALS_BOMB",
+      "alt_en": "Queen reveals entrance to Tower in Rapax Castle.",
+      "alt_zh": "女王透露了拉帕克斯城堡 (Rapax Castle) 內通往高塔的入口。",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 660,
+      "sym": "FACT_QUEST_PEACE_MISSION_ON",
+      "alt_en": "Achieve peace between Umpani and T'Rang!",
+      "alt_zh": "促成安帕尼族 (Umpani) 與泰朗族 (T'Rang) 之間的和平！",
+      "alt_max": 99,
+      "desc_en": "Peace between Umpani and T'Rang achieved!",
+      "desc_zh": "已促成安帕尼族 (Umpani) 與泰朗族 (T'Rang) 的和平！",
+      "desc_max": 107
+    },
+    {
+      "id": 661,
+      "sym": "FACT_QUEST_PEACE_UNLOCK_CAGES",
+      "alt_en": "Get key from Rapax Guard. Free Rodan & Drazic.",
+      "alt_zh": "從拉帕克斯族 (Rapax) 守衛取得鑰匙，救出羅丹 (Rodan) 與德拉齊克 (Drazic)。",
+      "alt_max": 99,
+      "desc_en": "Freed Rodan and Drazic from cages!",
+      "desc_zh": "已將羅丹 (Rodan) 與德拉齊克 (Drazic) 從牢籠中救出！",
+      "desc_max": 107
+    },
+    {
+      "id": 662,
+      "sym": "FACT_QUEST_ORBITLOG_BLACKSHIP",
+      "alt_en": "BLACK SHIP: Time, 2:21. Tracking Jammed.",
+      "alt_zh": "黑船 (BLACK SHIP)：時間 2:21。追蹤訊號遭干擾。",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 663,
+      "sym": "FACT_QUEST_ORBITLOG_GUARDIA",
+      "alt_en": "GUARDIA: Time, 11:34. Systems Failure.",
+      "alt_zh": "瓜迪亞號 (GUARDIA)：時間 11:34。系統故障。",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 664,
+      "sym": "FACT_QUEST_ORBITLOG_DEFENDER",
+      "alt_en": "DEFENDER: Time, 11:37. Intercept mission...",
+      "alt_zh": "捍衛者號 (DEFENDER)：時間 11:37。攔截任務……",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 665,
+      "sym": "FACT_QUEST_ORBITLOG_CALLISTO",
+      "alt_en": "CALLISTO: Landed.",
+      "alt_zh": "卡利斯托號 (CALLISTO)：已降落。",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 666,
+      "sym": "FACT_QUEST_ORBITLOG_BLACKSHIP2",
+      "alt_en": "BLACKSHIP: Tracking Jammed at Source.",
+      "alt_zh": "黑船 (BLACKSHIP)：追蹤訊號於源頭遭干擾。",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 667,
+      "sym": "FACT_QUEST_ORBITLOG_NARGISST",
+      "alt_en": "NARGISST: Time, 141:24. Track: 2X 4Y 10Z",
+      "alt_zh": "納吉斯特號 (NARGISST)：時間 141:24。軌跡：2X 4Y 10Z",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 668,
+      "sym": "FACT_QUEST_ORBITLOG_GALLEON",
+      "alt_en": "GALLEON: Time, 141:25. Landed. Mt. Gigas.",
+      "alt_zh": "加利恩號 (GALLEON)：時間 141:25。已降落於吉加斯山 (Mt. Gigas)。",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 669,
+      "sym": "FACT_QUEST_ORBITLOG_BLACKSHIP3",
+      "alt_en": "BLACK SHIP: ----Ship Destroyed----",
+      "alt_zh": "黑船 (BLACK SHIP)：----飛船已摧毀----",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 670,
+      "sym": "FACT_QUEST_ORBITCOOR_BLACKSHIP",
+      "alt_en": "BLACKSHIP: Orbit Coordinates: 10:24",
+      "alt_zh": "黑船 (BLACKSHIP)：軌道座標：10:24",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 671,
+      "sym": "FACT_QUEST_ORBITCOOR_TRANG",
+      "alt_en": "NARGISST: Orbit Coordinates: 7:17",
+      "alt_zh": "納吉斯特號 (NARGISST)：軌道座標：7:17",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 672,
+      "sym": "FACT_QUEST_ANTONE_ZYNARYX_PLATE_ITEMS2",
+      "alt_en": ". . . and Spider Silk",
+      "alt_zh": "……以及蜘蛛絲",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 673,
+      "sym": "FACT_QUEST_ANTONE_STEELHIDE_ITEMS2",
+      "alt_en": ". . . Seeker Sac and a Iron Weed Thorn.",
+      "alt_zh": "……毒尋者毒囊與一根鐵草荊棘。",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 674,
+      "sym": "FACT_QUEST_ANTONE_FEATHERWEIGHT_ITEMS2",
+      "alt_en": ". . . Feather and a Djinn Eye.",
+      "alt_zh": "……羽蛇之羽與一顆魔靈之眼。",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 675,
+      "sym": "FACT_QUEST_ANTONE_BEASTSLAYER_ITEMS2",
+      "alt_en": ". . . and a Giant Picus Egg.",
+      "alt_zh": "……以及一顆巨型皮庫斯鳥蛋。",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 676,
+      "sym": "FACT_QUEST_ANTONE_EBON_STAFF_ITEMS2",
+      "alt_en": ". . .  Mummy Dust.",
+      "alt_zh": "……木乃伊塵埃。",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 678,
+      "sym": "FACT_QUEST_KILL_ALSEDEXUS",
+      "alt_en": "We must kill Al-Sedexus to cure this condition...",
+      "alt_zh": "我們必須殺死阿爾賽德克蘇斯 (Al-Sedexus) 才能治癒這個症狀……",
+      "alt_max": 99,
+      "desc_en": "At last, Al-Sedexus is dead!",
+      "desc_zh": "阿爾賽德克蘇斯 (Al-Sedexus) 終於死了！",
+      "desc_max": 107
+    },
+    {
+      "id": 679,
+      "sym": "FACT_QUEST_FERRO_MIRROR_ARMOR_ITEMS",
+      "alt_en": "Mirror Armor: Silver Ore, Obsidian from Rapax Rift...",
+      "alt_zh": "鏡面鎧甲 (Mirror Armor)：銀礦石、拉帕克斯裂谷 (Rapax Rift) 黑曜石……",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 680,
+      "sym": "FACT_QUEST_FERRO_MIRROR_ARMOR_ITEMS2",
+      "alt_en": "... and a Locket of Reflection.",
+      "alt_zh": "……以及一個反射墜飾。",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 681,
+      "sym": "FACT_QUEST_FERRO_IVORY_BLADE_ITEMS",
+      "alt_en": "Ivory Blade: Hogar tusk, piece of Coral from Sea",
+      "alt_zh": "象牙之刃 (Ivory Blade)：霍加獠牙、海蝕洞 (Sea Caves) 的",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 682,
+      "sym": "FACT_QUEST_FERRO_IVORY_BLADE_ITEM2",
+      "alt_en": "... Caves and a Ring of Protection.",
+      "alt_zh": "……珊瑚，以及一枚保護之戒。",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 683,
+      "sym": "FACT_QUEST_FERRO_VAMPIRE_CHAIN_ITEMS",
+      "alt_en": "Vampire Chain: Vampire Bat's Wing, a Prisoner's...",
+      "alt_zh": "吸血鏈甲 (Vampire Chain)：吸血蝙蝠之翼、裂谷中的……",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 684,
+      "sym": "FACT_QUEST_FERRO_VAMPIRE_CHAIN_ITEM2",
+      "alt_en": "... Chain from the Rift and the Heart of a Sorceress.",
+      "alt_zh": "……囚犯鎖鏈，以及一顆女巫之心。",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 685,
+      "sym": "FACT_QUEST_ALADRYIAN_GOTO_TEMPLE",
+      "alt_en": "Initiation begins at Temple of the Initiate.",
+      "alt_zh": "入會儀式在入會者神殿 (Temple of the Initiate) 展開。",
+      "alt_max": 99,
+      "desc_en": "Our Initiation complete, we returned to Al-Adryian.",
+      "desc_zh": "入會儀式完成，我們已返回向阿爾阿德里安 (Al-Adryian) 覆命。",
+      "desc_max": 107
+    },
+    {
+      "id": 686,
+      "sym": "FACT_QUEST_RAPAX_INITIATES",
+      "alt_en": "Complete Templar Initiation.",
+      "alt_zh": "完成聖殿騎士入會儀式。",
+      "alt_max": 99,
+      "desc_en": "Templar Initiation Complete! ",
+      "desc_zh": "聖殿騎士入會儀式完成！",
+      "desc_max": 107
+    },
+    {
+      "id": 688,
+      "sym": "FACT_QUEST_FREE_QUEEN",
+      "alt_en": "Free the Rapax Queen from her cage.",
+      "alt_zh": "將拉帕克斯女王 (Rapax Queen) 從牢籠中救出。",
+      "alt_max": 99,
+      "desc_en": "Rapax Queen is free and returning to Castle.",
+      "desc_zh": "拉帕克斯女王 (Rapax Queen) 已獲釋並正返回城堡。",
+      "desc_max": 107
+    },
+    {
+      "id": 689,
+      "sym": "FACT_QUEST_RAPAX_RAFE2",
+      "alt_en": "Beckoning Stone opens Al-Sedexus' altar's gate",
+      "alt_zh": "召喚之石 (Beckoning Stone) 可開啟阿爾賽德克蘇斯 (Al-Sedexus) 祭壇之門",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 690,
+      "sym": "FACT_QUEST_RAPAX_TEMPLAR_INPROGRESS",
+      "alt_en": "Become a Templar Rapax.",
+      "alt_zh": "成為拉帕克斯聖殿騎士 (Templar Rapax)。",
+      "alt_max": 99,
+      "desc_en": "We have become Templar Rapax!",
+      "desc_zh": "我們已經成為拉帕克斯聖殿騎士 (Templar Rapax) 了！",
+      "desc_max": 107
+    },
+    {
+      "id": 691,
+      "sym": "FACT_QUEST_ALADRYIAN_GOTO_TEMPLE_DETAIL1",
+      "alt_en": "... for Initiation: Tell them Al-Adryian sent us.",
+      "alt_zh": "……入會事宜：告訴他們是阿爾阿德里安 (Al-Adryian) 派我們來的。",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 692,
+      "sym": "FACT_QUEST_ALADRYIAN_GOTO_TEMPLE_DETAIL2",
+      "alt_en": "... for Initiation: Get 3 items of Al-Sedexus Canezou.",
+      "alt_zh": "……入會事宜：取得阿爾賽德克蘇斯 (Al-Sedexus) 的3件卡內佐 (Canezou) 裝具。",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 693,
+      "sym": "FACT_QUEST_RAPAX_TEMPLAR_CEREMONY_ACTIVE",
+      "alt_en": "Complete Ceremony of the Initiate",
+      "alt_zh": "完成入會者典禮",
+      "alt_max": 99,
+      "desc_en": "The Ceremony is complete!",
+      "desc_zh": "典禮已完成！",
+      "desc_max": 107
+    },
+    {
+      "id": 694,
+      "sym": "FACT_QUEST_ALADRYIAN_GOTO_TEMPLE_DETAIL3",
+      "alt_en": "... for Initiation: Lastly, return to Al-Adryian.",
+      "alt_zh": "……入會事宜：最後回去見阿爾阿德里安 (Al-Adryian)。",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 697,
+      "sym": "FACT_QUEST_RAPAX_TEMPLAR_CEREMONY_ACTIVE1",
+      "alt_en": "... For Ceremony: Dress a member in Canezou.",
+      "alt_zh": "……典禮步驟：讓一名隊員穿戴卡內佐 (Canezou)。",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 698,
+      "sym": "FACT_QUEST_RAPAX_TEMPLAR_CEREMONY_ACTIVE2",
+      "alt_en": "... For Ceremony: Use Dark Nectar upon Altar.",
+      "alt_zh": "……典禮步驟：在祭壇上使用黑暗花蜜 (Dark Nectar)。",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 700,
+      "sym": "FACT_QUEST_TRANG_FIND_UMPANI_OPERATIVE",
+      "alt_en": "Find Umpani Operative. \"Destiny Arrives Tonight.\"",
+      "alt_zh": "尋找安帕尼族 (Umpani) 線人。暗號：「命運今夜降臨。」",
+      "alt_max": 99,
+      "desc_en": "Found Umpani Operative: Sgt. Kunar!",
+      "desc_zh": "找到安帕尼族 (Umpani) 線人：庫納爾中士 (Kunar)！",
+      "desc_max": 107
+    },
+    {
+      "id": 701,
+      "sym": "FACT_QUEST_ANTONE_REPEAT_ITEM",
+      "alt_en": "... but I had already provided it. He gave it back.",
+      "alt_zh": "……但我之前已經給過了，他把它還給了我。",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 702,
+      "sym": "FACT_QUEST_FERRO_REPEAT_ITEM",
+      "alt_en": "... but I had already provided it. He gave it back.",
+      "alt_zh": "……但我之前已經給過了，他把它還給了我。",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 703,
+      "sym": "FACT_QUEST_BALBRAK_LETTER_MOOK",
+      "alt_en": "Deliver Yamir's letter to Mook in Arnika. ",
+      "alt_zh": "將亞米爾 (Yamir) 的信送給亞尼卡 (Arnika) 的穆克人 (Mook)。",
+      "alt_max": 99,
+      "desc_en": "General's letter delivered. Report back to Balbrak.",
+      "desc_zh": "將軍的信已送達。向巴爾布拉克 (Balbrak) 覆命。",
+      "desc_max": 107
+    },
+    {
+      "id": 704,
+      "sym": "FACT_QUEST_BALBRAK_MOOK_ACCEPTANCE",
+      "alt_en": "Bring Mook's letter to Sgt. Balbrak.",
+      "alt_zh": "將穆克人 (Mook) 的回信帶給巴爾布拉克中士 (Balbrak)。",
+      "alt_max": 99,
+      "desc_en": "Gave Mook's Letter to Balbrak.",
+      "desc_zh": "已將穆克人 (Mook) 的回信交給巴爾布拉克 (Balbrak)。",
+      "desc_max": 107
+    },
+    {
+      "id": 705,
+      "sym": "FACT_YAMIR_MOTHER_OF_ALL_MISSIONS",
+      "alt_en": "Find T'Rang transporter. Disable. Destroy ship!",
+      "alt_zh": "找出泰朗族 (T'Rang) 傳送裝置並停用，接著摧毀飛船！",
+      "alt_max": 99,
+      "desc_en": "Success! T'Rang ship destroyed! Report to Yamir.",
+      "desc_zh": "任務成功！已摧毀泰朗族 (T'Rang) 飛船！向亞米爾 (Yamir) 報告。",
+      "desc_max": 107
+    },
+    {
+      "id": 706,
+      "sym": "FACT_QUEST_YAMIR_BLOWUP_SAVANT",
+      "alt_en": "Destroy Savant's ship. Use Cannons on Gigas top.",
+      "alt_zh": "摧毀黑暗智者 (Savant) 的飛船。動用吉加斯山 (Mt. Gigas) 頂的大砲。",
+      "alt_max": 99,
+      "desc_en": "Savant's ship destroyed!! Report back to Yamir.",
+      "desc_zh": "黑暗智者 (Savant) 的飛船已摧毀！！向亞米爾 (Yamir) 回報。",
+      "desc_max": 107
+    },
+    {
+      "id": 707,
+      "sym": "FACT_QUEST_BILDUBLU_RATTKIN",
+      "alt_en": "Sgt. Bildublu says he's heard of Rattkin in Trynton.",
+      "alt_zh": "比爾杜布魯中士 (Bildublu) 說他聽聞特林頓 (Trynton) 有鼠人幫 (Rattkin)。",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 708,
+      "sym": "FACT_QUEST_BILDUBLU_AP",
+      "alt_en": "Sgt. Bildublu believes Cosmic Circle is a real place.",
+      "alt_zh": "比爾杜布魯中士 (Bildublu) 相信星界之環 (Cosmic Circle) 真實存在。",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 709,
+      "sym": "FACT_QUEST_SPARKLE_SHAMAN_MARTEN",
+      "alt_en": "Pvt. Sparkle says talk to Shaman about Marten.",
+      "alt_zh": "史帕克爾二等兵 (Sparkle) 說可以向薩滿 (Shaman) 打聽馬丁 (Marten)。",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 710,
+      "sym": "FACT_QUEST_SPARKLE_SHAMAN_ASCENSION",
+      "alt_en": "Pvt. Sparkle says talk to Shaman about Ascension.",
+      "alt_zh": "史帕克爾二等兵 (Sparkle) 說可以向薩滿 (Shaman) 打聽飛昇之事。",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 711,
+      "sym": "FACT_QUEST_SPARKLE_RAT",
+      "alt_en": "Pvt. Sparkle says the Trynnie have a Rat problem.",
+      "alt_zh": "史帕克爾二等兵 (Sparkle) 說特林尼族 (Trynnie) 正苦於鼠患。",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 712,
+      "sym": "FACT_QUEST_BALBRAK_COMM_CREDIT",
+      "alt_en": "Go to Commissary and get equipped.",
+      "alt_zh": "前往軍需處 (Commissary) 領取裝備。",
+      "alt_max": 99,
+      "desc_en": "Got Commissary credit.",
+      "desc_zh": "已取得軍需處 (Commissary) 額度。",
+      "desc_max": 107
+    },
+    {
+      "id": 713,
+      "sym": "FACT_QUEST_KUNAR_INSTRUCTIONS1",
+      "alt_en": "Got Fake Top Pass from Kunar. Use it to get inside",
+      "alt_zh": "從庫納爾 (Kunar) 拿到偽造最高通行證，用它潛入",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 714,
+      "sym": "FACT_QUEST_KUNAR_INSTRUCTIONS2",
+      "alt_en": "... Mt. Gigas. Get to top level. Reach ship and",
+      "alt_zh": "……吉加斯山 (Mt. Gigas)，登上頂層抵達飛船，並",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 715,
+      "sym": "FACT_QUEST_KUNAR_INSTRUCTIONS3",
+      "alt_en": "... sever latch cord. Code: \"Transfer to Base.\"",
+      "alt_zh": "……切斷鎖扣纜線。代碼：「轉移至基地 (Transfer to Base)。」",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 716,
+      "sym": "FACT_QUEST_RUBBLE_DO_OC",
+      "alt_en": "Complete Umpani Obstacle Course.",
+      "alt_zh": "完成安帕尼族 (Umpani) 障礙訓練場 (Obstacle Course)。",
+      "alt_max": 99,
+      "desc_en": "Obstacle Course complete. Report to Balbrak.",
+      "desc_zh": "障礙訓練完成，向巴爾布拉克 (Balbrak) 報告。",
+      "desc_max": 107
+    },
+    {
+      "id": 717,
+      "sym": "FACT_QUEST_BALBRAK_TO_RUBBLE_OC",
+      "alt_en": "Report to Sgt. Rubble on Obstacle Course.",
+      "alt_zh": "前往障礙訓練場向拉布爾中士 (Rubble) 報到。",
+      "alt_max": 99,
+      "desc_en": "Reported for training at Obstacle Course.",
+      "desc_zh": "已前往障礙訓練場報到受訓。",
+      "desc_max": 107
+    },
+    {
+      "id": 718,
+      "sym": "FACT_QUEST_PANRACK_BUY_FLAG",
+      "alt_en": "Sgt. Panrack says we can get flag at Commissary.",
+      "alt_zh": "潘拉克中士 (Panrack) 說軍需處 (Commissary) 可以買到軍旗。",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 719,
+      "sym": "FACT_QUEST_BALBRAK_REPORT_YAMIR",
+      "alt_en": "Report to General Yamir.",
+      "alt_zh": "向亞米爾將軍 (Yamir) 報到。",
+      "alt_max": 99,
+      "desc_en": "Reported to General Yamir as ordered.",
+      "desc_zh": "已遵命向亞米爾將軍 (Yamir) 報到。",
+      "desc_max": 107
+    },
+    {
+      "id": 720,
+      "sym": "FACT_QUEST_YAMIR_FORGE",
+      "alt_en": "General tells of Cosmic Forge, pen of destiny.",
+      "alt_zh": "將軍談起星界神筆 (Cosmic Forge)——書寫命運之筆。",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 721,
+      "sym": "FACT_QUEST_YAMIR_BOYS_HOME",
+      "alt_en": "Go to Bayjin and bring our troops back home!",
+      "alt_zh": "前往貝金灘 (Bayjin) 將我方部隊平安帶回！",
+      "alt_max": 99,
+      "desc_en": "Returned our soldier from Bayjin. ",
+      "desc_zh": "已將我方士兵從貝金灘 (Bayjin) 帶回。",
+      "desc_max": 107
+    },
+    {
+      "id": 722,
+      "sym": "FACT_QUEST_YAMIR_TO_RUBBLE_UTU",
+      "alt_en": "Report to Sgt. Rubble for UTU Training.",
+      "alt_zh": "向拉布爾中士 (Rubble) 報到接受水下戰術部隊 (UTU) 訓練。",
+      "alt_max": 99,
+      "desc_en": "Reported to Sgt. Rubble as ordered.",
+      "desc_zh": "已遵命向拉布爾中士 (Rubble) 報到。",
+      "desc_max": 107
+    },
+    {
+      "id": 723,
+      "sym": "FACT_QUEST_YAMIR_GLUMPH_SURPRISE",
+      "alt_en": "Brought Glumph to the General. He's safe at last.",
+      "alt_zh": "已將格蘭夫 (Glumph) 帶去見將軍，他總算平安無事了。",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 724,
+      "sym": "FACT_QUEST_BALBRAK_HIGARDI_ASCENSION",
+      "alt_en": "Sgt. Balbrak says talk to Higardi about Ascension.",
+      "alt_zh": "巴爾布拉克中士 (Balbrak) 說可以向海加迪人 (Higardi) 打聽飛昇之事。",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 725,
+      "sym": "FACT_QUEST_UMPANI_BEGIN1",
+      "alt_en": "Our ship was shot down by the Dark Savant...",
+      "alt_zh": "我們的飛船遭到黑暗智者 (Dark Savant) 擊落……",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 726,
+      "sym": "FACT_QUEST_UMPANI_BEGIN2",
+      "alt_en": "... We all survived. Our luggage? Schrapnel, we",
+      "alt_zh": "……我們全都活了下來。至於行李？大概炸成碎片了吧。",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 727,
+      "sym": "FACT_QUEST_UMPANI_BEGIN3",
+      "alt_en": "... figure. The Umpani got us out alive and brought",
+      "alt_zh": "……是安帕尼族 (Umpani) 救了我們一命，並把我們帶到",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 728,
+      "sym": "FACT_QUEST_UMPANI_BEGIN4",
+      "alt_en": "... us to Mt. Gigas. Haven't decided whether we'll",
+      "alt_zh": "……吉加斯山 (Mt. Gigas)。還沒決定要不要再次入伍，",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 729,
+      "sym": "FACT_QUEST_UMPANI_BEGIN5",
+      "alt_en": "... re-enlist. Such a big world. So much possibility.",
+      "alt_zh": "……這個世界如此遼闊，充滿無限可能。",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 730,
+      "sym": "FACT_QUEST_UMPANI_THE_END",
+      "alt_en": "Sgt. Balbrak tossed us out of the IUF! ",
+      "alt_zh": "巴爾布拉克中士 (Balbrak) 把我們踢出了 IUF！",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 731,
+      "sym": "FACT_QUEST_BALBRAK_TO_TRANG_ITEM1",
+      "alt_en": "Confirm T'Rang sighting at Marten's Bluff.",
+      "alt_zh": "確認馬丁斷崖 (Marten's Bluff) 的泰朗族 (T'Rang) 蹤跡。",
+      "alt_max": 99,
+      "desc_en": "Confirmed T'Rang Camp! ",
+      "desc_zh": "已確認泰朗族 (T'Rang) 營地！",
+      "desc_max": 107
+    },
+    {
+      "id": 732,
+      "sym": "FACT_QUEST_BALBRAK_TO_TRANG_ITEM2",
+      "alt_en": "...Bring back 100 percent T'Rang item.",
+      "alt_zh": "……帶回一件百分之百屬於泰朗族 (T'Rang) 的物品。",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 733,
+      "sym": "FACT_QUEST_BALBRAK_RECON_REPORTS1",
+      "alt_en": "Recon: News of 2 objects similar to Astral Dominae",
+      "alt_zh": "偵察情報：有兩個類似星界主宰 (Astral Dominae) 的物件消息",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 735,
+      "sym": "FACT_QUEST_BALBRAK_TO_RUBBLE_FR",
+      "alt_en": "Report to Sgt. Rubble inside for more training.",
+      "alt_zh": "進基地向拉布爾中士 (Rubble) 報到接受進階訓練。",
+      "alt_max": 99,
+      "desc_en": "Reported for Training with Rubble.",
+      "desc_zh": "已向拉布爾 (Rubble) 報到受訓。",
+      "desc_max": 107
+    },
+    {
+      "id": 736,
+      "sym": "FACT_QUEST_BALBRAK_EWAXXLOGIN",
+      "alt_en": "EWAXX: Login: STORM. Password: BIGBADMAMA.",
+      "alt_zh": "EWAXX 系統：帳號 STORM，密碼 BIGBADMAMA。",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 737,
+      "sym": "FACT_QUEST_BALBRAK_GLUMPH",
+      "alt_en": "Seems we missed one, Glumph, in Bayjin.",
+      "alt_zh": "看來我們漏掉了一名同伴——在貝金灘 (Bayjin) 的格蘭夫 (Glumph)。",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 738,
+      "sym": "FACT_QUEST_BALBRAK_GLUMPH_SURPRISE",
+      "alt_en": "Balbrak wants us and Glumph to see the General.",
+      "alt_zh": "巴爾布拉克 (Balbrak) 要我們帶格蘭夫 (Glumph) 去見將軍。",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 739,
+      "sym": "FACT_QUEST_RUBBLE_SIGNUP",
+      "alt_en": "Sgt. Rubble says I need to see Balbrak first...",
+      "alt_zh": "拉布爾中士 (Rubble) 說我得先去找巴爾布拉克 (Balbrak)……",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 740,
+      "sym": "FACT_QUEST_RUBBLE_FR1",
+      "alt_en": "Got Rocket Launcher. Use Range to improve skill.",
+      "alt_zh": "已取得火箭發射器，利用靶場提升射擊技能。",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 741,
+      "sym": "FACT_QUEST_RUBBLE_FR2",
+      "alt_en": "Report to Rubble at Covert Ops.",
+      "alt_zh": "前往機密潛行訓練區 (Covert Ops) 向拉布爾 (Rubble) 報到。",
+      "alt_max": 99,
+      "desc_en": "Reported at Covert Ops as requested.",
+      "desc_zh": "已依指示前往機密潛行訓練區 (Covert Ops) 報到。",
+      "desc_max": 107
+    },
+    {
+      "id": 742,
+      "sym": "FACT_QUEST_RUBBLE_CO1",
+      "alt_en": "Complete Covert Ops.",
+      "alt_zh": "完成機密潛行訓練 (Covert Ops)。",
+      "alt_max": 99,
+      "desc_en": "Completed Covert Ops. Report back to Balbrak.",
+      "desc_zh": "已完成機密潛行訓練 (Covert Ops)，向巴爾布拉克 (Balbrak) 覆命。",
+      "desc_max": 107
+    },
+    {
+      "id": 743,
+      "sym": "FACT_QUEST_RUBBLE_CO2",
+      "alt_en": "... Get five flags. Get out alive. Report to Rubble.",
+      "alt_zh": "……奪取五面旗幟並活著出來，再向拉布爾 (Rubble) 報告。",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 744,
+      "sym": "FACT_QUEST_RUBBLE_UTU",
+      "alt_en": "Train for Underwater Tactical Unit. Suit up.",
+      "alt_zh": "接受水下戰術部隊 (UTU) 訓練，穿上潛水服。",
+      "alt_max": 99,
+      "desc_en": "Training done... sort of. It's an on-the-job thing!",
+      "desc_zh": "訓練完成……大概吧，反正是在實戰中邊做邊學！",
+      "desc_max": 107
+    },
+    {
+      "id": 745,
+      "sym": "FACT_QUEST_RUBBLE_UTU2",
+      "alt_en": "... UTU: Magic might not work. Keep our suits on at",
+      "alt_zh": "……UTU：魔法可能會失效，務必全程穿著潛水服。",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 746,
+      "sym": "FACT_QUEST_RUBBLE_UTU3",
+      "alt_en": "... all times. One tunnel below leads to Bayjin.",
+      "alt_zh": "……下方有一條隧道可通往貝金灘 (Bayjin)。",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 757,
+      "sym": "FACT_QUEST_VI_BRING_TO_BRAFFIT",
+      "alt_en": "Vi would like to see Lord Braffit...",
+      "alt_zh": "薇 (Vi) 想去見布拉菲特領主 (Braffit)……",
+      "alt_max": 99,
+      "desc_en": "Brought Vi to Braffit safely.",
+      "desc_zh": "已平安將薇 (Vi) 帶去見布拉菲特 (Braffit)。",
+      "desc_max": 107
+    },
+    {
+      "id": 758,
+      "sym": "FACT_QUEST_VI_BRING_TO_HELI",
+      "alt_en": "Vi would like to visit He'Li at her bar.",
+      "alt_zh": "薇 (Vi) 想去酒吧拜訪赫莉 (He'Li)。",
+      "alt_max": 99,
+      "desc_en": "Visited He'Li with Vi.",
+      "desc_zh": "已陪薇 (Vi) 拜訪了赫莉 (He'Li)。",
+      "desc_max": 107
+    },
+    {
+      "id": 761,
+      "sym": "FACT_QUEST_BELA_SETUP2",
+      "alt_en": "Bela has long been interested in the Cosmic Circle.",
+      "alt_zh": "貝拉 (Bela) 長久以來一直對星界之環 (Cosmic Circle) 深感興趣。",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 762,
+      "sym": "FACT_QUEST_BELA_SETUP3",
+      "alt_en": "The Cosmic Forge is in the Cosmic Circle.",
+      "alt_zh": "星界神筆 (Cosmic Forge) 就在星界之環 (Cosmic Circle) 之中。",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 763,
+      "sym": "FACT_QUEST_BELA_SETUP1",
+      "alt_en": "We met Bela. He says he's been waiting for us.",
+      "alt_zh": "我們遇見了貝拉 (Bela)，他說自己一直在等我們。",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 764,
+      "sym": "FACT_QUEST_BELA_AGREED",
+      "alt_en": "Bela asked for our help, and we agreed.",
+      "alt_zh": "貝拉 (Bela) 請求我們相助，我們答應了。",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 765,
+      "sym": "FACT_QUEST_BELA_PLAN1",
+      "alt_en": "Bela's plan is this: We go to Arnika and disarm the",
+      "alt_zh": "貝拉 (Bela) 的計畫是：前往亞尼卡 (Arnika) 拆除",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 766,
+      "sym": "FACT_QUEST_BELA_PLAN2",
+      "alt_en": "... bomb inside the Tower. Then, we gather the 3",
+      "alt_zh": "……高塔內的炸彈，接著收集齊三大",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 767,
+      "sym": "FACT_QUEST_BELA_PLAN3",
+      "alt_en": "... artifacts and meet him on Ascension Peak.",
+      "alt_zh": "……神器，並到飛昇峰 (Ascension Peak) 與他會合。",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 768,
+      "sym": "FACT_QUEST_BELA_RING",
+      "alt_en": "At long last, we returned Becky's ring.",
+      "alt_zh": "我們終於歸還了貝琪 (Becky) 的戒指。",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 769,
+      "sym": "FACT_QUEST_BELA_SETUP4",
+      "alt_en": "Many years ago, the Forge was stolen from the",
+      "alt_zh": "多年以前，星界神筆 (Cosmic Forge) 從",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 770,
+      "sym": "FACT_QUEST_BELA_SETUP5",
+      "alt_en": "Cosmic Circle. That's how this whole mess began.",
+      "alt_zh": "星界之環 (Cosmic Circle) 被盜，這一切混亂便由此開始。",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 771,
+      "sym": "FACT_QUEST_ALETHEIDES_MEET1",
+      "alt_en": "Met Aletheides, who claims to be a servant of the",
+      "alt_zh": "遇見阿萊塞德斯 (Aletheides)，他自稱是",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 772,
+      "sym": "FACT_QUEST_ALETHEIDES_MEET2",
+      "alt_en": "... Cosmic Lords. He says there are others here, the",
+      "alt_zh": "……星界領主 (Cosmic Lords) 的僕從。他說此地還有其他勢力，包含",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 773,
+      "sym": "FACT_QUEST_ALETHEIDES_MEET3",
+      "alt_en": "... Umpani, T'Rang, Mook and the Dark Savant, all",
+      "alt_zh": "……安帕尼族 (Umpani)、泰朗族 (T'Rang)、穆克人 (Mook) 與黑暗智者 (Dark Savant)，皆",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 774,
+      "sym": "FACT_QUEST_ALETHEIDES_MEET4",
+      "alt_en": "... for the same reason: ascend to the Cosmic Circle.",
+      "alt_zh": "……懷著相同目的：飛昇至星界之環 (Cosmic Circle)。",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 776,
+      "sym": "FACT_QUEST_MOOK_BUDDY_TELLS_OF_CM",
+      "alt_en": "Our Mook says these Mook have the Chaos Moliri!",
+      "alt_zh": "我們的穆克人 (Mook) 隊員說這群穆克人手上有混沌造物 (Chaos Moliri)！",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 783,
+      "sym": "FACT_QUEST_UMISSION_RODAN_MISSING",
+      "alt_en": "Balbrak notes someone named Rodan is missing...",
+      "alt_zh": "巴爾布拉克 (Balbrak) 提到一名叫羅丹 (Rodan) 的人失蹤了……",
+      "alt_max": 99,
+      "desc_en": "Found Rodan!",
+      "desc_zh": "找到羅丹 (Rodan) 了！",
+      "desc_max": 107
+    },
+    {
+      "id": 785,
+      "sym": "FACT_QUEST_SAVANT_TARGET_COORDINATES1",
+      "alt_en": "Use Orbit Tracker to get Orbital Coordinates",
+      "alt_zh": "使用軌道追蹤器 (Orbit Tracker) 取得軌道座標",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 798,
+      "sym": "FACT_ASTRAL_FAKE_POSSESS1",
+      "alt_en": "...Might be able to use this to fool others!",
+      "alt_zh": "……也許能用這東西來騙過別人！",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    },
+    {
+      "id": 805,
+      "sym": "FACT_QUEST_RAPAX_RAFE_SHE_DEAD",
+      "alt_en": "Of course, we already killed her...",
+      "alt_zh": "當然，我們早就殺了她……",
+      "alt_max": 99,
+      "desc_en": "",
+      "desc_zh": "",
+      "desc_max": 107
+    }
+  ]
+}

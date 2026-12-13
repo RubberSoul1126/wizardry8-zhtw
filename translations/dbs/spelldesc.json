@@ -1,0 +1,511 @@
+{
+  "file": "SPELLDESC.DBS",
+  "count": 160,
+  "entries": [
+    {
+      "id": 1,
+      "en": "A small spray of burning acid damages one creature.",
+      "zh": "噴出一小股灼熱強酸，對單一生物造成傷害。"
+    },
+    {
+      "id": 2,
+      "en": "Magically increases the party's armor class and aids their chances of hitting their targets.  Power level increases the duration of the spell but has no impact on its effectiveness.",
+      "zh": "以魔法提升全隊的護甲等級，並提高攻擊命中目標的機率。威力等級會延長法術持續時間，但不會影響其效果。"
+    },
+    {
+      "id": 3,
+      "en": "Attempts to magically influence an NPC to be more friendly towards the party.",
+      "zh": "嘗試以魔法影響一名 NPC，使其對隊伍抱持更友善的態度。"
+    },
+    {
+      "id": 4,
+      "en": "A chilling gust of cold damages a single creature.",
+      "zh": "刮起一陣刺骨寒風，對單一生物造成傷害。"
+    },
+    {
+      "id": 5,
+      "en": "A jolting spark of electrical energy zaps one creature.",
+      "zh": "釋放一道猛烈的電流火花電擊單一生物。"
+    },
+    {
+      "id": 6,
+      "en": "Magically soothes the wounds of a single character.",
+      "zh": "以魔法撫平單一角色的傷勢。"
+    },
+    {
+      "id": 7,
+      "en": "An annoying irritant coats enemies in front of the caster, lessening their ability to attack and defend",
+      "zh": "以令人難耐的刺激物覆蓋施法者前方的敵人，削弱其攻擊與防禦能力。"
+    },
+    {
+      "id": 8,
+      "en": "A small flaming ball, lasting the entire day, illuminates the area around the party.  The amount of illumination provided is dependent on power level.",
+      "zh": "召喚一顆可持續一整天的小型火球，照亮隊伍周圍的區域。照明範圍取決於威力等級。"
+    },
+    {
+      "id": 9,
+      "en": "Inflicts magical damage to one opponent.",
+      "zh": "對單一敵人造成魔法傷害。"
+    },
+    {
+      "id": 10,
+      "en": "A small jolt of mental energy damages one opponent, possibly causing insanity.",
+      "zh": "以一股短促的心靈能量衝擊單一敵人造成傷害，並可能使其陷入瘋狂。"
+    },
+    {
+      "id": 11,
+      "en": "Disables one opponent by solidifying the life fluids.  Duration of the paralysis is determined by power level.",
+      "zh": "凝固單一敵人體內的生命體液，使其動彈不得。麻痺持續時間取決於威力等級。"
+    },
+    {
+      "id": 12,
+      "en": "Lulls a group of opponents into peaceful slumber, leaving them incapable of attacking or defending.  The slumbering entity is likely to awaken should they take injury while sleeping.",
+      "zh": "使一群敵人陷入平靜的沉睡，無法進行攻擊或防禦。沉睡中的目標若在睡夢中受到傷害，便很可能驚醒。"
+    },
+    {
+      "id": 13,
+      "en": "A rejuvenating boost of energy restores a portion of stamina to a single target.",
+      "zh": "注入一股提振活力的能量，為單一目標回復部分耐力。"
+    },
+    {
+      "id": 14,
+      "en": "Meddles with the mental perspective of a group of creatures, causing fear, which reduces their ability to fight, or in extreme cases, may cause complete unconsciousness.  Terrified opponents may cower in fear or flee in terror.",
+      "zh": "擾亂一群生物的心智認知，使其陷入恐懼而削弱戰鬥能力，嚴重時甚至可能直接昏迷。驚恐的敵人可能會嚇得瑟瑟發抖或倉皇逃竄。"
+    },
+    {
+      "id": 15,
+      "en": "A blindingly bright light erupts from the targeted location and leaves affected opponents sightless and helpless.",
+      "zh": "在目標位置爆發出刺眼強光，使受影響的敵人失明並陷入無助。"
+    },
+    {
+      "id": 16,
+      "en": "Attempts to cure one character from any of the minor conditions of fear, sleep, blindness, nausea and irritation.",
+      "zh": "嘗試為單一角色解除恐懼、睡眠、失明、噁心與焦躁等輕微異常狀態。"
+    },
+    {
+      "id": 17,
+      "en": "Heightens the perceptions of all party members, allowing them to easily spot hidden items or things out of the ordinary.  Power level increases the duration of the spell but has no impact on its effectiveness. ",
+      "zh": "強化全體隊員的感知能力，讓隊伍更容易察覺隱藏物品或異常之處。威力等級會延長法術持續時間，但不會影響其效果。"
+    },
+    {
+      "id": 18,
+      "en": "Provides a boost to the lock and traps skill, increasing the chances of identifying the trap elements and improving the results obtained when disarming the trap.",
+      "zh": "提升「開鎖與陷阱」技能，增加辨識陷阱機制的機率，並提高解除陷阱時的成功率。"
+    },
+    {
+      "id": 19,
+      "en": "Gives the target the ability to breathe a cone of blistering acidic vapor on nearby opponents.  Power level increases the duration of the spell but has no impact on its effectiveness.",
+      "zh": "賦予目標向鄰近敵人噴吐錐形灼熱酸霧的能力。威力等級會延長法術持續時間，但不會影響其效果。"
+    },
+    {
+      "id": 20,
+      "en": "Magically enhances the ability of all party members to hit their target and penetrate their opponent's armor.",
+      "zh": "以魔法強化全體隊員的攻擊命中率，並提升穿透敵人護甲的能力。"
+    },
+    {
+      "id": 21,
+      "en": "Beckons a guardian angel to absorb the damage from any attack against the protected character.  The amount of damage that is absorbed by the guardian angel is dependent on power level.",
+      "zh": "召請守護天使為受保護的角色吸收來自任何攻擊的傷害。守護天使可吸收的傷害總量取決於威力等級。"
+    },
+    {
+      "id": 22,
+      "en": "Divine liquid sears unholy creatures of the undead and demonic varieties.",
+      "zh": "神聖之水會灼傷不死生物與惡魔等邪惡存在。"
+    },
+    {
+      "id": 23,
+      "en": "Attempts to reveal the true nature of unidentified items.  Power level is automatically calibrated to the complexity of the item.",
+      "zh": "嘗試揭示未鑑定物品的真實面貌。威力等級會依據物品的複雜程度自動調整。"
+    },
+    {
+      "id": 24,
+      "en": "A deranging blast of mental energy tries to make a group of creatures go insane.",
+      "zh": "釋放一股致瘋的心靈能量衝擊，嘗試使一群生物陷入瘋狂。"
+    },
+    {
+      "id": 25,
+      "en": "Small, but powerful missiles of magical energy inflict damage on opponents in front of the caster.",
+      "zh": "發射數枚小巧卻威力強大的魔法能量飛彈，對施法者前方的敵人造成傷害。"
+    },
+    {
+      "id": 26,
+      "en": "Forms a magical shield of thickened air around the party which may deflect non-magical missiles fired at a single character. It offers no protection against breath attacks directed at the entire party.",
+      "zh": "在隊伍周圍形成一層由高密度空氣構成的魔法護盾，有機會偏折射向單一角色的非魔法投射物。此護盾無法抵禦針對全隊的吐息攻擊。"
+    },
+    {
+      "id": 27,
+      "en": "A cloak of gleaming blades forms around the protected member, wounding any attacker that strikes against it.",
+      "zh": "在受保護的隊員周身凝結出一件閃耀利刃的斗篷，傷害任何近身攻擊的敵人。"
+    },
+    {
+      "id": 28,
+      "en": "A piercing cone of high frequency sound waves injures opponents positioned in front of the caster.",
+      "zh": "向施法者前方釋放錐形刺耳的高頻音波，傷害範圍內的敵人。"
+    },
+    {
+      "id": 29,
+      "en": "Targets a group of enemies, hoping to reduce the speed at which a creature moves, making them less able to defend themselves and more likely to be hit.",
+      "zh": "鎖定一群敵人，嘗試降低其行動速度，使其防禦能力下降且更容易被擊中。"
+    },
+    {
+      "id": 30,
+      "en": "A painfully loud sound of such high decibel level may render opponents unconscious or numb with terror.",
+      "zh": "發出震耳欲聾的高分貝巨響，可能使敵人陷入昏迷或因恐懼而動彈不得。"
+    },
+    {
+      "id": 31,
+      "en": "A sticky web, fired in a cone, may restrain enemies in the direction it is cast. ",
+      "zh": "朝施法方向呈錐形射出黏稠的蛛網，可能纏縛該方向上的敵人。"
+    },
+    {
+      "id": 32,
+      "en": "Creates a magic armor plating around the party, improving their armor class.",
+      "zh": "在隊伍周圍凝結一層魔法裝甲，提升全隊的護甲等級。"
+    },
+    {
+      "id": 33,
+      "en": "A subtle camouflage makes it more difficult to be seen, making it seem as if you appeared out of nowhere when finally noticed by your opponent. Chameleon has no effect during combat.",
+      "zh": "精妙的偽裝讓隊伍更難以被發覺，當敵人終於注意到你們時，會彷彿你們憑空現身一般。「變色龍」在戰鬥中沒有效果。"
+    },
+    {
+      "id": 34,
+      "en": "Attempts to cure the immobilizing conditions of paralysis and web from one character.",
+      "zh": "嘗試解除單一角色身上無法行動的麻痺與纏縛狀態。"
+    },
+    {
+      "id": 35,
+      "en": "Attempts to cure one character from poisoning.",
+      "zh": "嘗試為單一角色解除中毒狀態。"
+    },
+    {
+      "id": 36,
+      "en": "Blazing fireballs burn opponents within the range of the detonation spot.",
+      "zh": "熾熱的火球會灼傷引爆點範圍內的所有敵人。"
+    },
+    {
+      "id": 37,
+      "en": "Attempts to solidly freeze a group of monsters, causing paralysis.",
+      "zh": "嘗試將一群怪物徹底凍結，使其陷入麻痺狀態。"
+    },
+    {
+      "id": 38,
+      "en": "A strobing light creates an enticing lure, drawing hostile opponents mindlessly towards it.  It will not affect neutral or friendly entities.",
+      "zh": "閃爍的光芒形成具誘惑力的誘餌，吸引敵對目標失去理智地朝其靠近。對中立或友善目標無效。"
+    },
+    {
+      "id": 39,
+      "en": "Magically tries to hold a lock's tumblers in the open position.  Number of tumblers affected is relative to the power level. A caster can only sustain one casting of the spell at a time.  When cast on a trapped chest, it tries to open the chest and circumvent the trap.",
+      "zh": "以魔法嘗試將鎖頭的彈簧鎖芯固定在開啟位置，受影響的鎖芯數量與威力等級相關。每名施法者同一時間只能維持一次此法術的效果。對設有陷阱的寶箱施放時，會嘗試開啟寶箱並繞過陷阱。"
+    },
+    {
+      "id": 40,
+      "en": "Increases the party's resistance to magic from all 6 realms.",
+      "zh": "提升全隊對所有六大領域魔法的抗性。"
+    },
+    {
+      "id": 41,
+      "en": "Tries to magically draw thoughts from the head of an NPC.",
+      "zh": "嘗試以魔法探取一名 NPC 腦中的想法。"
+    },
+    {
+      "id": 42,
+      "en": "Putrid odors assault opponents within range of the target area, painfully searing their lungs and possibly causing nausea or unconsciousness.",
+      "zh": "惡臭氣體襲擊目標區域內的敵人，劇烈灼傷其肺部，並可能導致噁心或昏迷。"
+    },
+    {
+      "id": 43,
+      "en": "A fiery burst of mental power flares in a cone from the caster, singeing the brains of creatures within range.",
+      "zh": "從施法者身上呈錐形爆發出一股熾烈的心靈能量，灼傷範圍內生物的大腦。"
+    },
+    {
+      "id": 44,
+      "en": "A boost of rejuvenating energy restores a portion of stamina to all members of the party.",
+      "zh": "注入一股提振活力的能量，為全體隊員回復部分耐力。"
+    },
+    {
+      "id": 45,
+      "en": "Ghostly watchdogs alert the party to approaching monsters, awakening sleeping members and reducing the chance of being surprised.  Power level increases the duration of the spell but has no impact on its effectiveness.",
+      "zh": "幽靈看門犬會在怪物逼近時向隊伍示警，喚醒沉睡的隊員並降低遭到突襲的機率。威力等級會延長法術持續時間，但不會影響其效果。"
+    },
+    {
+      "id": 46,
+      "en": "Deadens the air surrounding affected creatures, eliminating the transfer of sound waves thus preventing their use of vocal magic.",
+      "zh": "使受影響生物周圍的空氣歸於死寂，阻斷音波傳遞，進而阻止其施放需要詠唱的魔法。"
+    },
+    {
+      "id": 47,
+      "en": "A vortex of stones emanate from the caster in a cone shaped barrage of pellets, doing damage to multiple targets.",
+      "zh": "從施法者處捲起一陣飛石漩渦，化作錐形彈幕轟擊並傷害多個目標。"
+    },
+    {
+      "id": 48,
+      "en": "An acidic cloud drifts over enemies within the target area causing persistent damage over time.",
+      "zh": "一團強酸雲霧飄散於目標區域的敵人上空，隨時間造成持續性傷害。"
+    },
+    {
+      "id": 49,
+      "en": "Thins the armor and softens the skins of creatures making it easier for weapons to penetrate.",
+      "zh": "削薄生物的護甲並軟化其表皮，使武器更容易穿透防禦。"
+    },
+    {
+      "id": 50,
+      "en": "A gigantic stone falls from above, squashing a single opponent.",
+      "zh": "從天而降一塊巨石，將單一敵人狠狠壓碎。"
+    },
+    {
+      "id": 51,
+      "en": "Attempts to cure one character infected with disease.",
+      "zh": "嘗試為一名染病的角色治癒疾病。"
+    },
+    {
+      "id": 52,
+      "en": "Strands of mental energy lash enemies in front of the caster inflicting damage.",
+      "zh": "數道心靈能量長鞭抽擊施法者前方的敵人並造成傷害。"
+    },
+    {
+      "id": 53,
+      "en": "Enhances the party's resistance to elemental magic coming from the Earth, Air, Fire & Water realms.",
+      "zh": "強化全隊對土、風、火、水四個領域元素魔法的抗性。"
+    },
+    {
+      "id": 54,
+      "en": "Any magical attack upon the enchanted character is copied and reflected back at the original caster. With each reflection, the enchantment grows weaker.",
+      "zh": "任何針對受術角色的魔法攻擊都會被複製並反射回原施法者。每反射一次，此法術的效果便會隨之減弱。"
+    },
+    {
+      "id": 55,
+      "en": "A volatile mix of ingredients explodes damaging opponents within range of the detonation spot.",
+      "zh": "不穩定的混合原料劇烈爆炸，對引爆點範圍內的敵人造成傷害。"
+    },
+    {
+      "id": 56,
+      "en": "Gives all party members extra energy to speed their movements and counteract the effects of being Slowed.",
+      "zh": "賦予全體隊員額外能量以加快行動速度，並抵銷「緩速」狀態的效果。"
+    },
+    {
+      "id": 57,
+      "en": "Frigid balls of ice explode in a flurry of stinging pellets damaging opponents within range of the detonation spot.",
+      "zh": "極寒的冰球爆裂成密集刺骨的冰雹碎片，對引爆點範圍內的敵人造成傷害。"
+    },
+    {
+      "id": 58,
+      "en": "If successful, divine intervention will allow a single character to remove all equipped cursed items.",
+      "zh": "若施放成功，神聖的介入將允許單一角色卸下身上所有受詛咒的裝備。"
+    },
+    {
+      "id": 59,
+      "en": "Enhances the party's resistance to magic from the Divine and Mental realms.",
+      "zh": "強化全隊對神聖與心靈領域魔法的抗性。"
+    },
+    {
+      "id": 60,
+      "en": "Calls to the realms of Earth, Air, Fire and Water to draw an elemental from one realm to fight for the party.  Each caster may sustain only one elemental at a time.",
+      "zh": "呼喚土、風、火、水四個領域，從其中之一召來一名元素生物為隊伍作戰。每名施法者同一時間只能維持一名元素生物。"
+    },
+    {
+      "id": 61,
+      "en": "Empowers a single target with a heroic burst of energy, increasing the chance to hit and damage an opponent, and enhancing the speed and armor class. ",
+      "zh": "以英勇的能量激發單一目標，提高攻擊命中率與傷害，並強化其速度與護甲等級。"
+    },
+    {
+      "id": 62,
+      "en": "Surrounds the party with a protective ring of fire which singes any opponent trying to get close.",
+      "zh": "在隊伍周圍形成一道具保護力的火焰之環，灼傷任何試圖靠近的敵人。"
+    },
+    {
+      "id": 63,
+      "en": "A swirling tornado cuts a path of destruction through creatures in front of the caster.",
+      "zh": "席捲而出的龍捲旋風在施法者前方的生物群中撕裂出一條毀滅之路。"
+    },
+    {
+      "id": 64,
+      "en": "Magically reveals the position of creatures or other beings, and items, to the party.  Power level increases the duration of the spell but has no impact on its effectiveness. ",
+      "zh": "以魔法向隊伍揭露周圍生物、其他存在以及物品的位置。威力等級會延長法術持續時間，但不會影響其效果。"
+    },
+    {
+      "id": 65,
+      "en": "A rock hard shell significantly improves the armor class of the protected target and absorbs some of the damage from the attacks that do get through.",
+      "zh": "堅如磐石的外殼大幅提升受保護目標的護甲等級，並吸收部分穿透防禦的攻擊傷害。"
+    },
+    {
+      "id": 66,
+      "en": "Evaporates the fluids which sustain life doing serious damage to a single opponent.",
+      "zh": "蒸發維繫生命的體液，對單一敵人造成嚴重傷害。"
+    },
+    {
+      "id": 67,
+      "en": "Tries to flash freeze all nearby opponents into a state of paralysis.",
+      "zh": "嘗試瞬間凍結周圍所有敵人，使其陷入麻痺狀態。"
+    },
+    {
+      "id": 68,
+      "en": "Magically soothes the wounds of all party members.",
+      "zh": "以魔法撫平全體隊員的傷勢。"
+    },
+    {
+      "id": 69,
+      "en": "A dark cloud of bad luck descends over opponents in the affected area, cursing every aspect of their performance.",
+      "zh": "一團象徵厄運的黑雲籠罩影響區域內的敵人，詛咒並削弱其各方面的表現。"
+    },
+    {
+      "id": 70,
+      "en": "Attempts to instantly kill a single opponent.",
+      "zh": "嘗試立刻殺死單一敵人。"
+    },
+    {
+      "id": 71,
+      "en": "A blast of mental energy sears the brains of a group of opponents causing damage and possibly leaving them insane.",
+      "zh": "一股心靈能量爆破灼燒一群敵人的大腦，造成傷害並可能使其陷入瘋狂。"
+    },
+    {
+      "id": 72,
+      "en": "Tries to clear the air of any dangerous toxins, relieving the persistent effects caused by lingering clouds.",
+      "zh": "嘗試清除空氣中的危險毒素，解除滯留雲霧所造成的持續效果。"
+    },
+    {
+      "id": 73,
+      "en": "Returns the party to the personal portal position of the casting character.",
+      "zh": "將隊伍傳送回施法者所設定的個人傳送門位置。"
+    },
+    {
+      "id": 74,
+      "en": "Attempts to restore sanity to an insane or turncoated character.",
+      "zh": "嘗試讓陷入瘋狂或叛變狀態的角色恢復理智。"
+    },
+    {
+      "id": 75,
+      "en": "Sets a personal portal position for the casting character that may be returned to, when not in combat, using Return to Portal.",
+      "zh": "為施法者設定一處個人傳送門位置；只要不在戰鬥中，隨時皆可使用「返回傳送門」傳送回來。"
+    },
+    {
+      "id": 76,
+      "en": "A toxic cloud descends over the target area, inflicting opponents with oozing wounds and possibly causing nausea, poisoning or unconsciousness.",
+      "zh": "一團劇毒雲霧籠罩目標區域，使敵人出現潰爛傷口，並可能導致噁心、中毒或昏迷。"
+    },
+    {
+      "id": 77,
+      "en": "Divine energy causes intense damage to all nearby undead, demonic or summoned creatures.",
+      "zh": "神聖能量會對附近所有不死生物、惡魔與召喚生物造成劇烈傷害。"
+    },
+    {
+      "id": 78,
+      "en": "A swirling gust of snow envelopes opponents in front of the caster, doing damage and possibly causing blindness.",
+      "zh": "盤旋席捲的暴風雪吞沒施法者前方的敵人，造成傷害並可能使其失明。"
+    },
+    {
+      "id": 79,
+      "en": "Painfully raises the internal temperature of a single enemy, who if killed, will violently explode causing burning damage to any opponent unlucky enough to be standing nearby. ",
+      "zh": "令單一敵人的體內溫度痛苦驟升；若目標因此斃命，便會劇烈爆炸，對附近任何倒楣的敵人造成灼燒傷害。"
+    },
+    {
+      "id": 80,
+      "en": "A cloud descends over targeted opponents, continually diminishing their life, stamina and magical power for the duration of the effect. ",
+      "zh": "一團雲霧籠罩目標敵人，在效果持續期間不斷削弱其生命值、耐力與法力。"
+    },
+    {
+      "id": 81,
+      "en": "A sweeping cloud of flaming cinders descends over targeted opponents causing lingering burning damage.",
+      "zh": "席捲而來的熾熱餘燼雲霧籠罩目標敵人，造成持續性的灼燒傷害。"
+    },
+    {
+      "id": 82,
+      "en": "Attempts to drain the life-force from a single opponent, transferring the stolen life energy to the most wounded party member. ",
+      "zh": "嘗試吸取單一敵人的生命力，並將竊取而來的生命能量轉移給受傷最重的隊員。"
+    },
+    {
+      "id": 83,
+      "en": "Spears of electrical energy painfully sear opponents in front of the caster.",
+      "zh": "數道雷電長矛劇烈灼燒施法者前方的敵人。"
+    },
+    {
+      "id": 84,
+      "en": "Attempts to drain the life-force from a single opponent, transferring the stolen life energy into magical power and giving it to the party member in most need of magical energy. ",
+      "zh": "嘗試吸取單一敵人的生命力，將竊取而來的生命能量轉化為法力，並賜予最需要法力的隊員。"
+    },
+    {
+      "id": 85,
+      "en": "The air itself erupts in a violent uproar causing at minimum fear, and possibly insanity, in nearby opponents.",
+      "zh": "空氣本身爆發出猛烈騷亂，使鄰近敵人至少陷入恐懼，甚至可能發瘋。"
+    },
+    {
+      "id": 86,
+      "en": "Spectral lasers fire at opponents in front of the caster causing any number of conditions or painful injuries.",
+      "zh": "向施法者前方的敵人射出七彩光譜雷射，造成多種異常狀態或劇烈傷害。"
+    },
+    {
+      "id": 87,
+      "en": "Changes the composition of the ground itself to create quicksand that tries to consume targets standing within range of the detonation spot.",
+      "zh": "改變地面的土質構成以形成流沙，嘗試吞噬位於引爆點範圍內的目標。"
+    },
+    {
+      "id": 88,
+      "en": "Tries to restore life to a dead character.",
+      "zh": "嘗試使一名死亡的角色重獲新生。"
+    },
+    {
+      "id": 89,
+      "en": "Tries to alter the loyalties of one opponent, causing them to change their allegiance to fight for the party.",
+      "zh": "嘗試扭轉單一敵人的忠誠，使其改變陣營轉而為隊伍作戰。"
+    },
+    {
+      "id": 90,
+      "en": "Tries to consume the air around all nearby creatures causing instant suffocation if successful.",
+      "zh": "嘗試抽乾周圍所有生物身旁的空氣，若成功將導致目標瞬間窒息身亡。"
+    },
+    {
+      "id": 91,
+      "en": "A powerful blast of mental energy liquefies the brain of one opponent who, should they survive, will likely be left totally insane.",
+      "zh": "強大的心靈能量衝擊會液化單一敵人的大腦；即便對方僥倖存活，也極可能徹底發瘋。"
+    },
+    {
+      "id": 92,
+      "en": "A surge of mental energy comes down like a hammer upon a single target, causing severe injury and possibly unconsciousness.",
+      "zh": "一股心靈能量浪潮如重錘般轟擊單一目標，造成嚴重傷害並可能使其昏迷。"
+    },
+    {
+      "id": 93,
+      "en": "A black cloud of death settles on opponents who are continually subjected to the chance of instant death for the duration of the cloud's effect.",
+      "zh": "一團死亡黑雲籠罩敵人，在雲霧效果持續期間不斷使目標面臨即死的風險。"
+    },
+    {
+      "id": 94,
+      "en": "Tries to bring down instant death on every opponent in the vicinity.",
+      "zh": "嘗試對周圍的每一名敵人降下即死厄運。"
+    },
+    {
+      "id": 95,
+      "en": "Violent ground tremors cause severe damage to every opponent in the surrounding area.",
+      "zh": "劇烈的地表震動對周圍區域的每一名敵人造成嚴重傷害。"
+    },
+    {
+      "id": 96,
+      "en": "A hail of meteors fall from the sky causing painful wounds to all opponents in the surrounding area.",
+      "zh": "無數流星如冰雹般從天而降，對周圍區域的所有敵人造成劇痛重創。"
+    },
+    {
+      "id": 97,
+      "en": "A horrible surge of energy melts the brain of all creatures in the surrounding area, doing intense damage.",
+      "zh": "一股駭人的能量浪潮融化周圍區域所有生物的大腦，造成劇烈傷害。"
+    },
+    {
+      "id": 98,
+      "en": "An intense incendiary force emanates from the caster severely injuring all enemies in the surrounding area.",
+      "zh": "從施法者體內釋放出極度猛烈的焚毀力量，重創周圍區域的所有敵人。"
+    },
+    {
+      "id": 99,
+      "en": "A ring of spectral fire emanates from the caster causing any number of conditions or painful injuries to all opponents in the surrounding area.",
+      "zh": "從施法者周身擴散出一圈七彩光譜烈焰，對周圍區域的所有敵人造成多種異常狀態或劇烈傷害。"
+    },
+    {
+      "id": 100,
+      "en": "A potent healing balm soothes the wounds and removes all conditions except death or draining from one target.",
+      "zh": "強效的治癒能量能撫平單一目標的傷勢，並解除除死亡與衰弱以外的所有異常狀態。"
+    },
+    {
+      "id": 101,
+      "en": "An extreme tidal force flattens opponents in front of the caster causing extreme damage.",
+      "zh": "毀天滅地的潮汐巨浪將施法者前方的敵人盡數拍平，造成極度嚴重的傷害。"
+    }
+  ]
+}
