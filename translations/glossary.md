@@ -62,13 +62,30 @@
 
 ---
 
-## 三、三大神器（The Three Artifacts）
+## 三、三大神器與核心專有名詞（Artifacts, Factions & Key NPCs）
 
-| 原文 | 繁體中文（雙語） |
-|---|---|
-| Astral Dominae | 星界主宰 (Astral Dominae) |
-| Chaos Moliri | 混沌造物 (Chaos Moliri) |
-| Destinae Dominus | 命運主宰 (Destinae Dominus) |
+| 原文 | 繁體中文（雙語／標準） | 備註 |
+|---|---|---|
+| Astral Dominae | 星界主宰 (Astral Dominae) | 三大神器之一 |
+| Chaos Moliri | 混沌造物 (Chaos Moliri) | 三大神器之一 |
+| Destinae Dominus | 命運主宰 (Destinae Dominus) | 三大神器之一 |
+| Cosmic Forge | 星界神筆 (Cosmic Forge) | 書寫命運之宇宙神筆 |
+| Black Ship | 黑船 (Black Ship) | 黑暗智者旗艦 |
+| Savant Tower | 智者之塔 (Savant Tower) | 亞尼卡城中黑塔 |
+| Savant Troopers / Troopers | 智者機械兵 (Troopers) | 黑暗智者機械部隊 |
+| HLL (Higardi Lunar Legion) | 海加迪月神軍團 (HLL) | 海加迪軍團 |
+| IUF (Imperial Umpani Federation) | 安帕尼帝國聯邦 (IUF) | 安帕尼陣營正式全稱 |
+| Watchers | 監視者 (Watchers) | 泰朗族監視者／情報網 |
+| Rynjin | 林金族 (Rynjin) | 貝金灘海賊種族 |
+| Helazoid | 海拉佐德族 (Helazoid) | 墜毀飛船女戰士種族 |
+| Al-Sedexus | 阿爾塞德克薩斯 (Al-Sedexus) | 拉帕克斯惡魔女王 |
+| Aletheides | 阿勒泰德斯 (Aletheides) | 星界領主使者 |
+| Vi Domina | 薇‧多米娜 (Vi Domina) | 關鍵可招募夥伴（統一用 `‧`） |
+| Sgt. Balbrak | 巴布拉克中士 (Balbrak) | 安帕尼營地教官 |
+| Sgt. Glumph | 格朗夫中士 (Glumph) | 貝金灘受困士兵 |
+| Pvt. Sparkle | 史帕克二等兵 (Sparkle) | 安帕尼營地士兵 |
+| Screg / Fuzzfas / Urq / Crock | 斯克雷格／法茲法斯／烏爾克／克洛克 | 重要商店／任務 NPC |
+| Vampire Chain | 吸血鬼鏈甲 (Vampire Chain) | 鐵匠費羅打造的鎖甲防具 |
 
 ---
 

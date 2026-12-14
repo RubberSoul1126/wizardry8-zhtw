@@ -10518,7 +10518,7 @@
     {
       "id": 1752,
       "en": "Many years ago, you gave Vi Domina into the hands of the Dark Savant and chose to keep the Globe instead. The Savant then raised his hand, and there was darkness all around. There is *still* darkness all around.",
-      "zh": "多年以前，你將薇·多米娜 (Vi Domina) 交給了黑暗智者 (Dark Savant)，選擇自己留下寶球。接著黑暗智者舉起手，四周便陷入一片黑暗。如今四周*依然*一片黑暗。",
+      "zh": "多年以前，你將薇‧多米娜 (Vi Domina) 交給了黑暗智者 (Dark Savant)，選擇自己留下寶球。接著黑暗智者舉起手，四周便陷入一片黑暗。如今四周*依然*一片黑暗。",
       "nulls": 1
     },
     {
@@ -10608,7 +10608,7 @@
     {
       "id": 1767,
       "en": "Higardi Lunar Legion",
-      "zh": "海加迪月光軍團 (Higardi)",
+      "zh": "海加迪月神軍團 (Higardi)",
       "nulls": 1
     },
     {
@@ -10890,7 +10890,7 @@
     {
       "id": 1814,
       "en": "Savant Tower",
-      "zh": "智者高塔 (Savant Tower)",
+      "zh": "智者之塔 (Savant Tower)",
       "nulls": 1
     },
     {
@@ -13494,7 +13494,7 @@
     {
       "id": 2248,
       "en": "Skills",
-      "zh": "技能",
+      "zh": "技能需求",
       "nulls": 1
     },
     {

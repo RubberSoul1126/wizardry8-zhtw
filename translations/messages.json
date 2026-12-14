@@ -15863,7 +15863,7 @@
       "file": "QUOTES\\PCS\\F_INTELL10.MSG",
       "id": 61,
       "en": "This cosmic forge he talks of is most interesting to me. If it is true what he says, then I believe we should seek out this pen. In the wrong hands, it could prove exceptionally dangerous. ",
-      "zh": "他提到的星界熔爐 (Cosmic Forge) 讓我深感興趣。若他所言屬實，我想我們應該去尋找那支筆。要是落入歹徒手中，後果會極其危險。 "
+      "zh": "他提到的星界神筆 (Cosmic Forge) 讓我深感興趣。若他所言屬實，我想我們應該去尋找那支筆。要是落入歹徒手中，後果會極其危險。 "
     },
     {
       "key": "QUOTES\\PCS\\F_INTELL10.MSG:62",
@@ -16969,7 +16969,7 @@
       "file": "QUOTES\\PCS\\F_KIND10.MSG",
       "id": 61,
       "en": "I thought he was very interesting, once you got past his gruesome appearance. Imagine knowing all about the Comic Circle and the Forge! ",
-      "zh": "只要忽略他那副嚇人的外表，我覺得他其實非常有趣呢。真難想像他對星界之環 (Cosmic Circle) 和星界熔爐 (Cosmic Forge) 竟瞭若指掌！ "
+      "zh": "只要忽略他那副嚇人的外表，我覺得他其實非常有趣呢。真難想像他對星界之環 (Cosmic Circle) 和星界神筆 (Cosmic Forge) 竟瞭若指掌！ "
     },
     {
       "key": "QUOTES\\PCS\\F_KIND10.MSG:62",
@@ -17508,7 +17508,7 @@
       "file": "QUOTES\\PCS\\F_KIND20.MSG",
       "id": 61,
       "en": "That's how I like 'em - big and strong. Though I'm not so sure about the wings and the horns. I wonder why he knows so much about the Cosmic Lords and the Cosmic Forge? ",
-      "zh": "我就喜歡這種高大威猛的類型，只是翅膀跟犄角我就沒那麼確定了。真好奇他怎麼會對星界領主 (Cosmic Lords) 和星界熔爐 (Cosmic Forge) 知道得這麼清楚？ "
+      "zh": "我就喜歡這種高大威猛的類型，只是翅膀跟犄角我就沒那麼確定了。真好奇他怎麼會對星界領主 (Cosmic Lords) 和星界神筆 (Cosmic Forge) 知道得這麼清楚？ "
     },
     {
       "key": "QUOTES\\PCS\\F_KIND20.MSG:62",
@@ -20140,7 +20140,7 @@
       "file": "QUOTES\\PCS\\M_AGGR10.MSG",
       "id": 44,
       "en": "Wait a moment, I...must turn back. That demoness, Al-Sedexus, has cursed me somehow. She compels me to return to the Rapax lands. Yet I refuse to become her pawn. Come back with me, comrades. Together, we will strike her down! ",
-      "zh": "等等，我……必須回去。那個女惡魔艾爾－賽德蘇斯 (Al-Sedexus) 用某種手段詛咒了我，迫使我回到拉帕克斯族 (Rapax) 的領地。但我絕不甘心淪為她的棋子。跟我回去吧，諸位夥伴，我們聯手將她徹底解決！ "
+      "zh": "等等，我……必須回去。那個女惡魔阿爾塞德克薩斯 (Al-Sedexus) 用某種手段詛咒了我，迫使我回到拉帕克斯族 (Rapax) 的領地。但我絕不甘心淪為她的棋子。跟我回去吧，諸位夥伴，我們聯手將她徹底解決！ "
     },
     {
       "key": "QUOTES\\PCS\\M_AGGR10.MSG:45",
@@ -20714,7 +20714,7 @@
       "file": "QUOTES\\PCS\\M_AGGR20.MSG",
       "id": 44,
       "en": "Hold it. Hold it. Hold on a second! Something's wrong. It feels like every step I take tears a piece out of me. It must be Al-Sedexus and her magic. If I want to live, I'm going to have to go back and settle things with her. Are you with me? ",
-      "zh": "等等、等等、先等一下！不對勁，我每走一步都覺得像被硬生生撕掉一塊肉。一定是艾爾－賽德蘇斯 (Al-Sedexus) 和她的鬼魔法。想保命的話，我得回去跟她做個了斷。你們挺不挺我？ "
+      "zh": "等等、等等、先等一下！不對勁，我每走一步都覺得像被硬生生撕掉一塊肉。一定是阿爾塞德克薩斯 (Al-Sedexus) 和她的鬼魔法。想保命的話，我得回去跟她做個了斷。你們挺不挺我？ "
     },
     {
       "key": "QUOTES\\PCS\\M_AGGR20.MSG:45",
@@ -22422,14 +22422,14 @@
       "file": "QUOTES\\PCS\\M_CHAOS10.MSG",
       "id": 44,
       "en": "Aaaahh! Stop it! Get out! I ain't going back there! I said I was leaving after we did that! You can't... make... me... stay! Owww! OK, that's it, Al-Sedexus! I'm coming back to settle this. C'mon guys, let's get this over with ",
-      "zh": "啊啊啊！住手！滾出去！我才不回去呢！我說過幹完那檔事我就要走的！妳別想……逼……我……留下！噢喔！夠了，艾爾－賽德蘇斯 (Al-Sedexus)！我這就回去跟妳算帳！走吧各位，快把這事解決掉！ "
+      "zh": "啊啊啊！住手！滾出去！我才不回去呢！我說過幹完那檔事我就要走的！妳別想……逼……我……留下！噢喔！夠了，阿爾塞德克薩斯 (Al-Sedexus)！我這就回去跟妳算帳！走吧各位，快把這事解決掉！ "
     },
     {
       "key": "QUOTES\\PCS\\M_CHAOS10.MSG:45",
       "file": "QUOTES\\PCS\\M_CHAOS10.MSG",
       "id": 45,
       "en": "All right, that Rapax thing is around here somewhere. C'mon Al-Sedexus! I got a big present for you! ",
-      "zh": "好啦，那個拉帕克斯族 (Rapax) 怪物就在這附近某處。出來吧，艾爾－賽德蘇斯 (Al-Sedexus)！我帶了份大禮要送妳！ "
+      "zh": "好啦，那個拉帕克斯族 (Rapax) 怪物就在這附近某處。出來吧，阿爾塞德克薩斯 (Al-Sedexus)！我帶了份大禮要送妳！ "
     },
     {
       "key": "QUOTES\\PCS\\M_CHAOS10.MSG:46",
@@ -23577,7 +23577,7 @@
       "file": "QUOTES\\PCS\\M_CUN10.MSG",
       "id": 44,
       "en": "Ah, guys? I got a problem. It seems Al-Sedexus, you remember that Rapax lady, the one who wanted to talk to me privately? Well, it seems she needs to see us again. A little matter of a contract on my life which seems to expire the minute I leave here. Get my drift? ",
-      "zh": "呃，各位？我碰上麻煩了。好像是阿爾賽德克斯 (Al-Sedexus)——你們記得那位拉帕克斯族 (Rapax) 小姐吧，就是想跟我單獨聊聊的那位？嗯，她好像想再見我們一面。這牽扯到一份關於我性命的契約，而且我只要一離開這裡似乎就會到期。懂我的意思吧？ "
+      "zh": "呃，各位？我碰上麻煩了。好像是阿爾塞德克薩斯 (Al-Sedexus)——你們記得那位拉帕克斯族 (Rapax) 小姐吧，就是想跟我單獨聊聊的那位？嗯，她好像想再見我們一面。這牽扯到一份關於我性命的契約，而且我只要一離開這裡似乎就會到期。懂我的意思吧？ "
     },
     {
       "key": "QUOTES\\PCS\\M_CUN10.MSG:45",
@@ -23696,7 +23696,7 @@
       "file": "QUOTES\\PCS\\M_CUN10.MSG",
       "id": 61,
       "en": "That's a guy we need to get on our side. If he knows how to find this cosmic forge, I'm as good as his best friend. ",
-      "zh": "這傢伙我們可得拉攏到這邊來。如果他知道怎麼找這個星界鍛爐 (Cosmic Forge)，那我立刻就能當他最麻吉的死黨。 "
+      "zh": "這傢伙我們可得拉攏到這邊來。如果他知道怎麼找這支星界神筆 (Cosmic Forge)，那我立刻就能當他最麻吉的死黨。 "
     },
     {
       "key": "QUOTES\\PCS\\M_CUN10.MSG:62",
@@ -24725,7 +24725,7 @@
       "file": "QUOTES\\PCS\\M_ECC10.MSG",
       "id": 44,
       "en": "Did, did you say that? Hold on just a minute. You hear her, too, don't you? ...you don't? Oh my. I can't believe what's happening... it's Al-Sedexus! I, ah, don't understand it, but.. well, I don't think it would be prudent to leave here. It might even be fatal... to me. ",
-      "zh": "剛才、剛才是你說話嗎？稍等一下，你們也聽見她的聲音了對吧？……你們沒聽見？哎呀我的天。我真不敢相信這事竟然發生了……是阿爾賽德克斯 (Al-Sedexus)！我、呃，雖然不太明白原理，但……我認為現在離開這裡恐怕不太明智，甚至可能會有致命危險……對我而言。 "
+      "zh": "剛才、剛才是你說話嗎？稍等一下，你們也聽見她的聲音了對吧？……你們沒聽見？哎呀我的天。我真不敢相信這事竟然發生了……是阿爾塞德克薩斯 (Al-Sedexus)！我、呃，雖然不太明白原理，但……我認為現在離開這裡恐怕不太明智，甚至可能會有致命危險……對我而言。 "
     },
     {
       "key": "QUOTES\\PCS\\M_ECC10.MSG:45",
@@ -25418,7 +25418,7 @@
       "file": "QUOTES\\PCS\\M_ECC20.MSG",
       "id": 61,
       "en": "A great black dragon, the likes of which our hero had never seen, spoke of a forge, a Cosmic Forge! Our hero wished to know more... ",
-      "zh": "一頭英雄前所未見的巨大黑龍，談起了一座鍛爐——星界鍛爐 (Cosmic Forge)！我們的英雄迫不及待想了解更多…… "
+      "zh": "一頭英雄前所未見的巨大黑龍，談起了一支神筆——星界神筆 (Cosmic Forge)！我們的英雄迫不及待想了解更多…… "
     },
     {
       "key": "QUOTES\\PCS\\M_ECC20.MSG:62",
@@ -25873,14 +25873,14 @@
       "file": "QUOTES\\PCS\\M_INTELL10.MSG",
       "id": 44,
       "en": "Wait. Do you recall that regrettable incident with the she-demon? It has returned to haunt me. That infernal hag Al-Sedexus has bewitched me, so that I may not leave this place without incurring grievous harm. My only recourse is to, ah, dispose of her once and for all. ",
-      "zh": "且慢。諸位可曾記得我與那女惡魔之間那段令人遺憾的插曲？如今它回過頭來糾纏我了。那該死的妖婦阿爾賽德克斯 (Al-Sedexus) 對我施下了妖術，只要我一離開此地便會遭受重創。眼下唯一的解決之道，恐怕就是……呃，一勞永逸地將她除去。 "
+      "zh": "且慢。諸位可曾記得我與那女惡魔之間那段令人遺憾的插曲？如今它回過頭來糾纏我了。那該死的妖婦阿爾塞德克薩斯 (Al-Sedexus) 對我施下了妖術，只要我一離開此地便會遭受重創。眼下唯一的解決之道，恐怕就是……呃，一勞永逸地將她除去。 "
     },
     {
       "key": "QUOTES\\PCS\\M_INTELL10.MSG:45",
       "file": "QUOTES\\PCS\\M_INTELL10.MSG",
       "id": 45,
       "en": "I perceive the infernal temptress is in our proximity. That is, Al-Sedexus is nearby. ",
-      "zh": "我感應到那名邪惡的妖姬就在我們附近。換言之，阿爾賽德克斯 (Al-Sedexus) 就在周遭。 "
+      "zh": "我感應到那名邪惡的妖姬就在我們附近。換言之，阿爾塞德克薩斯 (Al-Sedexus) 就在周遭。 "
     },
     {
       "key": "QUOTES\\PCS\\M_INTELL10.MSG:46",
@@ -26447,7 +26447,7 @@
       "file": "QUOTES\\PCS\\M_INTELL20.MSG",
       "id": 44,
       "en": "Oh, bloody hell! It's that Al-Sedexus creature. She's trying to kill me. Every step we go, it gets worse and worse. I'm afraid the only sensible thing to do is go back and kill her, before she kills me. ",
-      "zh": "喔，見鬼了！是那個叫阿爾賽德克斯 (Al-Sedexus) 的怪物。她想置我於死地，我們每往前走一步，狀況就越來越糟。看來眼下唯一明智的做法，就是回頭先把她幹掉，免得她先害死我。 "
+      "zh": "喔，見鬼了！是那個叫阿爾塞德克薩斯 (Al-Sedexus) 的怪物。她想置我於死地，我們每往前走一步，狀況就越來越糟。看來眼下唯一明智的做法，就是回頭先把她幹掉，免得她先害死我。 "
     },
     {
       "key": "QUOTES\\PCS\\M_INTELL20.MSG:45",
@@ -26566,7 +26566,7 @@
       "file": "QUOTES\\PCS\\M_INTELL20.MSG",
       "id": 61,
       "en": "Obviously a very clever creature. I feel quite a bond with him. Perhaps he will tell me more about this cosmic forge! ",
-      "zh": "顯然是頭極為聰慧的生物，我對他頗有惺惺相惜之感。說不定他願意多跟我談談那座星界鍛爐 (Cosmic Forge) 呢！ "
+      "zh": "顯然是頭極為聰慧的生物，我對他頗有惺惺相惜之感。說不定他願意多跟我談談那支星界神筆 (Cosmic Forge) 呢！ "
     },
     {
       "key": "QUOTES\\PCS\\M_INTELL20.MSG:62",
@@ -27140,7 +27140,7 @@
       "file": "QUOTES\\PCS\\M_KIND10.MSG",
       "id": 61,
       "en": "What a strange beast. I don't know that I trust him. Still, he did seem to know a lot about that Cosmic Forge. ",
-      "zh": "真是隻奇特的巨獸。我不敢說自己信任他，不過他對那座星界鍛爐 (Cosmic Forge) 似乎確實所知甚多。 "
+      "zh": "真是隻奇特的巨獸。我不敢說自己信任他，不過他對那支星界神筆 (Cosmic Forge) 似乎確實所知甚多。 "
     },
     {
       "key": "QUOTES\\PCS\\M_KIND10.MSG:62",
@@ -27595,14 +27595,14 @@
       "file": "QUOTES\\PCS\\M_KIND20.MSG",
       "id": 44,
       "en": "Wait a moment. I-well, I've let the team down. That, uh, woman back there, Al-Sedexus? She's got some kind of hold on me. She won't let me leave here. If I leave, I die. ",
-      "zh": "等一下。我……唉，我辜負了大家。剛才那位、呃，叫艾爾塞德克絲 (Al-Sedexus) 的女人，她用某種手段控制了我，不准我離開這裡。要是我走了，我就會死。 "
+      "zh": "等一下。我……唉，我辜負了大家。剛才那位、呃，叫阿爾塞德克薩斯 (Al-Sedexus) 的女人，她用某種手段控制了我，不准我離開這裡。要是我走了，我就會死。 "
     },
     {
       "key": "QUOTES\\PCS\\M_KIND20.MSG:45",
       "file": "QUOTES\\PCS\\M_KIND20.MSG",
       "id": 45,
       "en": "One moment, friends. Al-Sedexus is nearby! I can feel her presence. ",
-      "zh": "等一下，朋友們。艾爾塞德克絲 (Al-Sedexus) 就在附近！我能感覺到她的氣息。 "
+      "zh": "等一下，朋友們。阿爾塞德克薩斯 (Al-Sedexus) 就在附近！我能感覺到她的氣息。 "
     },
     {
       "key": "QUOTES\\PCS\\M_KIND20.MSG:46",
@@ -27826,7 +27826,7 @@
       "file": "QUOTES\\PCS\\M_KIND20.MSG",
       "id": 131,
       "en": "Thank you, friends. With Al-Sedexus dead, her grip on me has ended. ",
-      "zh": "謝謝各位朋友。艾爾塞德克絲 (Al-Sedexus) 一死，她對我的束縛也就解除了。 "
+      "zh": "謝謝各位朋友。阿爾塞德克薩斯 (Al-Sedexus) 一死，她對我的束縛也就解除了。 "
     },
     {
       "key": "QUOTES\\PCS\\M_KIND20.MSG:132",
@@ -28176,14 +28176,14 @@
       "file": "QUOTES\\PCS\\M_LAID10.MSG",
       "id": 44,
       "en": "Whoa, hang on a second. I have a, ah, problem here. You remember when Al-Sedexus and I, er, you know?  Well, she's hexed me somehow. I keep hearing this crazy voice that says I'll die if I leave here.  So--I guess it's her or me. ",
-      "zh": "喔喔，等一下。我遇到點、呃，小麻煩了。還記得我和艾爾塞德克絲 (Al-Sedexus)，嗯，你懂的吧？總之她對我下了什麼咒，我腦子裡一直有個瘋狂的聲音說只要離開這裡就會死。所以……看來不是她死就是我亡了。 "
+      "zh": "喔喔，等一下。我遇到點、呃，小麻煩了。還記得我和阿爾塞德克薩斯 (Al-Sedexus)，嗯，你懂的吧？總之她對我下了什麼咒，我腦子裡一直有個瘋狂的聲音說只要離開這裡就會死。所以……看來不是她死就是我亡了。 "
     },
     {
       "key": "QUOTES\\PCS\\M_LAID10.MSG:45",
       "file": "QUOTES\\PCS\\M_LAID10.MSG",
       "id": 45,
       "en": "Well gang, it's do or die time with Al-Sedexus. Just make sure it's \"do\" and not \"die.\" ",
-      "zh": "大夥們，跟艾爾塞德克絲 (Al-Sedexus) 決一死戰的時刻到了。千萬記得是「決戰」不是「死戰」啊。 "
+      "zh": "大夥們，跟阿爾塞德克薩斯 (Al-Sedexus) 決一死戰的時刻到了。千萬記得是「決戰」不是「死戰」啊。 "
     },
     {
       "key": "QUOTES\\PCS\\M_LAID10.MSG:46",
@@ -28400,7 +28400,7 @@
       "file": "QUOTES\\PCS\\M_LAID10.MSG",
       "id": 131,
       "en": "Thanks for helping out with the big finale there. Now that Al-Sedexus is dead, that crazy voice in my head is gone, and things are back to normal. ",
-      "zh": "謝啦，大夥幫忙搞定那場壓軸大戲。現在艾爾塞德克絲 (Al-Sedexus) 死了，我腦袋裡那個瘋狂的聲音也消失了，一切都恢復正常囉。 "
+      "zh": "謝啦，大夥幫忙搞定那場壓軸大戲。現在阿爾塞德克薩斯 (Al-Sedexus) 死了，我腦袋裡那個瘋狂的聲音也消失了，一切都恢復正常囉。 "
     },
     {
       "key": "QUOTES\\PCS\\M_LAID10.MSG:132",
@@ -28750,14 +28750,14 @@
       "file": "QUOTES\\PCS\\M_LAID20.MSG",
       "id": 44,
       "en": "My spirit has been captured by the demoness. I cannot leave here so long as Al-Sedexus is alive. So, it seems either we stay here forever, or the demoness must die. ",
-      "zh": "我的心神已被那女惡魔攝去。只要艾爾塞德克絲 (Al-Sedexus) 一息尚存，我就無法離開此地。看來要不是永遠滯留於此，便是那女惡魔非死不可。 "
+      "zh": "我的心神已被那女惡魔攝去。只要阿爾塞德克薩斯 (Al-Sedexus) 一息尚存，我就無法離開此地。看來要不是永遠滯留於此，便是那女惡魔非死不可。 "
     },
     {
       "key": "QUOTES\\PCS\\M_LAID20.MSG:45",
       "file": "QUOTES\\PCS\\M_LAID20.MSG",
       "id": 45,
       "en": "Al-Sedexus is near. We cannot avoid conflict, so let us embrace it instead. ",
-      "zh": "艾爾塞德克絲 (Al-Sedexus) 就在附近。既無法避開衝突，那便坦然迎上吧。 "
+      "zh": "阿爾塞德克薩斯 (Al-Sedexus) 就在附近。既無法避開衝突，那便坦然迎上吧。 "
     },
     {
       "key": "QUOTES\\PCS\\M_LAID20.MSG:46",
@@ -28974,7 +28974,7 @@
       "file": "QUOTES\\PCS\\M_LAID20.MSG",
       "id": 131,
       "en": "With the demon gone, my inner balance has returned. I am no longer afflicted by the curse of Al-Sedexus. ",
-      "zh": "惡魔既除，我內心的平衡亦已重歸。我不再受艾爾塞德克絲 (Al-Sedexus) 的詛咒所苦了。 "
+      "zh": "惡魔既除，我內心的平衡亦已重歸。我不再受阿爾塞德克薩斯 (Al-Sedexus) 的詛咒所苦了。 "
     },
     {
       "key": "QUOTES\\PCS\\M_LAID20.MSG:132",

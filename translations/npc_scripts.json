@@ -3657,7 +3657,7 @@
       "q": 56,
       "s": 0,
       "en": "Helazoid? Heh! Where did you pick that up from? That's back on Guardia. Old mission, troops.",
-      "zh": "海拉佐族 (Helazoid)？嘿！你們哪兒聽來的？那是以前在瓜迪亞 (Guardia) 的事了。陳年舊任務啦，弟兄們。"
+      "zh": "海拉佐德族 (Helazoid)？嘿！你們哪兒聽來的？那是以前在瓜迪亞 (Guardia) 的事了。陳年舊任務啦，弟兄們。"
     },
     {
       "key": "NPC_BALBRAK.NSF:58:0",
@@ -5649,7 +5649,7 @@
       "q": 38,
       "s": 0,
       "en": "Where the Savant's Tower is, yes.",
-      "zh": "就是智者高塔 (Savant's Tower) 矗立的地方，沒錯。"
+      "zh": "就是智者之塔 (Savant's Tower) 矗立的地方，沒錯。"
     },
     {
       "key": "NPC_BELA.NSF:39:0",
@@ -5689,7 +5689,7 @@
       "q": 47,
       "s": 1,
       "en": "Eventually, I uncovered what I believe to be the true reason the Savant seeks to ascend. The only way I can be sure is to bring the Savant to the Circle itself. There, the Cosmic Forge will reveal all!",
-      "zh": "最終，我發掘出了我所認為的真相——黑暗智者 (Dark Savant) 企圖飛昇的真正原因。而唯一能確定的方法，就是把黑暗智者帶到星界之環 (Cosmic Circle) 本身。在那裡，星界熔爐 (Cosmic Forge) 將揭開一切真相！"
+      "zh": "最終，我發掘出了我所認為的真相——黑暗智者 (Dark Savant) 企圖飛昇的真正原因。而唯一能確定的方法，就是把黑暗智者帶到星界之環 (Cosmic Circle) 本身。在那裡，星界神筆 (Cosmic Forge) 將揭開一切真相！"
     },
     {
       "key": "NPC_BELA.NSF:51:0",
@@ -5793,7 +5793,7 @@
       "q": 69,
       "s": 0,
       "en": "Talk about myself? My story is really a part of the Cosmic Forge.",
-      "zh": "談談我自己嗎？我的故事其實也是星界熔爐 (Cosmic Forge) 的一部分。"
+      "zh": "談談我自己嗎？我的故事其實也是星界神筆 (Cosmic Forge) 的一部分。"
     },
     {
       "key": "NPC_BELA.NSF:79:0",
@@ -5825,7 +5825,7 @@
       "q": 82,
       "s": 0,
       "en": "Yes, the Cosmic Forge. So little of it is known in this world. It is the pen used by the Cosmic Lords to write the fate of the universe itself. Whatever it writes becomes instantly real. Write 'the universe is ended' and so it shall be. A very powerful item, indeed.",
-      "zh": "是的，星界熔爐 (Cosmic Forge)。這個世界對它幾乎一無所知。那是星界領主 (Cosmic Lords) 用來書寫整個宇宙命運之筆。凡是以它寫下的文字都會立刻成真。寫下「宇宙終結」，宇宙便會隨之終結。確實是件威力無窮的神器。"
+      "zh": "是的，星界神筆 (Cosmic Forge)。這個世界對它幾乎一無所知。那是星界領主 (Cosmic Lords) 用來書寫整個宇宙命運之筆。凡是以它寫下的文字都會立刻成真。寫下「宇宙終結」，宇宙便會隨之終結。確實是件威力無窮的神器。"
     },
     {
       "key": "NPC_BELA.NSF:82:1",
@@ -6089,7 +6089,7 @@
       "q": 128,
       "s": 0,
       "en": "Go to Arnika, and disarm the bomb inside the Savant Tower. Then, gather all three artifacts and bring them to Ascension Peak. I will meet you there... and I assure you the Savant will not be far behind...",
-      "zh": "前往亞尼卡 (Arnika)，拆除智者高塔 (Savant Tower) 裡的那枚炸彈。接著，集齊三件神器並帶往飛昇峰 (Ascension Peak)。我會在那裡與你們會合……而且我敢保證，黑暗智者 (Dark Savant) 也會緊追在後……"
+      "zh": "前往亞尼卡 (Arnika)，拆除智者之塔 (Savant Tower) 裡的那枚炸彈。接著，集齊三件神器並帶往飛昇峰 (Ascension Peak)。我會在那裡與你們會合……而且我敢保證，黑暗智者 (Dark Savant) 也會緊追在後……"
     },
     {
       "key": "NPC_BELA.NSF:129:0",
@@ -6097,7 +6097,7 @@
       "q": 129,
       "s": 0,
       "en": "The Astral Dominae, the Destinae Dominus, and the Chaos Moliri. Puzzle pieces necessary to enter the Cosmic Circle. Really, that's all they are. The *real* power lies in the Cosmic Forge. With it, you could create a hundred such artifacts!",
-      "zh": "星界主宰 (Astral Dominae)、命運主宰 (Destinae Dominus) 與混沌造物 (Chaos Moliri)。它們不過是進入星界之環 (Cosmic Circle) 所需的拼圖罷了。說穿了僅此而已。*真正*的力量存在於星界熔爐 (Cosmic Forge) 之中。有了它，要創造一百件那樣的神器都輕而易舉！"
+      "zh": "星界主宰 (Astral Dominae)、命運主宰 (Destinae Dominus) 與混沌造物 (Chaos Moliri)。它們不過是進入星界之環 (Cosmic Circle) 所需的拼圖罷了。說穿了僅此而已。*真正*的力量存在於星界神筆 (Cosmic Forge) 之中。有了它，要創造一百件那樣的神器都輕而易舉！"
     },
     {
       "key": "NPC_BELA.NSF:130:0",
@@ -6153,7 +6153,7 @@
       "q": 136,
       "s": 0,
       "en": "It is a long story. Many years ago, well over a hundred, a wizard managed to steal the Cosmic Forge from the Cosmic Circle. Very regrettable, as it resulted in a gruesome fate for him. But that's another story, the bane of the Cosmic Forge, you might say.",
-      "zh": "這說來話長。許多年以前——遠超過一百年了——有名巫師設法從星界之環 (Cosmic Circle) 偷走了星界熔爐 (Cosmic Forge)。非常遺憾的是，這給他招來了慘烈的下場。不過那是另一個故事了，你大可稱之為「星界熔爐之禍」(Bane of the Cosmic Forge)。"
+      "zh": "這說來話長。許多年以前——遠超過一百年了——有名巫師設法從星界之環 (Cosmic Circle) 偷走了星界神筆 (Cosmic Forge)。非常遺憾的是，這給他招來了慘烈的下場。不過那是另一個故事了，你大可稱之為「星界神筆之禍」(Bane of the Cosmic Forge)。"
     },
     {
       "key": "NPC_BELA.NSF:136:1",
@@ -6161,7 +6161,7 @@
       "q": 136,
       "s": 1,
       "en": "It was while the Forge was missing that the Dark Savant managed to track down the Astral Dominae. That's how this whole mess began.",
-      "zh": "正是在星界熔爐 (Cosmic Forge) 失蹤的那段期間，黑暗智者 (Dark Savant) 設法追蹤到了星界主宰 (Astral Dominae) 的下落。整場災禍便是從那時開始的。"
+      "zh": "正是在星界神筆 (Cosmic Forge) 失蹤的那段期間，黑暗智者 (Dark Savant) 設法追蹤到了星界主宰 (Astral Dominae) 的下落。整場災禍便是從那時開始的。"
     },
     {
       "key": "NPC_BELA.NSF:137:0",
@@ -7585,7 +7585,7 @@
       "q": 82,
       "s": 0,
       "en": "You mean the Cosmic Forge? How strange that you should know of it. So few do. If you know its name, then you know what it does. We shall speak of it no further.",
-      "zh": "你們是指星界熔爐 (Cosmic Forge)？真奇怪，你們竟知道它的存在。知道的人少之又少。既然你們叫得出它的名字，就知道它有什麼作用。這件事就談到這裡吧。"
+      "zh": "你們是指星界神筆 (Cosmic Forge)？真奇怪，你們竟知道它的存在。知道的人少之又少。既然你們叫得出它的名字，就知道它有什麼作用。這件事就談到這裡吧。"
     },
     {
       "key": "NPC_BRAFFIT.NSF:83:0",
@@ -12705,7 +12705,7 @@
       "q": 64,
       "s": 0,
       "en": "CONFIDENTIAL FILE...\n Class: Unknown.\n Description: Aggressive. Highly Intelligent, Magical. Has developed guardians called \"Troopers.\"\n Allies: Unknown. Possible Rapax Connection. Possible Connection to Vi Domina.",
-      "zh": "機密檔案...\n 類別：未知。\n 描述：具侵略性、極高智能、精通魔法。研發出名為「機械騎兵」(Troopers) 的守衛。\n 盟友：未知。可能與拉帕克斯族 (Rapax) 有關。可能與薇‧多米娜 (Vi Domina) 有關。"
+      "zh": "機密檔案...\n 類別：未知。\n 描述：具侵略性、極高智能、精通魔法。研發出名為「智者機械兵」(Troopers) 的守衛。\n 盟友：未知。可能與拉帕克斯族 (Rapax) 有關。可能與薇‧多米娜 (Vi Domina) 有關。"
     },
     {
       "key": "NPC_EWAXX.NSF:64:1",
@@ -12713,7 +12713,7 @@
       "q": 64,
       "s": 1,
       "en": "Enemies: All known races.\n Notes: Dark Savant first noted by IUF forces on planet Guardia. Claimed Astral Dominae in bitter war. IUF vessels tracked Black Ship to Dominus. Last known aim was to overthrow Cosmic Lords and achieve universal dominance.",
-      "zh": "敵人：所有已知種族。\n 備註：安帕尼帝國聯邦 (IUF) 部隊最初於瓜迪亞 (Guardia) 行星發現黑暗智者 (Dark Savant)。其在慘烈戰爭中奪得星界主宰 (Astral Dominae)。IUF 艦艇追蹤黑色飛船 (Black Ship) 至多明納斯 (Dominus)。最新已知目標為推翻星界領主 (Cosmic Lords) 並稱霸宇宙。"
+      "zh": "敵人：所有已知種族。\n 備註：安帕尼帝國聯邦 (IUF) 部隊最初於瓜迪亞 (Guardia) 行星發現黑暗智者 (Dark Savant)。其在慘烈戰爭中奪得星界主宰 (Astral Dominae)。IUF 艦艇追蹤黑船 (Black Ship) 至多明納斯 (Dominus)。最新已知目標為推翻星界領主 (Cosmic Lords) 並稱霸宇宙。"
     },
     {
       "key": "NPC_EWAXX.NSF:65:0",
@@ -13345,7 +13345,7 @@
       "q": 166,
       "s": 0,
       "en": "Class: Sgt., UTU Missions\n Description: **CONFIDENTIAL** Sgt. Glumph becoming personnel problem; difficult attitude causing problems in enlisted ranks.\n Notes: Yamo to schedule hearing.",
-      "zh": "類別：中士、UTU 任務\n 描述：**機密** 格蘭夫中士 (Sgt. Glumph) 已成為人事問題；其刁難態度在士兵階層引發困擾。\n 備註：由亞莫 (Yamo) 安排聽證會。"
+      "zh": "類別：中士、UTU 任務\n 描述：**機密** 格朗夫中士 (Sgt. Glumph) 已成為人事問題；其刁難態度在士兵階層引發困擾。\n 備註：由亞莫 (Yamo) 安排聽證會。"
     },
     {
       "key": "NPC_EWAXX.NSF:167:0",
@@ -14057,7 +14057,7 @@
       "q": 123,
       "s": 0,
       "en": "You will devastate your opponents! The Vampire Chain is a difficult piece, but well worth the effort. I will need a single Vampire Bat's Wing and a Prisoner's Chain from the Rift. The ingredient requires courage: I need the Heart of a Sorceress. You will be pleased with the results.",
-      "zh": "你們會把對手打得落花流水！吸血鬼鎖鏈 (Vampire Chain) 很難做，但絕對值得。我需要一片吸血蝙蝠翼 (Vampire Bat Wing)、一條從拉帕克斯裂谷 (Rapax Rift) 帶回的鎖鏈 (Chain)。還有一項材料得靠膽量才能弄到，我需要女巫之心 (Heart of the Sorceress)。成品會讓你們滿意的。"
+      "zh": "你們會把對手打得落花流水！吸血鬼鏈甲 (Vampire Chain) 很難做，但絕對值得。我需要一片吸血蝙蝠翼 (Vampire Bat Wing)、一條從拉帕克斯裂谷 (Rapax Rift) 帶回的鎖鏈 (Chain)。還有一項材料得靠膽量才能弄到，我需要女巫之心 (Heart of the Sorceress)。成品會讓你們滿意的。"
     },
     {
       "key": "NPC_FERRO.NSF:125:0",
@@ -14065,7 +14065,7 @@
       "q": 125,
       "s": 0,
       "en": "Of course, it's what I'm famous for. Let's see. For you? I'd suggest the Mirror Armor, the Vampire Chain or the Ivory Blade. All fine pieces...",
-      "zh": "當然了，我就是靠這個出名的。讓我看看，要給你們的話，我會推薦鏡面護甲 (Mirror Armor)、吸血鬼鎖鏈 (Vampire Chain) 或象牙之刃 (Ivory Blade)。每一件都是好貨……"
+      "zh": "當然了，我就是靠這個出名的。讓我看看，要給你們的話，我會推薦鏡面護甲 (Mirror Armor)、吸血鬼鏈甲 (Vampire Chain) 或象牙之刃 (Ivory Blade)。每一件都是好貨……"
     },
     {
       "key": "NPC_FERRO.NSF:126:0",
@@ -14113,7 +14113,7 @@
       "q": 131,
       "s": 0,
       "en": "I know exactly what you are looking for. The Vampire Chain. Oh, I can create it. I just hope you have the courage to gather what it takes! The Wing of a Vampire Bat, a Prisoner's Chain and the Heart of a Sorceress. Three things. Two you must provide.",
-      "zh": "我很清楚你們要的是什麼。吸血鬼鎖鏈 (Vampire Chain)。喔，我做得出來。只希望你們有膽子湊齊材料！吸血蝙蝠翼 (Vampire Bat Wing)、囚犯身上的鎖鏈 (Chain) 和女巫之心 (Heart of the Sorceress)。總共三樣，你們還得拿兩樣來。"
+      "zh": "我很清楚你們要的是什麼。吸血鬼鏈甲 (Vampire Chain)。喔，我做得出來。只希望你們有膽子湊齊材料！吸血蝙蝠翼 (Vampire Bat Wing)、囚犯身上的鎖鏈 (Chain) 和女巫之心 (Heart of the Sorceress)。總共三樣，你們還得拿兩樣來。"
     },
     {
       "key": "NPC_FERRO.NSF:166:0",
@@ -14145,7 +14145,7 @@
       "q": 170,
       "s": 0,
       "en": "I can now begin work on your Vampire Chain. Return to me later and it shall be ready.",
-      "zh": "我可以開始製作你們的吸血鬼鎖鏈 (Vampire Chain) 了。晚些再來，它就會做好。"
+      "zh": "我可以開始製作你們的吸血鬼鏈甲 (Vampire Chain) 了。晚些再來，它就會做好。"
     },
     {
       "key": "NPC_FERRO.NSF:175:0",
@@ -14209,7 +14209,7 @@
       "q": 182,
       "s": 0,
       "en": "Your Vampire Chain turned out perfectly! You will not be disappointed with the results. I am prepared to sell it to you now.",
-      "zh": "你們的吸血鬼鎖鏈 (Vampire Chain) 做得完美極了！成品絕對不會讓你們失望。現在就可以賣給你們了。"
+      "zh": "你們的吸血鬼鏈甲 (Vampire Chain) 做得完美極了！成品絕對不會讓你們失望。現在就可以賣給你們了。"
     },
     {
       "key": "NPC_FERRO.NSF:185:0",
@@ -17465,7 +17465,7 @@
       "q": 6,
       "s": 0,
       "en": "The Watchersss were right! You have breached our fortressss!",
-      "zh": "守望者說得沒錯！你們竟敢闖入我們的要塞！"
+      "zh": "監視者說得沒錯！你們竟敢闖入我們的要塞！"
     },
     {
       "key": "NPC_GUARD_T_GUARD.NSF:7:0",
@@ -20809,7 +20809,7 @@
       "q": 44,
       "s": 0,
       "en": "Now yer talking! Muh specialty, yeh might say. I know all there is to know about that old fort, not to mention Marten. Poor fort's been through hell. Used to be an old HLL fort, 'til Marten and his men took it over. Now it's been blind overrun by them T'Rang things! But trust meh, there's things they ain't figured out yet! That old fort's holding more secrets than a holy man! Marten hid things in that Bluff, but they ain't what yeh thinkin! And if yer looking fer Marten himself, well, he ain't there!",
-      "zh": "這才像話嘛！可以說正撞在我的專業上了。那座老堡壘的事我一清二楚，更別說馬丁 (Marten) 了。那可憐的堡壘真是歷經滄桑啊。原本是海加迪解放軍 (HLL) 的舊要塞，後來被馬丁 (Marten) 和他手下給佔了。現在又徹底淪陷在那群泰朗族 (T'Rang) 蟲子手裡！不過相信我，裡頭還有不少東西是他們還沒摸透的！那座老堡壘藏的秘密比神職人員還多！馬丁 (Marten) 在那斷崖裡藏了不少東西，但絕對不是你們想的那樣！要是你們在找馬丁 (Marten) 本人，嘿，他可不在那兒！"
+      "zh": "這才像話嘛！可以說正撞在我的專業上了。那座老堡壘的事我一清二楚，更別說馬丁 (Marten) 了。那可憐的堡壘真是歷經滄桑啊。原本是海加迪月神軍團 (HLL) 的舊要塞，後來被馬丁 (Marten) 和他手下給佔了。現在又徹底淪陷在那群泰朗族 (T'Rang) 蟲子手裡！不過相信我，裡頭還有不少東西是他們還沒摸透的！那座老堡壘藏的秘密比神職人員還多！馬丁 (Marten) 在那斷崖裡藏了不少東西，但絕對不是你們想的那樣！要是你們在找馬丁 (Marten) 本人，嘿，他可不在那兒！"
     },
     {
       "key": "NPC_LORD_BRAFFIT.NSF:45:0",
@@ -20897,7 +20897,7 @@
       "q": 68,
       "s": 0,
       "en": "Oh, I knew Marten, all right, but YOU missed 'im by about a 100 years! He's gone from that ol' Bluff... and I bet you want to know where teh, huh? Well, I'll tell yeh. The Sea Caves! The HLL was chasing him all over hell's half acre lookin fer that Destinae Dominus. I told him he best git somewhere safe, and there's nowhere safer than them old caves. If yeh want to find 'im, that's where he is.",
-      "zh": "喔，我當然認識馬丁 (Marten)，只不過「你們」晚來了大概一百年！他早就離開那座老斷崖了……我敢說你們肯定想知道他去哪兒了吧，嗯？好吧，我告訴你們。海蝕洞 (Sea Caves)！當初海加迪解放軍 (HLL) 為了找那件命運主宰 (Destinae Dominus)，追著他跑遍了天涯海角。我勸他最好找個安全的地方躲起來，而沒有哪裡比那些老洞窟更安全了。你們想找他的話，他就在那裡。"
+      "zh": "喔，我當然認識馬丁 (Marten)，只不過「你們」晚來了大概一百年！他早就離開那座老斷崖了……我敢說你們肯定想知道他去哪兒了吧，嗯？好吧，我告訴你們。海蝕洞 (Sea Caves)！當初海加迪月神軍團 (HLL) 為了找那件命運主宰 (Destinae Dominus)，追著他跑遍了天涯海角。我勸他最好找個安全的地方躲起來，而沒有哪裡比那些老洞窟更安全了。你們想找他的話，他就在那裡。"
     },
     {
       "key": "NPC_LORD_BRAFFIT.NSF:80:0",
@@ -23057,7 +23057,7 @@
       "q": 82,
       "s": 0,
       "en": "The Forge... the Cosmic Forge. It is something most divine. The Forge is the pen by which the Cosmic Lords write the laws, the creation of all that is. The universe began with that pen, and so shall it end. Whatever is written with it becomes instantly true.",
-      "zh": "熔爐……星界熔爐 (Cosmic Forge)。那是無比神聖的造物。星界領主 (Cosmic Lords) 以它為筆，寫下法則，寫下世間萬物的創生。宇宙始於那支筆，也將終於那支筆。以它寫下的一切，會立刻成真。"
+      "zh": "熔爐……星界神筆 (Cosmic Forge)。那是無比神聖的造物。星界領主 (Cosmic Lords) 以它為筆，寫下法則，寫下世間萬物的創生。宇宙始於那支筆，也將終於那支筆。以它寫下的一切，會立刻成真。"
     },
     {
       "key": "NPC_MARTEN.NSF:83:0",
@@ -24265,7 +24265,7 @@
       "q": 51,
       "s": 0,
       "en": "Yeah, I heard of 'em. Mostly from the Helazoids, not that you'd have a freakin' clue about that either...",
-      "zh": "對，聽說過。大多是從海拉佐族 (Helazoids) 那兒聽來的，不過我猜你對那檔事也他媽的一無所知吧……"
+      "zh": "對，聽說過。大多是從海拉佐德族 (Helazoids) 那兒聽來的，不過我猜你對那檔事也他媽的一無所知吧……"
     },
     {
       "key": "NPC_MILANO.NSF:52:0",
@@ -24297,7 +24297,7 @@
       "q": 56,
       "s": 0,
       "en": "Well, back home on Guardia, that's where we're originally from, we had a race a lookers called themselves the Helazoids. Legend has it that they're descendants of the Higardi. In fact, I figured they'd be here by now. I saw their ship leave myself!",
-      "zh": "嗯，在我們老家瓜迪亞 (Guardia)——我們原本是從那兒來的——有個長得挺水靈的種族叫海拉佐族 (Helazoids)。傳說他們是海加迪人 (Higardi) 的後裔。說真的，我還以為他們早該到這兒了呢，我可是親眼看著他們的船出發的！"
+      "zh": "嗯，在我們老家瓜迪亞 (Guardia)——我們原本是從那兒來的——有個長得挺水靈的種族叫海拉佐德族 (Helazoids)。傳說他們是海加迪人 (Higardi) 的後裔。說真的，我還以為他們早該到這兒了呢，我可是親眼看著他們的船出發的！"
     },
     {
       "key": "NPC_MILANO.NSF:58:0",
@@ -24761,7 +24761,7 @@
       "q": 0,
       "s": 1,
       "en": "He and his Troopers have terrorized this place, but hey, it's made my business easier, no one being home and all. Speaking of business, I got a line on a little rescue-for-profit mission and could use some help. You look perfect for the job. You up for it?",
-      "zh": "他和手下的智者突擊兵 (Troopers) 把這地方搞得人心惶惶，不過嘿，大家都不在家，反倒讓我做生意輕鬆多了。說到生意，我最近打聽到一樁「有賺頭的營救行動」，正好缺點幫手。你們看起來簡直是這差事的不二人選。有興趣接嗎？"
+      "zh": "他和手下的智者機械兵 (Troopers) 把這地方搞得人心惶惶，不過嘿，大家都不在家，反倒讓我做生意輕鬆多了。說到生意，我最近打聽到一樁「有賺頭的營救行動」，正好缺點幫手。你們看起來簡直是這差事的不二人選。有興趣接嗎？"
     },
     {
       "key": "NPC_MYLES.NSF:2:0",
@@ -25121,7 +25121,7 @@
       "q": 56,
       "s": 0,
       "en": "Look, I'm not really a historian. I'm just nosy, okay? You want to know about the Helazoids, I suggest you ask Braffit.",
-      "zh": "聽著，我又不是歷史學家，我只是愛打聽消息罷了，懂嗎？想了解海拉佐族 (Helazoids)，我建議你去問布拉菲特 (Braffit)。"
+      "zh": "聽著，我又不是歷史學家，我只是愛打聽消息罷了，懂嗎？想了解海拉佐德族 (Helazoids)，我建議你去問布拉菲特 (Braffit)。"
     },
     {
       "key": "NPC_MYLES.NSF:59:0",
@@ -25145,7 +25145,7 @@
       "q": 64,
       "s": 0,
       "en": "You might say he's the worst thing that ever happened to Arnika. I mean, he comes out a nowhere, creates this giant tower in the middle  of town, and then sends these Troopers to ransack what's left. And that's not all. ",
-      "zh": "你完全可以說他是亞尼卡 (Arnika) 有史以來碰過最糟的災星。我是說，他莫名其妙冒出來，在城中央蓋了座巨塔，接著派出那些智者突擊兵 (Troopers) 把剩下的地方洗劫一空。而且還不只這樣。 "
+      "zh": "你完全可以說他是亞尼卡 (Arnika) 有史以來碰過最糟的災星。我是說，他莫名其妙冒出來，在城中央蓋了座巨塔，接著派出那些智者機械兵 (Troopers) 把剩下的地方洗劫一空。而且還不只這樣。 "
     },
     {
       "key": "NPC_MYLES.NSF:64:1",
@@ -25401,7 +25401,7 @@
       "q": 120,
       "s": 0,
       "en": "Perfect! Like I said, these Troopers have done a number on Arnika. I just saw 'em kidnap someone! Good looking woman, too... not that I wouldn't rescue an ugly woman if there were money in it. I'm not biased. Anyway, these Troopers took her over by the crash site.",
-      "zh": "太棒了！就像我說的，那幫智者突擊兵 (Troopers) 把亞尼卡 (Arnika) 折騰得夠嗆。我剛親眼看見他們綁架了一個人！還是個大美女呢……當然啦，只要有錢賺，就算長得醜我也一樣會救，我這人絕不偏心。總之，突擊兵把她帶去了墜機現場附近。"
+      "zh": "太棒了！就像我說的，那幫智者機械兵 (Troopers) 把亞尼卡 (Arnika) 折騰得夠嗆。我剛親眼看見他們綁架了一個人！還是個大美女呢……當然啦，只要有錢賺，就算長得醜我也一樣會救，我這人絕不偏心。總之，突擊兵把她帶去了墜機現場附近。"
     },
     {
       "key": "NPC_MYLES.NSF:120:1",
@@ -25641,7 +25641,7 @@
       "q": 159,
       "s": 0,
       "en": "I figure that's what happened. I mean, they dragged her away. If they had wanted to off her, they would have done it on the spot. Those Troopers aren't shy about killing.",
-      "zh": "我猜大概就是這麼回事。我是說，他們是把她拖走的。要是真想幹掉她，當場就下手了。那幫智者突擊兵 (Troopers) 殺人可從不手軟。"
+      "zh": "我猜大概就是這麼回事。我是說，他們是把她拖走的。要是真想幹掉她，當場就下手了。那幫智者機械兵 (Troopers) 殺人可從不手軟。"
     },
     {
       "key": "NPC_MYLES.NSF:160:0",
@@ -25745,7 +25745,7 @@
       "q": 171,
       "s": 0,
       "en": "You can't miss it! It's a huge black metal thing with Troopers swarming all over it. The Dark Savant's little gift to the city. Here's the scary thing, though. There's no way in. No doors, no windows, no tunnels. I've tried every which way and nothing.",
-      "zh": "你絕對不可能錯過！就是那個烏漆抹黑的巨大金屬怪物，周圍爬滿了智者突擊兵 (Troopers)。那是黑暗智者 (Dark Savant) 送給這座城市的「見面禮」。不過最毛骨悚然的是，裡頭根本沒入口。沒有門、沒有窗、沒有密道。我各種法子都試過了，一點門路也沒有。"
+      "zh": "你絕對不可能錯過！就是那個烏漆抹黑的巨大金屬怪物，周圍爬滿了智者機械兵 (Troopers)。那是黑暗智者 (Dark Savant) 送給這座城市的「見面禮」。不過最毛骨悚然的是，裡頭根本沒入口。沒有門、沒有窗、沒有密道。我各種法子都試過了，一點門路也沒有。"
     },
     {
       "key": "NPC_MYLES.NSF:171:1",
@@ -26641,7 +26641,7 @@
       "q": 40,
       "s": 0,
       "en": "Now that you mention it, we have a soldier that hails from there. Sparkle, I believe her name is.",
-      "zh": "經你這麼一提，我們倒是有位士兵是從那裡來的。好像叫史帕克爾 (Sparkle) 吧。"
+      "zh": "經你這麼一提，我們倒是有位士兵是從那裡來的。好像叫史帕克 (Sparkle) 吧。"
     },
     {
       "key": "NPC_PANRACK.NSF:43:0",
@@ -26969,7 +26969,7 @@
       "q": 152,
       "s": 0,
       "en": "I'd really rather you talk to Balbrak about that, Sir.",
-      "zh": "長官，關於這件事我比較希望您去跟巴爾布拉克 (Balbrak) 談。"
+      "zh": "長官，關於這件事我比較希望您去跟巴布拉克 (Balbrak) 談。"
     },
     {
       "key": "NPC_PANRACK.NSF:153:0",
@@ -27273,7 +27273,7 @@
       "q": 123,
       "s": 0,
       "en": "Z'Ant has asked you to obtain the orbital coordinates of the Savant ship. To complete this mission, you would need to travel to Bayjin to get the Black Box from the Helazoid space ship. Then, you would bring it to Arnika to run it through the computer at the Spaceport.",
-      "zh": "贊特 (Z'Ant) 要你取得智者 (Savant) 飛船的軌道座標。要完成這項任務，你原本得前往貝金灘 (Bayjin)，從海拉佐族 (Helazoid) 太空船裡拿回黑盒子 (Black Box)，再帶回亞尼卡 (Arnika) 放到太空港 (Spaceport) 的電腦裡解讀。"
+      "zh": "贊特 (Z'Ant) 要你取得智者 (Savant) 飛船的軌道座標。要完成這項任務，你原本得前往貝金灘 (Bayjin)，從海拉佐德族 (Helazoid) 太空船裡拿回黑盒子 (Black Box)，再帶回亞尼卡 (Arnika) 放到太空港 (Spaceport) 的電腦裡解讀。"
     },
     {
       "key": "NPC_PLAYDAY.NSF:123:1",
@@ -30065,7 +30065,7 @@
       "q": 69,
       "s": 0,
       "en": "Scanning out-of-date logs. Data found. Bela has connections to Cosmic Lords. Unstable personality. Has knowledge of Cosmic Forge.",
-      "zh": "正在掃描舊紀錄。找到資料。貝拉 (Bela) 與星界領主 (Cosmic Lords) 有關聯。性格不穩。知道星界熔爐 (Cosmic Forge) 的事。"
+      "zh": "正在掃描舊紀錄。找到資料。貝拉 (Bela) 與星界領主 (Cosmic Lords) 有關聯。性格不穩。知道星界神筆 (Cosmic Forge) 的事。"
     },
     {
       "key": "NPC_RFS81B.NSF:70:0",
@@ -30105,7 +30105,7 @@
       "q": 82,
       "s": 0,
       "en": "The Cosmic Forge, the pen by which all laws of the universe are written. Located in Cosmic Circle.",
-      "zh": "星界熔爐 (Cosmic Forge)，寫下宇宙一切法則的筆。位於星界之環 (Cosmic Circle)。"
+      "zh": "星界神筆 (Cosmic Forge)，寫下宇宙一切法則的筆。位於星界之環 (Cosmic Circle)。"
     },
     {
       "key": "NPC_RFS81B.NSF:83:0",
@@ -36889,7 +36889,7 @@
       "q": 87,
       "s": 0,
       "en": "I'm Sparkle! Don't you remember? IUF Private Sparkle, First Class!",
-      "zh": "我是史帕克 (Sparkle) 啊！你們不記得了嗎？安帕尼帝國聯邦 (IUF) 一等兵史帕克爾！"
+      "zh": "我是史帕克 (Sparkle) 啊！你們不記得了嗎？安帕尼帝國聯邦 (IUF) 一等兵史帕克！"
     },
     {
       "key": "NPC_SPARKLE.NSF:88:0",
@@ -37337,7 +37337,7 @@
       "q": 0,
       "s": 0,
       "en": "The Watchersss told me you would be arriving. There isss much work for uss to do for the Empire...",
-      "zh": "守望者 (Watchers) 早就稟報過你們即將抵達。為了帝國，我們還有許多重任要辦……"
+      "zh": "監視者 (Watchers) 早就稟報過你們即將抵達。為了帝國，我們還有許多重任要辦……"
     },
     {
       "key": "NPC_TANTRIS.NSF:2:0",
@@ -37569,7 +37569,7 @@
       "q": 38,
       "s": 0,
       "en": "The Dark Sssavant has built ssomething in Arnika... and I know it to be dangerous! The Watchersss say that they can find no entrance, but there mussst be one... I susspect the Rapax may be somehow involved.",
-      "zh": "黑暗智者 (Dark Savant) 在亞尼卡 (Arnika) 建了某種建築……我知道那極其危險！守望者 (Watchers) 回報說找不到入口，但一定存在某個入口……我懷疑拉帕克斯族 (Rapax) 或許牽涉其中。"
+      "zh": "黑暗智者 (Dark Savant) 在亞尼卡 (Arnika) 建了某種建築……我知道那極其危險！監視者 (Watchers) 回報說找不到入口，但一定存在某個入口……我懷疑拉帕克斯族 (Rapax) 或許牽涉其中。"
     },
     {
       "key": "NPC_TANTRIS.NSF:40:0",
@@ -37593,7 +37593,7 @@
       "q": 43,
       "s": 0,
       "en": "The Watchersss tell me the Umpani are at Mt. Gigas. One day sssoon, my sword ssshall be there too!",
-      "zh": "守望者 (Watchers) 告訴我，安帕尼族 (Umpani) 就在吉加斯山 (Mt. Gigas)。用不了多久，我的利劍也將造訪那裡！"
+      "zh": "監視者 (Watchers) 告訴我，安帕尼族 (Umpani) 就在吉加斯山 (Mt. Gigas)。用不了多久，我的利劍也將造訪那裡！"
     },
     {
       "key": "NPC_TANTRIS.NSF:44:0",
@@ -37609,7 +37609,7 @@
       "q": 51,
       "s": 0,
       "en": "They are in Arnika... I do not know much about them. The Watchersss report they are peaceful.",
-      "zh": "他們住在亞尼卡 (Arnika)……我對他們所知不多。守望者 (Watchers) 回報說他們性情平和。"
+      "zh": "他們住在亞尼卡 (Arnika)……我對他們所知不多。監視者 (Watchers) 回報說他們性情平和。"
     },
     {
       "key": "NPC_TANTRIS.NSF:52:0",
@@ -37649,7 +37649,7 @@
       "q": 58,
       "s": 0,
       "en": "Ssst! Yesss! The Watchers report that the Rattkin are here on Dominusss!",
-      "zh": "嘶！沒錯！守望者 (Watchers) 回報，鼠人幫 (Rattkin) 已經來到多明納斯 (Dominus) 了！"
+      "zh": "嘶！沒錯！監視者 (Watchers) 回報，鼠人幫 (Rattkin) 已經來到多明納斯 (Dominus) 了！"
     },
     {
       "key": "NPC_TANTRIS.NSF:59:0",
@@ -37817,7 +37817,7 @@
       "q": 103,
       "s": 0,
       "en": "There isss more to the Sssavant than even our Watchersss know. I am certain it was him who passed through here. Ssst! Very sstrange, too. He was alone, sssave for a single trooper.",
-      "zh": "黑暗智者 (Savant) 身上藏著連守望者 (Watchers) 都不知曉的祕密。我敢肯定剛才經過這裡的就是他。嘶！而且非常古怪，他身邊竟然只帶了一名機械士兵 (Trooper)，獨自前行。"
+      "zh": "黑暗智者 (Savant) 身上藏著連監視者 (Watchers) 都不知曉的祕密。我敢肯定剛才經過這裡的就是他。嘶！而且非常古怪，他身邊竟然只帶了一名機械士兵 (Trooper)，獨自前行。"
     },
     {
       "key": "NPC_TANTRIS.NSF:104:0",
@@ -37889,7 +37889,7 @@
       "q": 112,
       "s": 0,
       "en": "The Watcherss have suggested the Ssea Cavess...",
-      "zh": "守望者 (Watchers) 推測可能在海蝕洞 (Sea Caves)……"
+      "zh": "監視者 (Watchers) 推測可能在海蝕洞 (Sea Caves)……"
     },
     {
       "key": "NPC_TANTRIS.NSF:113:0",
@@ -37977,7 +37977,7 @@
       "q": 123,
       "s": 0,
       "en": "The Watchersss tell me that you plan to infiltrate the Umpani bassse at Mt. Gigassss. I ssshould like to join you. You will find my ssskills with a sssword most impressive.",
-      "zh": "守望者 (Watchers) 告訴我，你們打算潛入位於吉加斯山 (Mt. Gigas) 的安帕尼族 (Umpani) 基地。我很樂意與你們同行，你們會見識到我無與倫比的劍術。"
+      "zh": "監視者 (Watchers) 告訴我，你們打算潛入位於吉加斯山 (Mt. Gigas) 的安帕尼族 (Umpani) 基地。我很樂意與你們同行，你們會見識到我無與倫比的劍術。"
     },
     {
       "key": "NPC_TANTRIS.NSF:124:0",
@@ -37985,7 +37985,7 @@
       "q": 124,
       "s": 0,
       "en": "Yes, so it isss the Rapax you are after thisss time? I have ssseen him kill four Watchersss with a single sssslice of hisss blade! He is not to be taken lightly. I suggesssst we do as Z'Ant saysss and lead him to the machine on Marten's Bluff.",
-      "zh": "是的，所以你們這次的目標是那個拉帕克斯人 (Rapax) 嗎？我親眼見過他一劍就斬殺了四名守望者 (Watchers)！絕不可輕敵。我建議照贊特 (Z'Ant) 的計畫行事，將他引誘到馬丁斷崖 (Marten's Bluff) 的那台機器那裡。"
+      "zh": "是的，所以你們這次的目標是那個拉帕克斯人 (Rapax) 嗎？我親眼見過他一劍就斬殺了四名監視者 (Watchers)！絕不可輕敵。我建議照贊特 (Z'Ant) 的計畫行事，將他引誘到馬丁斷崖 (Marten's Bluff) 的那台機器那裡。"
     },
     {
       "key": "NPC_TANTRIS.NSF:125:0",
@@ -37993,7 +37993,7 @@
       "q": 125,
       "s": 0,
       "en": "The Watchersss tell me that you plan to go to Arnika to meet the creaturess who call themssselves Mook. Yesss. I have ssseen them before. Z'Ant would like me to accompany you ssshould anything go wrong. We will get the object Z'Ant seeks!",
-      "zh": "守望者 (Watchers) 告訴我，你們打算前往亞尼卡 (Arnika) 會見自稱穆克人 (Mook) 的生物。是的，我以前見過他們。贊特 (Z'Ant) 希望我與你們同行，以防發生任何意外。我們必會取得贊特 (Z'Ant) 要找的東西！"
+      "zh": "監視者 (Watchers) 告訴我，你們打算前往亞尼卡 (Arnika) 會見自稱穆克人 (Mook) 的生物。是的，我以前見過他們。贊特 (Z'Ant) 希望我與你們同行，以防發生任何意外。我們必會取得贊特 (Z'Ant) 要找的東西！"
     },
     {
       "key": "NPC_TANTRIS.NSF:126:0",
@@ -38001,7 +38001,7 @@
       "q": 126,
       "s": 0,
       "en": "The Watchersss have informed me of you latessst mission. I wasss certain you would come for me! Let usss go now. This time, I ssshall walk through the gatesss with you! There is no greater pleasure than ssspilling an Umpani's blood!",
-      "zh": "守望者 (Watchers) 已將你們的最新任務稟報給我。我早就料到你們會來找我！我們現在就出發吧。這一次，我要與你們一同踏進那道大門！世上沒有比讓安帕尼人 (Umpani) 血濺當場更痛快的事了！"
+      "zh": "監視者 (Watchers) 已將你們的最新任務稟報給我。我早就料到你們會來找我！我們現在就出發吧。這一次，我要與你們一同踏進那道大門！世上沒有比讓安帕尼人 (Umpani) 血濺當場更痛快的事了！"
     },
     {
       "key": "NPC_TANTRIS.NSF:127:0",
@@ -38009,7 +38009,7 @@
       "q": 127,
       "s": 0,
       "en": "The Watchersss reported you were coming. I will sssay that I did not at firssst believe them. An Umpani and a T'Rang travelling together? Yet I ssee it with my own eyesss. Yesss, I have long admired you, Drazic, but for my own sssafety, I do not wisssh to be ssseen conversing with an Umpani.",
-      "zh": "守望者 (Watchers) 回報說你們來了。老實說，起初我根本不相信。一個安帕尼人 (Umpani) 和一個泰朗人 (T'Rang) 竟然結伴同行？可如今卻真真實實出現在我眼前。沒錯，德拉齊克 (Drazic)，我一直很敬佩你，但為了自身安全，我不想被人看見與安帕尼人 (Umpani) 交談。"
+      "zh": "監視者 (Watchers) 回報說你們來了。老實說，起初我根本不相信。一個安帕尼人 (Umpani) 和一個泰朗人 (T'Rang) 竟然結伴同行？可如今卻真真實實出現在我眼前。沒錯，德拉齊克 (Drazic)，我一直很敬佩你，但為了自身安全，我不想被人看見與安帕尼人 (Umpani) 交談。"
     },
     {
       "key": "NPC_TANTRIS.NSF:128:0",
@@ -38049,7 +38049,7 @@
       "q": 132,
       "s": 0,
       "en": "The Watchersss report that you have joined our Empire. This isss indeed good newsss!",
-      "zh": "守望者 (Watchers) 回報你們已經加入了帝國。這真是天大的好消息！"
+      "zh": "監視者 (Watchers) 回報你們已經加入了帝國。這真是天大的好消息！"
     },
     {
       "key": "NPC_TANTRIS.NSF:135:0",
@@ -38057,7 +38057,7 @@
       "q": 135,
       "s": 0,
       "en": "The Watchersss know everything.",
-      "zh": "守望者 (Watchers) 無所不知。"
+      "zh": "監視者 (Watchers) 無所不知。"
     },
     {
       "key": "NPC_TANTRIS.NSF:136:0",
@@ -38113,7 +38113,7 @@
       "q": 141,
       "s": 0,
       "en": "Yesss, the Watcherss told me of it and of your misssion to destroy the Rapax. Z'Ant would know how it workssss. Perhapsss we should assk him.",
-      "zh": "是的，守望者 (Watchers) 告訴了我關於那台機器，以及你們要除掉那名拉帕克斯人 (Rapax) 的任務。贊特 (Z'Ant) 應該知道它怎麼運作，或許我們該去問問他。"
+      "zh": "是的，監視者 (Watchers) 告訴了我關於那台機器，以及你們要除掉那名拉帕克斯人 (Rapax) 的任務。贊特 (Z'Ant) 應該知道它怎麼運作，或許我們該去問問他。"
     },
     {
       "key": "NPC_TANTRIS.NSF:142:0",
@@ -38169,7 +38169,7 @@
       "q": 0,
       "s": 0,
       "en": "In one hand is the page that declares Phoonzang's eternal banishment from the Cosmic Circle. In your other is the Cosmic Forge. What do you do:",
-      "zh": "你一手拿著宣布馮桑 (Phoonzang) 永遠被逐出星界之環 (Cosmic Circle) 的書頁，另一手握著星界熔爐 (Cosmic Forge)。你要怎麼做："
+      "zh": "你一手拿著宣布馮桑 (Phoonzang) 永遠被逐出星界之環 (Cosmic Circle) 的書頁，另一手握著星界神筆 (Cosmic Forge)。你要怎麼做："
     },
     {
       "key": "NPC_TESTER.NSF:1:0",
@@ -43049,7 +43049,7 @@
       "q": 99,
       "s": 0,
       "en": "The dreaded black ship...",
-      "zh": "那艘令人畏懼的黑色飛船 (Black Ship)……"
+      "zh": "那艘令人畏懼的黑船 (Black Ship)……"
     },
     {
       "key": "NPC_ZANT.NSF:100:0",
@@ -47729,7 +47729,7 @@
       "q": 41,
       "s": 0,
       "en": "Location: Cosmic Circle. Hostile Presence: One. Lifeforms: Three. Data: Location of Cosmic Forge, Cosmic Lords and goal of Dark Savant.",
-      "zh": "位置：星界之環 (Cosmic Circle)。敵對存在：一名。生命體：三名。資料：星界熔爐 (Cosmic Forge) 與星界領主 (Cosmic Lords) 所在之處，亦為黑暗智者 (Dark Savant) 之目標。"
+      "zh": "位置：星界之環 (Cosmic Circle)。敵對存在：一名。生命體：三名。資料：星界神筆 (Cosmic Forge) 與星界領主 (Cosmic Lords) 所在之處，亦為黑暗智者 (Dark Savant) 之目標。"
     },
     {
       "key": "RPC_RFS81B.NSF:42:0",
@@ -47849,7 +47849,7 @@
       "q": 61,
       "s": 0,
       "en": "Identity: Bela Mission: To find the Cosmic Forge. To find the Cosmic Lords. To stop unknown entity. Alert: No alert.",
-      "zh": "身分：貝拉 (Bela)。任務：尋找星界熔爐 (Cosmic Forge)。尋找星界領主 (Cosmic Lords)。阻止未知存在。警報：無警報。"
+      "zh": "身分：貝拉 (Bela)。任務：尋找星界神筆 (Cosmic Forge)。尋找星界領主 (Cosmic Lords)。阻止未知存在。警報：無警報。"
     },
     {
       "key": "RPC_RFS81B.NSF:62:0",
@@ -47977,7 +47977,7 @@
       "q": 77,
       "s": 0,
       "en": "Location: Bayjin. Hostile Presence: Rynjin. Lifeforms: Multitude. Rynjin. Umpani detected. Helazoid detected. Data: Location of Rynjin race. Current society divided in civil war.",
-      "zh": "位置：貝金灘 (Bayjin)。敵對存在：林津族 (Rynjin)。生命體：複數，林津族。偵測到安帕尼族 (Umpani)。偵測到海拉佐德 (Helazoid)。資料：林津族所在地，目前社會因內戰而分裂。"
+      "zh": "位置：貝金灘 (Bayjin)。敵對存在：林金族 (Rynjin)。生命體：複數，林金族。偵測到安帕尼族 (Umpani)。偵測到海拉佐德 (Helazoid)。資料：林金族所在地，目前社會因內戰而分裂。"
     },
     {
       "key": "RPC_RFS81B.NSF:78:0",
@@ -47993,7 +47993,7 @@
       "q": 79,
       "s": 0,
       "en": "Location: Cosmic Circle. Hostile Presence: One. Lifeforms: Three. Data: Location of Cosmic Forge, Cosmic Lords and goal of Dark Savant.",
-      "zh": "位置：星界之環 (Cosmic Circle)。敵對存在：一名。生命體：三名。資料：星界熔爐 (Cosmic Forge) 與星界領主 (Cosmic Lords) 所在之處，亦為黑暗智者 (Dark Savant) 之目標。"
+      "zh": "位置：星界之環 (Cosmic Circle)。敵對存在：一名。生命體：三名。資料：星界神筆 (Cosmic Forge) 與星界領主 (Cosmic Lords) 所在之處，亦為黑暗智者 (Dark Savant) 之目標。"
     },
     {
       "key": "RPC_RFS81B.NSF:80:0",
@@ -48873,7 +48873,7 @@
       "q": 104,
       "s": 0,
       "en": "I've got one, all right, Balbrak, but I don't have time to give it to you. Now you get on the horn and tell the General we're on our way up... I know what I'm doing, and it's in the best interest of the Umpani.",
-      "zh": "巴爾布拉克 (Balbrak)，我的確有個交代，但現在沒時間跟你解釋。快拿起通訊器通知將軍說我們正要上去……我知道自己在做什麼，這一切都是為了安帕尼族 (Umpani) 最大的利益。"
+      "zh": "巴布拉克 (Balbrak)，我的確有個交代，但現在沒時間跟你解釋。快拿起通訊器通知將軍說我們正要上去……我知道自己在做什麼，這一切都是為了安帕尼族 (Umpani) 最大的利益。"
     },
     {
       "key": "RPC_RODAN.NSF:105:0",
@@ -52873,7 +52873,7 @@
       "q": 61,
       "s": 0,
       "en": "Bela... just after I arrived on Lost Guardia, I met him. It was brief, you know, but I still remember it. He's been on his way here for years, looking for something called the Cosmic Forge.",
-      "zh": "貝拉 (Bela)……我剛到失落的瓜迪亞 (Lost Guardia) 沒多久就見過他。只見了一小會兒，但我還記得。他為了找一件叫星界熔爐 (Cosmic Forge) 的東西，已經在來這裡的路上走了好多年。"
+      "zh": "貝拉 (Bela)……我剛到失落的瓜迪亞 (Lost Guardia) 沒多久就見過他。只見了一小會兒，但我還記得。他為了找一件叫星界神筆 (Cosmic Forge) 的東西，已經在來這裡的路上走了好多年。"
     },
     {
       "key": "RPC_VI.NSF:64:0",
@@ -53729,7 +53729,7 @@
       "q": 0,
       "s": 0,
       "en": "The Cosmic Forge! It's our only hope. With its power, what has happened may be unwritten. Quickly!",
-      "zh": "星界熔爐 (Cosmic Forge)！那是我們唯一的希望。靠它的力量，發生過的事就能抹去。快！"
+      "zh": "星界神筆 (Cosmic Forge)！那是我們唯一的希望。靠它的力量，發生過的事就能抹去。快！"
     },
     {
       "key": "VOC_BELA_CC.NSF:3:0",
@@ -53833,7 +53833,7 @@
       "q": 4,
       "s": 0,
       "en": "Call: HLL Guardia I\n Tracking: 011:34 2X:2Y:30Z Dominus\n Event: Engine Failure . . .\n Engaged Target: Black Ship, DAEDALUS",
-      "zh": "呼號：海加迪月神軍團 (HLL) 瓜迪亞一號 (Guardia I)\n 追蹤：011:34 2X:2Y:30Z 多明納斯 (Dominus)\n 事件：引擎故障……\n 交戰目標：黑色飛船，代達羅斯號 (DAEDALUS)"
+      "zh": "呼號：海加迪月神軍團 (HLL) 瓜迪亞一號 (Guardia I)\n 追蹤：011:34 2X:2Y:30Z 多明納斯 (Dominus)\n 事件：引擎故障……\n 交戰目標：黑船，代達羅斯號 (DAEDALUS)"
     },
     {
       "key": "VOC_BLACKBOX.NSF:4:1",
@@ -53945,7 +53945,7 @@
       "q": 6,
       "s": 0,
       "en": "You rush to the nearby alcove where the Forge is kept. On a pedestal is the Forge itself and a huge book containing the History of the Universe.",
-      "zh": "你們衝向附近收藏熔爐的壁龕。台座上放著星界熔爐 (Cosmic Forge)，以及一本記載宇宙歷史的巨書。"
+      "zh": "你們衝向附近收藏熔爐的壁龕。台座上放著星界神筆 (Cosmic Forge)，以及一本記載宇宙歷史的巨書。"
     },
     {
       "key": "VOC_ENDGAME1.NSF:7:0",
@@ -53961,7 +53961,7 @@
       "q": 8,
       "s": 0,
       "en": "In one hand is the page that declares Phoonzang's eternal banishment from the Cosmic Circle. In your other is the Cosmic Forge. What do you do?",
-      "zh": "你們一手拿著宣布馮桑 (Phoonzang) 永遠被逐出星界之環 (Cosmic Circle) 的書頁，另一手握著星界熔爐 (Cosmic Forge)。要怎麼做？"
+      "zh": "你們一手拿著宣布馮桑 (Phoonzang) 永遠被逐出星界之環 (Cosmic Circle) 的書頁，另一手握著星界神筆 (Cosmic Forge)。要怎麼做？"
     },
     {
       "key": "VOC_ENDGAME1.NSF:13:0",
@@ -53969,7 +53969,7 @@
       "q": 13,
       "s": 0,
       "en": "You put the forge to the paper and begin to write. Before you can finish a single word, the Savant rushes toward you. The dawning of a new destiny begins in a long, shaky scrawl as your hand is knocked from the book...",
-      "zh": "你們提起星界熔爐 (Cosmic Forge)，在紙上開始書寫。還沒寫完一個字，黑暗智者 (Dark Savant) 就衝了過來。他打偏了你們握筆的手，一道又長又顫抖的筆跡，就此揭開新命運的序幕……"
+      "zh": "你們提起星界神筆 (Cosmic Forge)，在紙上開始書寫。還沒寫完一個字，黑暗智者 (Dark Savant) 就衝了過來。他打偏了你們握筆的手，一道又長又顫抖的筆跡，就此揭開新命運的序幕……"
     },
     {
       "key": "VOC_ENDGAME1.NSF:17:0",
@@ -54121,7 +54121,7 @@
       "q": 2,
       "s": 0,
       "en": "Target: BLACK SHIP\n Location: DESTROYED\n Status: DESTROYED\n Probability of Hit: NA\n Probability of DAMAGE: NA\n",
-      "zh": "目標：黑色飛船 (BLACK SHIP)\n 位置：已摧毀\n 狀態：已摧毀\n 命中機率：無\n 損傷機率：無\n"
+      "zh": "目標：黑船 (BLACK SHIP)\n 位置：已摧毀\n 狀態：已摧毀\n 命中機率：無\n 損傷機率：無\n"
     },
     {
       "key": "VOC_EWAXXCANNON2.NSF:3:0",
@@ -54129,7 +54129,7 @@
       "q": 3,
       "s": 0,
       "en": "Target:  BLACK SHIP\n Location: UNKNOWN\n Status: TRACKING JAMMED AT SOURCE\n Probability of Hit: 0%\n Probability of Damage: 0%\n",
-      "zh": "目標：黑色飛船 (BLACK SHIP)\n 位置：未知\n 狀態：追蹤訊號遭源頭干擾\n 命中機率：0%\n 損傷機率：0%\n"
+      "zh": "目標：黑船 (BLACK SHIP)\n 位置：未知\n 狀態：追蹤訊號遭源頭干擾\n 命中機率：0%\n 損傷機率：0%\n"
     },
     {
       "key": "VOC_EWAXXCANNON2.NSF:4:0",
@@ -54169,7 +54169,7 @@
       "q": 7,
       "s": 0,
       "en": "TARGET - BLACK SHIP - DESTROYED. VERIFIED.",
-      "zh": "目標——黑色飛船 (BLACK SHIP)——已摧毀。確認無誤。"
+      "zh": "目標——黑船 (BLACK SHIP)——已摧毀。確認無誤。"
     },
     {
       "key": "VOC_EWAXXLANDING.NSF:0:0",
@@ -54897,7 +54897,7 @@
       "q": 5,
       "s": 0,
       "en": "When the work of creation was finished, the Lords hid the items using the Cosmic Forge. And so their secrets remained hidden... for a time.",
-      "zh": "創世完成之後，領主用星界熔爐 (Cosmic Forge) 藏起了三件神器。它們的秘密因此得以保全……一段時間。"
+      "zh": "創世完成之後，領主用星界神筆 (Cosmic Forge) 藏起了三件神器。它們的秘密因此得以保全……一段時間。"
     },
     {
       "key": "VOC_PHOONZANG_INTRO.NSF:6:0",
@@ -54913,7 +54913,7 @@
       "q": 7,
       "s": 0,
       "en": "The Cosmic Forge was stolen. The magic concealing the three items failed.",
-      "zh": "星界熔爐 (Cosmic Forge) 被偷，隱藏三件神器的魔法也失效了。"
+      "zh": "星界神筆 (Cosmic Forge) 被偷，隱藏三件神器的魔法也失效了。"
     },
     {
       "key": "VOC_PHOONZANG_INTRO.NSF:8:0",
@@ -54953,7 +54953,7 @@
       "q": 11,
       "s": 0,
       "en": "The Destinae Dominus collected dust in a remote monastery on Dominus for uncounted years, its true powers concealed with magic writ by the Forge.",
-      "zh": "數不清的歲月裡，命運主宰 (Destinae Dominus) 一直在多明納斯 (Dominus) 一座偏遠的修道院裡蒙塵。其真正的力量，始終被星界熔爐 (Cosmic Forge) 寫下的魔法隱藏著。"
+      "zh": "數不清的歲月裡，命運主宰 (Destinae Dominus) 一直在多明納斯 (Dominus) 一座偏遠的修道院裡蒙塵。其真正的力量，始終被星界神筆 (Cosmic Forge) 寫下的魔法隱藏著。"
     },
     {
       "key": "VOC_PHOONZANG_INTRO.NSF:12:0",
@@ -55057,7 +55057,7 @@
       "q": 30,
       "s": 0,
       "en": "Yet, as you begin your descent, your craft comes under the baleful watch of the Dark Savant and his Black Ship.",
-      "zh": "然而，你們一開始下降，就被黑暗智者 (Dark Savant) 和他的黑色飛船 (Black Ship) 盯上了。"
+      "zh": "然而，你們一開始下降，就被黑暗智者 (Dark Savant) 和他的黑船 (Black Ship) 盯上了。"
     },
     {
       "key": "VOC_PHOONZANG_INTRO.NSF:32:0",
