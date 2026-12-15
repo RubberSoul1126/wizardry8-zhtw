@@ -131,7 +131,7 @@ CURATED: dict[str, str] = {
     "Trynnie": "特林尼族",
     "Trynton": "特林頓",
     "Umpani": "安帕尼族",
-    "Vampire Chain": "吸血鬼鏈甲",
+    "Vampire Chain": "吸血鬼鎖鏈",
     "Vi Domina": "薇‧多米娜",
     "Yamir": "亞米爾",
     "Z'Ant": "贊特",

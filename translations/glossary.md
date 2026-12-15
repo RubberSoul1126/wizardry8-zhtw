@@ -85,7 +85,7 @@
 | Sgt. Glumph | 格朗夫中士 (Glumph) | 貝金灘受困士兵 |
 | Pvt. Sparkle | 史帕克二等兵 (Sparkle) | 安帕尼營地士兵 |
 | Screg / Fuzzfas / Urq / Crock | 斯克雷格／法茲法斯／烏爾克／克洛克 | 重要商店／任務 NPC |
-| Vampire Chain | 吸血鬼鏈甲 (Vampire Chain) | 鐵匠費羅打造的鎖甲防具 |
+| Vampire Chain | 吸血鬼鎖鏈 (Vampire Chain) | 鐵匠費羅打造的長距武器（鞭類） |
 
 ---
 
