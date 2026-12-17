@@ -1050,7 +1050,7 @@
       "id": 174,
       "max_len": 29,
       "en": "Tosei-Do (U)",
-      "zh": "當世胴(上)"
+      "zh": "當世胴（上）"
     },
     {
       "id": 175,
@@ -1212,7 +1212,7 @@
       "id": 201,
       "max_len": 29,
       "en": "Tosei-Do (L)",
-      "zh": "當世胴(下)"
+      "zh": "當世胴（下）"
     },
     {
       "id": 202,
@@ -1746,7 +1746,7 @@
       "id": 290,
       "max_len": 29,
       "en": "Helazoid Pendant",
-      "zh": "海拉佐伊吊墜"
+      "zh": "海拉佐德吊墜"
     },
     {
       "id": 291,
@@ -2004,7 +2004,7 @@
       "id": 333,
       "max_len": 29,
       "en": "Helazoid Banner",
-      "zh": "海拉佐伊戰旗"
+      "zh": "海拉佐德戰旗"
     },
     {
       "id": 334,
@@ -2346,13 +2346,13 @@
       "id": 390,
       "max_len": 29,
       "en": "Scroll of Freeze Flesh",
-      "zh": "凍結血肉卷軸"
+      "zh": "冰凍身軀卷軸"
     },
     {
       "id": 391,
       "max_len": 29,
       "en": "Scroll of Whipping Rocks",
-      "zh": "飛石鞭擊卷軸"
+      "zh": "飛石風暴卷軸"
     },
     {
       "id": 392,
@@ -2364,7 +2364,7 @@
       "id": 393,
       "max_len": 29,
       "en": "Scroll of Armorplate",
-      "zh": "護甲術卷軸"
+      "zh": "魔法護甲卷軸"
     },
     {
       "id": 394,
@@ -2430,7 +2430,7 @@
       "id": 404,
       "max_len": 29,
       "en": "Scroll of Crush",
-      "zh": "碾碎術卷軸"
+      "zh": "巨石壓碎卷軸"
     },
     {
       "id": 405,
@@ -2454,13 +2454,13 @@
       "id": 408,
       "max_len": 29,
       "en": "Scroll of Heal All",
-      "zh": "群體治療卷軸"
+      "zh": "全體治療卷軸"
     },
     {
       "id": 409,
       "max_len": 29,
       "en": "Scroll of Ego Whip",
-      "zh": "自我鞭笞卷軸"
+      "zh": "心靈長鞭卷軸"
     },
     {
       "id": 410,
@@ -2916,7 +2916,7 @@
       "id": 486,
       "max_len": 29,
       "en": "Glumph's Identity Tag",
-      "zh": "葛蘭夫軍籍牌"
+      "zh": "格朗夫軍籍牌"
     },
     {
       "id": 487,
@@ -3216,7 +3216,7 @@
       "id": 536,
       "max_len": 29,
       "en": "Book of Ego Whip",
-      "zh": "自我鞭笞法書 (Ego Whip)"
+      "zh": "心靈長鞭法書 (Ego Whip)"
     },
     {
       "id": 537,
@@ -3408,7 +3408,7 @@
       "id": 568,
       "max_len": 29,
       "en": "Hook and Line",
-      "zh": "釣鉤與釣線"
+      "zh": "攀爬鉤索"
     },
     {
       "id": 569,
@@ -3492,7 +3492,7 @@
       "id": 582,
       "max_len": 29,
       "en": "Antone's Keycard",
-      "zh": "安東的鑰匙卡"
+      "zh": "安東尼的鑰匙卡"
     },
     {
       "id": 583,
@@ -3948,7 +3948,7 @@
       "id": 658,
       "max_len": 29,
       "en": "Head of Raven Rapax",
-      "zh": "渡鴉拉帕克斯首級"
+      "zh": "雷文的首級"
     },
     {
       "id": 659,
