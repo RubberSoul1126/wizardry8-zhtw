@@ -505,27 +505,27 @@
     {
       "id": 368,
       "en": "For those who study from Divine spellbook, this tome communicates all knowledge required to cast the Rest All spell and adds spell points to the Water realm.  Using Rest All, the caster gives a boost of rejuvenating energy which restores a portion of stamina to all members of the party.",
-      "zh": "對於研習神術法書的施法者而言，這本典籍傳授施放「全體耐力回復 (Rest All)」法術所需的全部知識，並增加水系領域的法力點數。使用「全體耐力回復 (Rest All)」時，施法者會釋放一股提振精力的能量，為全體隊員回復部分耐力。"
+      "zh": "對於研習神術法術書的施法者而言，這本典籍傳授施放「全體耐力回復 (Rest All)」法術所需的全部知識，並增加水系領域的法術點數。使用「全體耐力回復 (Rest All)」時，施法者會釋放一股提振精力的能量，為全體隊員回復部分耐力。"
     },
     {
       "id": 369,
       "en": "For those who study from the Wizardry spellbook, this tome communicates all knowledge required to cast the Missile Shield spell and adds points to the Air realm.  Using Missile Shield, the caster erects a magical shield around the party which may deflect non-magical missiles fired at a single character.  It offers no protection against breath attacks directed at the entire party.",
-      "zh": "對於研習奧術法書的施法者而言，這本典籍傳授施放「投射物護盾 (Missile Shield)」法術所需的全部知識，並增加風系領域的法力點數。使用「投射物護盾 (Missile Shield)」時，施法者會在隊伍周圍架起魔法護盾，有機會偏折射向單一角色的非魔法遠程投射物，但對針對全隊的吐息攻擊不具防護效果。"
+      "zh": "對於研習奧術法術書的施法者而言，這本典籍傳授施放「飛彈護盾 (Missile Shield)」法術所需的全部知識，並增加風系領域的法術點數。使用「飛彈護盾 (Missile Shield)」時，施法者會在隊伍周圍架起魔法護盾，有機會偏折射向單一角色的非魔法遠程投射物，但對針對全隊的吐息攻擊不具防護效果。"
     },
     {
       "id": 370,
       "en": "For those who study from the Alchemy or Wizardry spellbooks, this tome communicates all knowledge required to cast the Knock Knock spell and adds points to the Earth realm.  Using Knock Knock, the caster magically tries to hold a lock's tumblers in the open position.  Number of tumblers affected is relative to the power level. A caster can only sustain one casting of the spell at a time.  When cast on a trapped chest, it tries to open the chest and circumvent the trap.",
-      "zh": "對於研習鍊金術或奧術法書的施法者而言，這本典籍傳授施放「開鎖術 (Knock Knock)」法術所需的全部知識，並增加土系領域的法力點數。使用「開鎖術 (Knock Knock)」時，施法者會以魔法嘗試將鎖芯彈子固定在開啟位置，受影響的彈子數量取決於威力等級。施法者一次僅能維持一個此法術的效果。對設有陷阱的寶箱施放時，會嘗試開啟寶箱並避開陷阱。"
+      "zh": "對於研習鍊金術或奧術法術書的施法者而言，這本典籍傳授施放「開鎖術 (Knock Knock)」法術所需的全部知識，並增加土系領域的法術點數。使用「開鎖術 (Knock Knock)」時，施法者會以魔法嘗試將鎖芯彈子固定在開啟位置，受影響的彈子數量取決於威力等級。施法者一次僅能維持一個此法術的效果。對設有陷阱的寶箱施放時，會嘗試開啟寶箱並避開陷阱。"
     },
     {
       "id": 371,
       "en": "For those who study from the Psionic or Wizardry spellbooks, this tome communicates all knowledge required to cast the Detect Secrets spell and adds points to the Mental realm.  Using Detect Secrets, the caster heightens the perceptions of all party members, allowing them to easily spot hidden items or things out of the ordinary.  ",
-      "zh": "對於研習靈能或奧術法書的施法者而言，這本典籍傳授施放「偵測秘密 (Detect Secrets)」法術所需的全部知識，並增加心靈領域的法力點數。使用「偵測秘密 (Detect Secrets)」時，施法者會敏銳化全體隊員的感知，使他們能輕易發現隱藏物品或異於尋常的事物。"
+      "zh": "對於研習靈能或奧術法術書的施法者而言，這本典籍傳授施放「偵測隱密 (Detect Secrets)」法術所需的全部知識，並增加心靈領域的法術點數。使用「偵測隱密 (Detect Secrets)」時，施法者會敏銳化全體隊員的感知，使他們能輕易發現隱藏物品或異於尋常的事物。"
     },
     {
       "id": 372,
       "en": "For those who study from the Psionic spellbook, this tome communicates all knowledge required to cast the Haste spell and adds points to the Fire realm.  Using Haste, the caster gives all party members extra energy to speed their movements and can counteract the effects of being Slowed. ",
-      "zh": "對於研習靈能法書的施法者而言，這本典籍傳授施放「加速術 (Haste)」法術所需的全部知識，並增加火系領域的法力點數。使用「加速術 (Haste)」時，施法者會賦予全體隊員額外能量以加快行動速度，並能抵銷緩速效果。"
+      "zh": "對於研習靈能法術書的施法者而言，這本典籍傳授施放「加速 (Haste)」法術所需的全部知識，並增加火系領域的法術點數。使用「加速 (Haste)」時，施法者會賦予全體隊員額外能量以加快行動速度，並能抵銷緩速效果。"
     },
     {
       "id": 373,
@@ -535,12 +535,12 @@
     {
       "id": 374,
       "en": "For those who study from Divine spellbook, this tome communicates all knowledge required to cast the Bless spell and adds spell points to the Divine realm.  Using Bless, the caster magically increases the party's armor class and aids their chances of hitting their targets.",
-      "zh": "對於研習神術法書的施法者而言，這本典籍傳授施放「祝福術 (Bless)」法術所需的全部知識，並增加神聖領域的法力點數。使用「祝福術 (Bless)」時，施法者會以魔法提升全隊的護甲等級，並提高隊員命中目標的機率。"
+      "zh": "對於研習神術法術書的施法者而言，這本典籍傳授施放「祝福術 (Bless)」法術所需的全部知識，並增加神聖領域的法術點數。使用「祝福術 (Bless)」時，施法者會以魔法提升全隊的護甲等級，並提高隊員命中目標的機率。"
     },
     {
       "id": 375,
       "en": "For those who study from Divine or Psionic spellbooks, this tome communicates all knowledge required to cast the Charm spell and adds spell points to the Mental realm.  Using Charm, the caster attempts to magically influence an NPC to be more friendly towards the party.",
-      "zh": "對於研習神術或靈能法書的施法者而言，這本典籍傳授施放「魅惑術 (Charm)」法術所需的全部知識，並增加心靈領域的法力點數。使用「魅惑術 (Charm)」時，施法者會嘗試以魔法影響 NPC，使其對隊伍更為友善。"
+      "zh": "對於研習神術或靈能法術書的施法者而言，這本典籍傳授施放「魅惑術 (Charm)」法術所需的全部知識，並增加心靈領域的法術點數。使用「魅惑術 (Charm)」時，施法者會嘗試以魔法影響 NPC，使其對隊伍更為友善。"
     },
     {
       "id": 376,
@@ -555,12 +555,12 @@
     {
       "id": 378,
       "en": "For those who study from Divine or Wizardry spellbooks, this tome communicates all knowledge required to cast the Remove Curse spell and adds spell points to the Divine realm.  If successful, divine intervention will allow a single character to remove all equipped cursed items.",
-      "zh": "對於研習神術或奧術法書的施法者而言，這本典籍傳授施放「解除詛咒 (Remove Curse)」法術所需的全部知識，並增加神聖領域的法力點數。若施放成功，神聖介入將讓單一角色得以卸下所有已裝備的受詛咒物品。"
+      "zh": "對於研習神術或奧術法術書的施法者而言，這本典籍傳授施放「解除詛咒 (Remove Curse)」法術所需的全部知識，並增加神聖領域的法術點數。若施放成功，神聖介入將讓單一角色得以卸下所有已裝備的受詛咒物品。"
     },
     {
       "id": 379,
       "en": "For those who study from Divine or Wizardry spellbooks, this tome communicates all knowledge required to cast the Banish spell and adds spell points to the Divine realm.  Using Banish, the caster summons divine energy to cause intense damage to all nearby undead, demonic or summoned creatures.",
-      "zh": "對於研習神術或奧術法書的施法者而言，這本典籍傳授施放「驅逐術 (Banish)」法術所需的全部知識，並增加神聖領域的法力點數。使用「驅逐術 (Banish)」時，施法者會召喚神聖能量，對附近所有不死生物、惡魔或召喚生物造成劇烈傷害。"
+      "zh": "對於研習神術或奧術法術書的施法者而言，這本典籍傳授施放「放逐術 (Banish)」法術所需的全部知識，並增加神聖領域的法術點數。使用「放逐術 (Banish)」時，施法者會召喚神聖能量，對附近所有不死生物、惡魔或召喚生物造成劇烈傷害。"
     },
     {
       "id": 380,
@@ -575,7 +575,7 @@
     {
       "id": 382,
       "en": "For those who study from Divine or Psionic spellbooks, this tome communicates all knowledge required to cast the Identify Item spell and adds spell points to the Mental realm.  Using Identify Item, the caster attempts to reveal the true nature of unidentified items.  Power level is automatically calibrated to the complexity of the item.",
-      "zh": "對於研習神術或靈能法書的施法者而言，這本典籍傳授施放「鑑定物品 (Identify Item)」法術所需的全部知識，並增加心靈領域的法力點數。使用「鑑定物品 (Identify Item)」時，施法者會嘗試揭露未鑑定物品的真實性質，威力等級會依物品的複雜程度自動調整。"
+      "zh": "對於研習神術或靈能法術書的施法者而言，這本典籍傳授施放「鑑定物品 (Identify Item)」法術所需的全部知識，並增加心靈領域的法術點數。使用「鑑定物品 (Identify Item)」時，施法者會嘗試揭露未鑑定物品的真實性質，威力等級會依物品的複雜程度自動調整。"
     },
     {
       "id": 383,
@@ -730,7 +730,7 @@
     {
       "id": 426,
       "en": "For those who study from Divine or Psionic spellbooks, this tome communicates all knowledge required to cast the Divine Trap spell and adds spell points to the Mental realm.  Using Divine Trap, the caster provides a boost to the lock and traps skill, increasing the chances of identifying the trap elements and improving the results obtained when disarming the trap.",
-      "zh": "對於研習神術或靈能法書的施法者而言，這本典籍傳授施放「偵測陷阱 (Divine Trap)」法術所需的全部知識，並增加心靈領域的法力點數。使用「偵測陷阱 (Divine Trap)」時，施法者會強化開鎖與陷阱技能，提高辨識陷阱機關的機率，並改善解除陷阱的效果。"
+      "zh": "對於研習神術或靈能法術書的施法者而言，這本典籍傳授施放「探查陷阱 (Divine Trap)」法術所需的全部知識，並增加心靈領域的法術點數。使用「探查陷阱 (Divine Trap)」時，施法者會強化開鎖與陷阱技能，提高辨識陷阱機關的機率，並改善解除陷阱的效果。"
     },
     {
       "id": 427,
@@ -755,62 +755,62 @@
     {
       "id": 437,
       "en": "For those who study from Divine, Wizardry or Alchemy spellbooks, this tome communicates all knowledge required to cast the Light spell and adds spell points to the Fire realm.  Using Light, the caster conjures a small flaming ball, lasting the entire day, to illuminate the area around the party.  The amount of illumination provided is dependent on power level.",
-      "zh": "對於研習神術、奧術或鍊金術法書的施法者而言，這本典籍傳授施放「光亮術 (Light)」法術所需的全部知識，並增加火系領域的法力點數。使用「光亮術 (Light)」時，施法者會召喚出一顆可持續一整天的小火球來照亮隊伍周圍區域，照明範圍取決於威力等級。"
+      "zh": "對於研習神術、奧術或鍊金術法術書的施法者而言，這本典籍傳授施放「照明術 (Light)」法術所需的全部知識，並增加火系領域的法術點數。使用「照明術 (Light)」時，施法者會召喚出一顆可持續一整天的小火球來照亮隊伍周圍區域，照明範圍取決於威力等級。"
     },
     {
       "id": 438,
       "en": "For those who study from Divine, Psionic or Alchemy spellbooks, this tome communicates all knowledge required to cast the Cure Lesser Condition spell and adds spell points to the Water realm.  Using Cure Lesser Condition, the caster attempts to cure one character from any of the minor conditions of fear, sleep, blindness, nausea and irritation.",
-      "zh": "對於研習神術、靈能或鍊金術法書的施法者而言，這本典籍傳授施放「解除輕微異常 (Cure Lesser Condition)」法術所需的全部知識，並增加水系領域的法力點數。使用「解除輕微異常 (Cure Lesser Condition)」時，施法者會嘗試替單一角色解除恐懼、睡眠、失明、噁心與搔癢等任何輕微異常狀態。"
+      "zh": "對於研習神術、靈能或鍊金術法術書的施法者而言，這本典籍傳授施放「解除輕微異常 (Cure Lesser Condition)」法術所需的全部知識，並增加水系領域的法術點數。使用「解除輕微異常 (Cure Lesser Condition)」時，施法者會嘗試替單一角色解除恐懼、睡眠、失明、噁心與搔癢等任何輕微異常狀態。"
     },
     {
       "id": 439,
       "en": "For those who study from Alchemy spellbook, this tome communicates all knowledge required to cast the Acid Splash spell and adds spell points to the Water realm.  Using Acid Splash, the caster invokes a small spray of burning acid to damage one creature.",
-      "zh": "對於研習鍊金術法書的施法者而言，這本典籍傳授施放「酸液噴濺 (Acid Splash)」法術所需的全部知識，並增加水系領域的法力點數。使用「酸液噴濺 (Acid Splash)」時，施法者會喚出一小股灼熱酸液噴灑而出，對單一生物造成傷害。"
+      "zh": "對於研習鍊金術法術書的施法者而言，這本典籍傳授施放「強酸飛濺 (Acid Splash)」法術所需的全部知識，並增加水系領域的法術點數。使用「強酸飛濺 (Acid Splash)」時，施法者會喚出一小股灼熱酸液噴灑而出，對單一生物造成傷害。"
     },
     {
       "id": 440,
       "en": "For those who study from Divine, Psionic or Alchemy spellbooks, this tome communicates all knowledge required to cast the Heal Wounds spell and adds spell points to the Divine realm.  Using Heal Wounds, the caster magically soothes the wounds of a single character.",
-      "zh": "對於研習神術、靈能或鍊金術法書的施法者而言，這本典籍傳授施放「治療傷口 (Heal Wounds)」法術所需的全部知識，並增加神聖領域的法力點數。使用「治療傷口 (Heal Wounds)」時，施法者會以魔法撫平單一角色的傷勢。"
+      "zh": "對於研習神術、靈能或鍊金術法術書的施法者而言，這本典籍傳授施放「治療傷勢 (Heal Wounds)」法術所需的全部知識，並增加神聖領域的法術點數。使用「治療傷勢 (Heal Wounds)」時，施法者會以魔法撫平單一角色的傷勢。"
     },
     {
       "id": 441,
       "en": "For those who study from Alchemy spellbook, this tome communicates all knowledge required to cast the Itching Skin spell and adds spell points to the Earth realm.  Using Itching Skin, the caster conjures an annoying irritant to coat the enemies in standing in the direction in which the spell is cast, lessening their ability to attack and defend. ",
-      "zh": "對於研習鍊金術法書的施法者而言，這本典籍傳授施放「皮膚發癢 (Itching Skin)」法術所需的全部知識，並增加土系領域的法力點數。使用「皮膚發癢 (Itching Skin)」時，施法者會喚出令人惱火的刺激物質，覆蓋施法方向上的敵人，削弱其攻擊與防禦能力。"
+      "zh": "對於研習鍊金術法術書的施法者而言，這本典籍傳授施放「皮膚搔癢 (Itching Skin)」法術所需的全部知識，並增加土系領域的法術點數。使用「皮膚搔癢 (Itching Skin)」時，施法者會喚出令人惱火的刺激物質，覆蓋施法方向上的敵人，削弱其攻擊與防禦能力。"
     },
     {
       "id": 442,
       "en": "For those who study from Psionic, Wizardry or Alchemy spellbooks, this tome communicates all knowledge required to cast the Sleep spell and adds spell points to the Air realm.  Using Sleep, the caster lulls a group of opponents into peaceful slumber, leaving them incapable of attacking or defending.  The slumbering entity is likely to awaken should they take injury while sleeping.",
-      "zh": "對於研習靈能、奧術或鍊金術法書的施法者而言，這本典籍傳授施放「睡眠術 (Sleep)」法術所需的全部知識，並增加風系領域的法力點數。使用「睡眠術 (Sleep)」時，施法者會哄騙一群敵人進入安詳睡眠，使其無法攻擊或防禦。沉睡中的目標若在睡夢中受傷，很可能會因此驚醒。"
+      "zh": "對於研習靈能、奧術或鍊金術法術書的施法者而言，這本典籍傳授施放「睡眠術 (Sleep)」法術所需的全部知識，並增加風系領域的法術點數。使用「睡眠術 (Sleep)」時，施法者會哄騙一群敵人進入安詳睡眠，使其無法攻擊或防禦。沉睡中的目標若在睡夢中受傷，很可能會因此驚醒。"
     },
     {
       "id": 443,
       "en": "For those who study from Divine or Alchemy spellbooks, this tome communicates all knowledge required to cast the Stamina spell and adds spell points to the Water realm.  Using Stamina, the caster summons a rejuvenating boost of energy to restore a portion of stamina to a single target.",
-      "zh": "對於研習神術或鍊金術法書的施法者而言，這本典籍傳授施放「耐力恢復 (Stamina)」法術所需的全部知識，並增加水系領域的法力點數。使用「耐力恢復 (Stamina)」時，施法者會召喚一股提振精力的能量，為單一目標回復部分耐力。"
+      "zh": "對於研習神術或鍊金術法術書的施法者而言，這本典籍傳授施放「耐力回復 (Stamina)」法術所需的全部知識，並增加水系領域的法術點數。使用「耐力回復 (Stamina)」時，施法者會召喚一股提振精力的能量，為單一目標回復部分耐力。"
     },
     {
       "id": 444,
       "en": "For those who study from the Wizardry spellbook, this tome communicates all knowledge required to cast the Energy Blast spell and adds points to the Fire realm.  Using Energy Blast, the caster fires jolting sparks of electrical energy to zap one creature.",
-      "zh": "對於研習奧術法書的施法者而言，這本典籍傳授施放「能量震擊 (Energy Blast)」法術所需的全部知識，並增加火系領域的法力點數。使用「能量震擊 (Energy Blast)」時，施法者會發射令人震顫的電流火花電擊單一生物。"
+      "zh": "對於研習奧術法術書的施法者而言，這本典籍傳授施放「能量衝擊 (Energy Blast)」法術所需的全部知識，並增加火系領域的法術點數。使用「能量衝擊 (Energy Blast)」時，施法者會發射令人震顫的電流火花電擊單一生物。"
     },
     {
       "id": 445,
       "en": "For those who study from the Wizardry spellbook, this tome communicates all knowledge required to cast the Frost spell and adds points to the Water realm.  Using Frost, the caster blows a chilling gust of cold to damage a single creature.",
-      "zh": "對於研習奧術法書的施法者而言，這本典籍傳授施放「寒霜術 (Frost)」法術所需的全部知識，並增加水系領域的法力點數。使用「寒霜術 (Frost)」時，施法者會吹出一陣刺骨寒風，對單一生物造成傷害。"
+      "zh": "對於研習奧術法術書的施法者而言，這本典籍傳授施放「寒霜術 (Frost)」法術所需的全部知識，並增加水系領域的法術點數。使用「寒霜術 (Frost)」時，施法者會吹出一陣刺骨寒風，對單一生物造成傷害。"
     },
     {
       "id": 447,
       "en": "For those who study from the Psionic or Wizardry spellbooks, this tome communicates all knowledge required to cast the Terror spell and adds points to the Mental realm.  Using Terror, the caster meddles with the mental perspective of a group of creatures, causing fear, which reduces their ability to fight, or in extreme cases, may cause complete unconsciousness.  Terrified opponents may cower in fear or flee in terror.",
-      "zh": "對於研習靈能或奧術法書的施法者而言，這本典籍傳授施放「恐懼術 (Terror)」法術所需的全部知識，並增加心靈領域的法力點數。使用「恐懼術 (Terror)」時，施法者會擾亂一群生物的心智認知，引發恐懼並削弱其戰鬥力，在極端情況下甚至可能使其完全昏迷。陷入恐懼的敵人可能會因畏懼而蜷縮不前，或驚慌逃竄。"
+      "zh": "對於研習靈能或奧術法術書的施法者而言，這本典籍傳授施放「恐懼術 (Terror)」法術所需的全部知識，並增加心靈領域的法術點數。使用「恐懼術 (Terror)」時，施法者會擾亂一群生物的心智認知，引發恐懼並削弱其戰鬥力，在極端情況下甚至可能使其完全昏迷。陷入恐懼的敵人可能會因畏懼而蜷縮不前，或驚慌逃竄。"
     },
     {
       "id": 448,
       "en": "For those who study from Divine spellbook, this tome communicates all knowledge required to cast the Make Wounds spell and adds spell points to the Divine realm.  Using Make Wounds, the caster inflicts magical damage to one opponent.",
-      "zh": "對於研習神術法書的施法者而言，這本典籍傳授施放「致傷術 (Make Wounds)」法術所需的全部知識，並增加神聖領域的法力點數。使用「致傷術 (Make Wounds)」時，施法者會對單一敵人造成魔法傷害。"
+      "zh": "對於研習神術法術書的施法者而言，這本典籍傳授施放「創傷術 (Make Wounds)」法術所需的全部知識，並增加神聖領域的法術點數。使用「創傷術 (Make Wounds)」時，施法者會對單一敵人造成魔法傷害。"
     },
     {
       "id": 449,
       "en": "For those who study from Divine or Psionic spellbooks, this tome communicates all knowledge required to cast the Paralyze spell and adds spell points to the Water realm.  Using Paralyze, the caster disables one opponent by solidifying the life fluids.  Duration of the paralysis is determined by power level.",
-      "zh": "對於研習神術或靈能法書的施法者而言，這本典籍傳授施放「麻痺術 (Paralyze)」法術所需的全部知識，並增加水系領域的法力點數。使用「麻痺術 (Paralyze)」時，施法者會藉由凝固生命體液使單一敵人失去行動能力，麻痺的持續時間取決於威力等級。"
+      "zh": "對於研習神術或靈能法術書的施法者而言，這本典籍傳授施放「麻痺術 (Paralyze)」法術所需的全部知識，並增加水系領域的法術點數。使用「麻痺術 (Paralyze)」時，施法者會藉由凝固生命體液使單一敵人失去行動能力，麻痺的持續時間取決於威力等級。"
     },
     {
       "id": 457,
@@ -875,7 +875,7 @@
     {
       "id": 476,
       "en": "For those who study from the Psionic spellbook, this tome communicates all knowledge required to cast the Mind Stab spell and adds points to the Mental realm.  Using Mind Stab, a small jolt of mental energy damages one opponent, possibly causing insanity.",
-      "zh": "對研習靈能法術書的人而言，這本典籍能傳授施展「心靈穿刺 (Mind Stab)」法術所需的全部知識，並增加心靈領域的法術點數。施展「心靈穿刺」時，一道短促的心靈能量衝擊會傷害單一敵人，並可能使其陷入瘋狂。"
+      "zh": "對研習靈能法術書的人而言，這本典籍能傳授施展「心靈刺擊 (Mind Stab)」法術所需的全部知識，並增加心靈領域的法術點數。施展「心靈刺擊」時，一道短促的心靈能量衝擊會傷害單一敵人，並可能使其陷入瘋狂。"
     },
     {
       "id": 477,
@@ -915,7 +915,7 @@
     {
       "id": 484,
       "en": "For those who study from the Psionic or Wizardry spellbooks, this tome communicates all knowledge required to cast the Shrill Sound spell and adds points to the Air realm.  Using Shrill Sound, the caster projects a piercing cone of high frequency sound waves to injure opponents positioned in front of the caster.",
-      "zh": "對研習靈能或奧術法術書的人而言，這本典籍能傳授施展「刺耳尖嘯 (Shrill Sound)」法術所需的全部知識，並增加風系領域的法術點數。施展「刺耳尖嘯」時，施法者會釋放一道刺耳的錐形高頻音波，傷害位於施法者前方的敵人。"
+      "zh": "對研習靈能或奧術法術書的人而言，這本典籍能傳授施展「尖銳音波 (Shrill Sound)」法術所需的全部知識，並增加風系領域的法術點數。施展「尖銳音波」時，施法者會釋放一道刺耳的錐形高頻音波，傷害位於施法者前方的敵人。"
     },
     {
       "id": 486,
@@ -950,7 +950,7 @@
     {
       "id": 514,
       "en": "The note reads: \"I have failed. The tomb is locked, and they caught me before I could find the key. To make matters worse, the damn Higardi only feed me once a day! At this rate I will starve to death in a matter of days. Tell the Templars that the weapons are still a threat to Al-Sedexus.\"",
-      "zh": "紙條上寫著：「我失敗了。墓穴上了鎖，我還沒找到鑰匙就被他們抓住了。更糟的是，這群該死的海加迪人 (Higardi) 一天只給我吃一頓飯！照這樣下去，不出幾天我就會活活餓死。請轉告聖殿騎士 (Templars)，那些武器對艾爾塞德克薩斯 (Al-Sedexus) 依然構成威脅。」"
+      "zh": "紙條上寫著：「我失敗了。墓穴上了鎖，我還沒找到鑰匙就被他們抓住了。更糟的是，這群該死的海加迪人 (Higardi) 一天只給我吃一頓飯！照這樣下去，不出幾天我就會活活餓死。請轉告聖殿騎士 (Templars)，那些武器對阿爾塞德克薩斯 (Al-Sedexus) 依然構成威脅。」"
     },
     {
       "id": 515,
@@ -960,7 +960,7 @@
     {
       "id": 516,
       "en": "For those who study from Wizardry or Alchemy spellbooks, this tome communicates all knowledge required to cast the Sonic Boom spell and adds spell points to the Air realm.  Using Sonic Boom, the caster projects a painfully loud sound of such high decibel level that it may render opponents unconscious or numb with terror.",
-      "zh": "對研習奧術或鍊金術法術書的人而言，這本典籍能傳授施展「音爆術 (Sonic Boom)」法術所需的全部知識，並增加風系領域的法術點數。施展「音爆術」時，施法者會釋放出高分貝的刺耳巨響，可能使敵人陷入昏迷或因恐懼而麻木。"
+      "zh": "對研習奧術或鍊金術法術書的人而言，這本典籍能傳授施展「音爆 (Sonic Boom)」法術所需的全部知識，並增加風系領域的法術點數。施展「音爆」時，施法者會釋放出高分貝的刺耳巨響，可能使敵人陷入昏迷或因恐懼而麻木。"
     },
     {
       "id": 517,
@@ -975,7 +975,7 @@
     {
       "id": 519,
       "en": "For those who study from Psionic or Alchemy spellbooks, this tome communicates all knowledge required to cast the Chameleon spell and adds spell points to the Earth realm.  Using Chameleon, the caster creates a subtle camouflage to make it more difficult to be seen, making it seem as if you appeared out of nowhere when finally noticed by your opponent.  Chameleon has no effect during combat.",
-      "zh": "對研習靈能或鍊金術法術書的人而言，這本典籍能傳授施展「變色龍術 (Chameleon)」法術所需的全部知識，並增加土系領域的法術點數。施展「變色龍術」時，施法者會製造一層隱蔽偽裝，使隊伍更難被察覺，在最終被敵人發現時彷彿憑空出現一般。「變色龍術」在戰鬥中無效。"
+      "zh": "對研習靈能或鍊金術法術書的人而言，這本典籍能傳授施展「變色龍 (Chameleon)」法術所需的全部知識，並增加土系領域的法術點數。施展「變色龍」時，施法者會製造一層隱蔽偽裝，使隊伍更難被察覺，在最終被敵人發現時彷彿憑空出現一般。「變色龍」在戰鬥中無效。"
     },
     {
       "id": 520,
@@ -995,12 +995,12 @@
     {
       "id": 523,
       "en": "For those who study from the Wizardry spellbook, this tome communicates all knowledge required to cast the Freeze Flesh spell and adds points to the Water realm.  Using Freeze Flesh, the caster attempts to solidly freeze a group of monsters, causing paralysis.",
-      "zh": "對研習奧術法術書的人而言，這本典籍能傳授施展「凍結血肉 (Freeze Flesh)」法術所需的全部知識，並增加水系領域的法術點數。施展「凍結血肉」時，施法者會試圖將一群怪物徹底冰封，使其陷入麻痺狀態。"
+      "zh": "對研習奧術法術書的人而言，這本典籍能傳授施展「冰凍身軀 (Freeze Flesh)」法術所需的全部知識，並增加水系領域的法術點數。施展「冰凍身軀」時，施法者會試圖將一群怪物徹底冰封，使其陷入麻痺狀態。"
     },
     {
       "id": 524,
       "en": "For those who study from the Psionic spellbook, this tome communicates all knowledge required to cast the Hypnotic Lure spell and adds points to the Fire realm.  Using Hypnotic Lure, the caster conjures a strobing light to create an enticing lure which draws opponents mindlessly towards it. ",
-      "zh": "對研習靈能法術書的人而言，這本典籍能傳授施展「催眠誘光 (Hypnotic Lure)」法術所需的全部知識，並增加火系領域的法術點數。施展「催眠誘光」時，施法者會喚出一道閃爍光芒製造誘人的陷阱，使敵人失去理智般朝光芒走去。"
+      "zh": "對研習靈能法術書的人而言，這本典籍能傳授施展「催眠誘餌 (Hypnotic Lure)」法術所需的全部知識，並增加火系領域的法術點數。施展「催眠誘餌」時，施法者會喚出一道閃爍光芒製造誘人的陷阱，使敵人失去理智般朝光芒走去。"
     },
     {
       "id": 525,
@@ -1035,12 +1035,12 @@
     {
       "id": 531,
       "en": "For those who study from Wizardry or Alchemy spellbooks, this tome communicates all knowledge required to cast the Whipping Rocks spell and adds spell points to the Earth realm.  Using Whipping Rocks, a vortex of stones emanates from the caster in a cone shaped barrage of pellets, doing damage to multiple targets.",
-      "zh": "對研習奧術或鍊金術法術書的人而言，這本典籍能傳授施展「狂石風暴 (Whipping Rocks)」法術所需的全部知識，並增加土系領域的法術點數。施展「狂石風暴」時，一股碎石漩渦會從施法者身前以錐形彈雨之勢呼嘯而出，對多個目標造成傷害。"
+      "zh": "對研習奧術或鍊金術法術書的人而言，這本典籍能傳授施展「飛石風暴 (Whipping Rocks)」法術所需的全部知識，並增加土系領域的法術點數。施展「飛石風暴」時，一股碎石漩渦會從施法者身前以錐形彈雨之勢呼嘯而出，對多個目標造成傷害。"
     },
     {
       "id": 532,
       "en": "For those who study from Alchemy spellbook, this tome communicates all knowledge required to cast the Acid Bomb spell and adds spell points to the Water realm.  Using Acid Bomb, the caster conjures an acidic cloud to drift over enemies within the target area causing persistent damage over time.",
-      "zh": "對研習鍊金術法術書的人而言，這本典籍能傳授施展「酸液炸彈 (Acid Bomb)」法術所需的全部知識，並增加水系領域的法術點數。施展「酸液炸彈」時，施法者會喚出一團酸性毒雲飄散在目標區域的敵人上空，隨著時間造成持續傷害。"
+      "zh": "對研習鍊金術法術書的人而言，這本典籍能傳授施展「強酸炸彈 (Acid Bomb)」法術所需的全部知識，並增加水系領域的法術點數。施展「強酸炸彈」時，施法者會喚出一團酸性毒雲飄散在目標區域的敵人上空，隨著時間造成持續傷害。"
     },
     {
       "id": 533,
@@ -1095,12 +1095,12 @@
     {
       "id": 543,
       "en": "For those who study from Divine spellbook, this tome communicates all knowledge required to cast the Superman spell and adds spell points to the Water realm.  Using Superman, the caster empowers a single target with a heroic burst of energy, increasing the chance to hit and damage an opponent, and enhancing the speed and armor class. ",
-      "zh": "對研習神術法術書的人而言，這本典籍能傳授施展「超人術 (Superman)」法術所需的全部知識，並增加水系領域的法術點數。施展「超人術」時，施法者會為單一目標注入一股英勇的能量爆發，提高命中率與對敵人的傷害，同時強化速度與護甲等級。"
+      "zh": "對研習神術法術書的人而言，這本典籍能傳授施展「超人之力 (Superman)」法術所需的全部知識，並增加水系領域的法術點數。施展「超人之力」時，施法者會為單一目標注入一股英勇的能量爆發，提高命中率與對敵人的傷害，同時強化速度與護甲等級。"
     },
     {
       "id": 544,
       "en": "For those who study from Alchemy spellbook, this tome communicates all knowledge required to cast the Ring of Fire spell and adds spell points to the Fire realm.  Using Ring of Fire, the caster surrounds the party with a protective ring of fire which singes any opponent trying to get close.",
-      "zh": "對研習鍊金術法術書的人而言，這本典籍能傳授施展「烈焰之環 (Ring of Fire)」法術所需的全部知識，並增加火系領域的法術點數。施展「烈焰之環」時，施法者會在隊伍周圍築起一道具保護作用的火焰環，灼傷任何試圖靠近的敵人。"
+      "zh": "對研習鍊金術法術書的人而言，這本典籍能傳授施展「火焰之環 (Ring of Fire)」法術所需的全部知識，並增加火系領域的法術點數。施展「火焰之環」時，施法者會在隊伍周圍築起一道具保護作用的火焰環，灼傷任何試圖靠近的敵人。"
     },
     {
       "id": 545,
@@ -1115,7 +1115,7 @@
     {
       "id": 547,
       "en": "For those who study from the Alchemy spellbook, this tome communicates all knowledge required to cast the Body of Stone spell and adds points to the Earth realm.  Using Body of Stone, the caster creates a rock-hard shell to significantly improve the armor class of the protected target and absorb some of the damage from the attacks that do get through.",
-      "zh": "對研習鍊金術法術書的人而言，這本典籍能傳授施展「石化之軀 (Body of Stone)」法術所需的全部知識，並增加土系領域的法術點數。施展「石化之軀」時，施法者會造出一層堅如磐石的外殼，大幅提升受保護目標的護甲等級，並吸收部分穿透防禦的攻擊傷害。"
+      "zh": "對研習鍊金術法術書的人而言，這本典籍能傳授施展「磐石之軀 (Body of Stone)」法術所需的全部知識，並增加土系領域的法術點數。施展「磐石之軀」時，施法者會造出一層堅如磐石的外殼，大幅提升受保護目標的護甲等級，並吸收部分穿透防禦的攻擊傷害。"
     },
     {
       "id": 548,
@@ -1125,7 +1125,7 @@
     {
       "id": 549,
       "en": "For those who study from the Wizardry spellbook, this tome communicates all knowledge required to cast the Freeze All spell and adds points to the Water realm.  Using Freeze All, the caster tries to flash freeze all nearby opponents into a state of paralysis.",
-      "zh": "對研習奧術法術書的人而言，這本典籍能傳授施展「全體凍結 (Freeze All)」法術所需的全部知識，並增加水系領域的法術點數。施展「全體凍結」時，施法者會試圖將附近所有敵人瞬間冰封，使其陷入麻痺狀態。"
+      "zh": "對研習奧術法術書的人而言，這本典籍能傳授施展「全體冰凍 (Freeze All)」法術所需的全部知識，並增加水系領域的法術點數。施展「全體冰凍」時，施法者會試圖將附近所有敵人瞬間冰封，使其陷入麻痺狀態。"
     },
     {
       "id": 550,
@@ -1145,7 +1145,7 @@
     {
       "id": 553,
       "en": "For those who study from the Psionic spellbook, this tome communicates all knowledge required to cast the Psionic Blast spell and adds points to the Mental realm.  Using Psionic Blast, a blast of mental energy sears the brains of a group of opponents causing damage and possibly leaving them insane.",
-      "zh": "對研習靈能法術書的人而言，這本典籍能傳授施展「靈能衝擊 (Psionic Blast)」法術所需的全部知識，並增加心靈領域的法術點數。施展「靈能衝擊」時，一道心靈能量衝擊會灼傷一群敵人的大腦，造成傷害並可能使其陷入瘋狂。"
+      "zh": "對研習靈能法術書的人而言，這本典籍能傳授施展「靈能爆破 (Psionic Blast)」法術所需的全部知識，並增加心靈領域的法術點數。施展「靈能爆破」時，一道心靈能量衝擊會灼傷一群敵人的大腦，造成傷害並可能使其陷入瘋狂。"
     },
     {
       "id": 554,
@@ -1235,7 +1235,7 @@
     {
       "id": 587,
       "en": "Although the bullroarer is nothing more than a piece of wood on a string, the bellowing tones it produces are enough to move air itself.  A swirling tornado is created to cut a path of destruction through creatures in the targeted area.",
-      "zh": "雖然牛吼器 (Bullroarer) 不過是繫在繩子上的一片木板，但它發出的低沉咆哮聲足以撼動空氣本身，捲起一道龍捲風，在目標區域的生物間殺出一道毀滅之路。"
+      "zh": "雖然呼嘯響木 (Bullroarer) 不過是繫在繩子上的一片木板，但它發出的低沉咆哮聲足以撼動空氣本身，捲起一道龍捲風，在目標區域的生物間殺出一道毀滅之路。"
     },
     {
       "id": 590,
@@ -1545,12 +1545,12 @@
     {
       "id": 743,
       "en": "While most brews only give the drinker the illusion that he's twice the man he used to be, the remarkable thing about Doubleman Draught is that it actually works. Quaffing a Draught gives the drinker enhanced abilities for a short time.",
-      "zh": "大多數酒類只會讓飲者產生自己變強一倍的錯覺，但雙倍猛男特飲 (Doubleman Draught) 了不起的地方在於它真的有效。一飲而盡後，飲者的各項能力將在短時間內獲得強化。"
+      "zh": "大多數酒類只會讓飲者產生自己變強一倍的錯覺，但雙倍豪傑藥劑 (Doubleman Draught) 了不起的地方在於它真的有效。一飲而盡後，飲者的各項能力將在短時間內獲得強化。"
     },
     {
       "id": 744,
       "en": "It's perfectly normal for the world to look blurred and fuzzy after a few drinks. After drinking the Tincture of Shadows, however, your own vision remains perfectly clear. What changes is the way others see you: all they see is a fuzzy, wavering blob.  This makes the Tincture the favorite drink of thieves, assassins, and others who do not wish to be seen.",
-      "zh": "喝上幾杯後覺得整個世界模糊晃動再正常不過了，但飲下暗影藥酒 (Tincture of Shadows) 後，你自己的視線依然清晰無比；改變的是別人看你的方式——在他們眼中，你只是一團模糊晃動的黑影。這使得這款藥酒成為盜賊、刺客與其他不願曝光之人的最愛。"
+      "zh": "喝上幾杯後覺得整個世界模糊晃動再正常不過了，但飲下暗影酊劑 (Tincture of Shadows) 後，你自己的視線依然清晰無比；改變的是別人看你的方式——在他們眼中，你只是一團模糊晃動的黑影。這使得這款酊劑成為盜賊、刺客與其他不願曝光之人的最愛。"
     },
     {
       "id": 745,
@@ -1595,7 +1595,7 @@
     {
       "id": 758,
       "en": "All Rapax are required to be familiar with the sword, and mages are no exception. Special blades are forged for spellcasters, blades that tap directly into the wielder's soul. For this reason, no Rapax mage will ever surrender his Mageblade.",
-      "zh": "所有拉帕克斯族 (Rapax) 都必須熟習劍術，法師也不例外。為施法者特別鍛造的利刃會直接連結持有者的靈魂。正因如此，沒有任何拉帕克斯法師會交出自己的法師之刃 (Mageblade)。"
+      "zh": "所有拉帕克斯族 (Rapax) 都必須熟習劍術，法師也不例外。為施法者特別鍛造的利刃會直接連結持有者的靈魂。正因如此，沒有任何拉帕克斯法師會交出自己的魔劍 (Mageblade)。"
     },
     {
       "id": 759,

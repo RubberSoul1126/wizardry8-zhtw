@@ -906,7 +906,7 @@
     {
       "id": 150,
       "en": "Primary Attributes",
-      "zh": "基礎屬性",
+      "zh": "主要屬性",
       "nulls": 1
     },
     {
@@ -1410,7 +1410,7 @@
     {
       "id": 234,
       "en": "Pick new spells. Spell points will increase with each spell chosen.",
-      "zh": "選擇新法術。每選擇一個法術，法力點數都會隨之提升。",
+      "zh": "選擇新法術。每選擇一個法術，法術點數都會隨之提升。",
       "nulls": 1
     },
     {
@@ -1428,7 +1428,7 @@
     {
       "id": 237,
       "en": "Spell Points",
-      "zh": "法力點數",
+      "zh": "法術點數",
       "nulls": 1
     },
     {
@@ -1548,7 +1548,7 @@
     {
       "id": 257,
       "en": "Right click for info",
-      "zh": "點擊右鍵檢視說明",
+      "zh": "按右鍵檢視資訊",
       "nulls": 1
     },
     {
@@ -6498,7 +6498,7 @@
     {
       "id": 1082,
       "en": "Secondary Weapon",
-      "zh": "副武器",
+      "zh": "副手武器",
       "nulls": 1
     },
     {
@@ -7008,7 +7008,7 @@
     {
       "id": 1167,
       "en": "Flamberge",
-      "zh": "焰形巨劍",
+      "zh": "焰形大劍",
       "nulls": 1
     },
     {
@@ -7464,7 +7464,7 @@
     {
       "id": 1243,
       "en": "Gadget",
-      "zh": "機具",
+      "zh": "裝置",
       "nulls": 1
     },
     {
@@ -8538,7 +8538,7 @@
     {
       "id": 1422,
       "en": "Android",
-      "zh": "仿生人",
+      "zh": "人造人",
       "nulls": 1
     },
     {
@@ -10056,7 +10056,7 @@
     {
       "id": 1675,
       "en": "Determines a characters ability to effectively identify items and to successfully use a large number of magical items. Instruments, Gadgets and thrown items are governed by their own skills.",
-      "zh": "決定角色有效鑑定道具以及成功使用各類魔法道具的能力。樂器、機具與投擲道具則各自受其專屬技能影響。",
+      "zh": "決定角色有效鑑定道具以及成功使用各類魔法道具的能力。樂器、裝置與投擲道具則各自受其專屬技能影響。",
       "nulls": 1
     },
     {
@@ -10080,25 +10080,25 @@
     {
       "id": 1679,
       "en": "The study of Wizardry. Wizardry heavily affects the learning of new Mage spells, and, to a lesser degree than the individual realm skills, Wizardry contributes spell points to every realm. It also affects the chance of success when casting Wizardry spells.",
-      "zh": "對奧術的研習。奧術大幅影響學習新法師法術的能力，且雖不及各獨立領域技能，仍會為每個法術領域提供法力值。它也會影響施放奧術法術時的成功率。",
+      "zh": "對奧術的研習。奧術大幅影響學習新法師法術的能力，並且能為所有法術領域提供法術點數（其加成程度低於各單一領域技能）。此外，它也影響施放法師法術的成功率。",
       "nulls": 1
     },
     {
       "id": 1680,
       "en": "The study of Divinity. Divinity heavily affects the learning of new Priest spells, and, to a lesser degree than the individual realm skills, Divinity contributes spell points to every realm. It also affects the chance of success when casting Divinity spells.",
-      "zh": "對神術的研習。神術大幅影響學習新牧師法術的能力，並且能為所有法術領域提供法術點數（其加成程度低於各單一領域技能）。此外，它也影響施放神術法術的成功率。",
+      "zh": "對神術的研習。神術大幅影響學習新牧師法術的能力，並且能為所有法術領域提供法術點數（其加成程度低於各單一領域技能）。此外，它也影響施放牧師法術的成功率。",
       "nulls": 1
     },
     {
       "id": 1681,
       "en": "The study of Alchemy. Alchemy heavily affects the learning of new Alchemist spells, and, to a lesser degree than the individual realm skills, Alchemy contributes spell points to every realm. It also affects the chance of success when casting Alchemy spells.",
-      "zh": "對鍊金術的研習。鍊金術大幅影響學習新鍊金術士法術的能力，並且能為所有法術領域提供法術點數（其加成程度低於各單一領域技能）。此外，它也影響施放鍊金術法術的成功率。",
+      "zh": "對鍊金術的研習。鍊金術大幅影響學習新鍊金術士法術的能力，並且能為所有法術領域提供法術點數（其加成程度低於各單一領域技能）。此外，它也影響施放鍊金術士法術的成功率。",
       "nulls": 1
     },
     {
       "id": 1682,
       "en": "The study of Psionics. Psionics heavily affects the learning of new Psionic spells, and, to a lesser degree than the individual realm skills, Psionics contributes spell points to every realm. It also affects the chance of success when casting Psionics spells.",
-      "zh": "對靈能的研習。靈能大幅影響學習新靈能師法術的能力，並且能為所有法術領域提供法術點數（其加成程度低於各單一領域技能）。此外，它也影響施放靈能法術的成功率。",
+      "zh": "對靈能的研習。靈能大幅影響學習新靈能師法術的能力，並且能為所有法術領域提供法術點數（其加成程度低於各單一領域技能）。此外，它也影響施放靈能師法術的成功率。",
       "nulls": 1
     },
     {
@@ -11022,7 +11022,7 @@
     {
       "id": 1836,
       "en": "Party Items",
-      "zh": "隊伍道具",
+      "zh": "隊伍物品",
       "nulls": 1
     },
     {
@@ -11094,7 +11094,7 @@
     {
       "id": 1848,
       "en": "Pickpocket",
-      "zh": "扒竊",
+      "zh": "偷竊",
       "nulls": 1
     },
     {
@@ -13500,7 +13500,7 @@
     {
       "id": 2249,
       "en": "SP:",
-      "zh": "法力：",
+      "zh": "法力:",
       "nulls": 1
     },
     {

@@ -3681,7 +3681,7 @@
       "q": 60,
       "s": 0,
       "en": "Uhrinna is the only one I recognize.",
-      "zh": "我只認烏琳娜 (Uhrinna) 這一位神明。"
+      "zh": "我只認烏瑞納 (Uhrinna) 這一位神明。"
     },
     {
       "key": "NPC_BALBRAK.NSF:61:0",
@@ -3721,7 +3721,7 @@
       "q": 67,
       "s": 0,
       "en": "Some say that it's just another name for Uhrinna.",
-      "zh": "有人說那不過是烏琳娜 (Uhrinna) 的另一個名號罷了。"
+      "zh": "有人說那不過是烏瑞納 (Uhrinna) 的另一個名號罷了。"
     },
     {
       "key": "NPC_BALBRAK.NSF:68:0",
@@ -3833,7 +3833,7 @@
       "q": 94,
       "s": 0,
       "en": "You've mistaken me for the Commissary, obviously.",
-      "zh": "你顯然把我錯認成軍需福利社 (Commissary) 了。"
+      "zh": "你顯然把我錯認成軍需處 (Commissary) 了。"
     },
     {
       "key": "NPC_BALBRAK.NSF:95:0",
@@ -4249,7 +4249,7 @@
       "q": 147,
       "s": 2,
       "en": "Oh, and you also have a credit at the Commissary, so you can get yourself stocked up. Train hard, pups. The toughest road lies ahead of you.",
-      "zh": "喔，對了，你們在軍需福利社 (Commissary) 還有一筆額度，可以去好好補給一番。刻苦訓練吧，小毛頭們。最艱險的路還在後頭等著你們。"
+      "zh": "喔，對了，你們在軍需處 (Commissary) 還有一筆額度，可以去好好補給一番。刻苦訓練吧，小毛頭們。最艱險的路還在後頭等著你們。"
     },
     {
       "key": "NPC_BALBRAK.NSF:148:0",
@@ -4441,7 +4441,7 @@
       "q": 169,
       "s": 0,
       "en": "Oh, great Uhrinna, Soldiers! These are Glumph's tags! We've been looking for him and his men. Oh, my... oh my. This is a sad, sad day. The General will want to see you, Pups...",
-      "zh": "喔，偉大的烏琳娜 (Uhrinna) 啊，士兵們！這是格朗夫 (Glumph) 的軍籍牌！我們一直在尋找他和他的部下。喔，天哪……天哪。這真是悲痛的一天。將軍會想見你們的，小毛頭們……"
+      "zh": "喔，偉大的烏瑞納 (Uhrinna) 啊，士兵們！這是格朗夫 (Glumph) 的軍籍牌！我們一直在尋找他和他的部下。喔，天哪……天哪。這真是悲痛的一天。將軍會想見你們的，小毛頭們……"
     },
     {
       "key": "NPC_BALBRAK.NSF:170:0",
@@ -4473,7 +4473,7 @@
       "q": 173,
       "s": 0,
       "en": "Oh, great Uhrinna, Soldiers! You found Glumph. Oh, my... oh my. This is a sad, sad day. I guess you better take him up to the General, pups.",
-      "zh": "喔，偉大的烏琳娜 (Uhrinna) 啊，士兵們！你們找到格朗夫 (Glumph) 了。喔，天哪……天哪。這真是悲痛的一天。我想你們還是帶他上去見將軍吧，小毛頭們。"
+      "zh": "喔，偉大的烏瑞納 (Uhrinna) 啊，士兵們！你們找到格朗夫 (Glumph) 了。喔，天哪……天哪。這真是悲痛的一天。我想你們還是帶他上去見將軍吧，小毛頭們。"
     },
     {
       "key": "NPC_BALBRAK.NSF:174:0",
@@ -4497,7 +4497,7 @@
       "q": 177,
       "s": 0,
       "en": "Of course it is. Now listen to me. I need you to notify IUF Security that we have a problem at the Commissary. Code Red. Immediate action required.",
-      "zh": "當然是真的。現在聽好了，我要你立刻通知安帕尼帝國聯邦 (IUF) 保安部隊，軍需福利社 (Commissary) 出了狀況。紅色警戒，立即採取行動。"
+      "zh": "當然是真的。現在聽好了，我要你立刻通知安帕尼帝國聯邦 (IUF) 保安部隊，軍需處 (Commissary) 出了狀況。紅色警戒，立即採取行動。"
     },
     {
       "key": "NPC_BALBRAK.NSF:178:0",
@@ -8113,7 +8113,7 @@
       "q": 161,
       "s": 0,
       "en": "Anselm must have sent you! You're here for the wheel key, no doubt. You'll find it hidden safely in our Temple Crypt. So, Anselm feels the time has come to open Cierdan's tomb and use his weapons? Then these are dark days indeed.",
-      "zh": "一定是安瑟姆 (Anselm) 派你們來的！你們來找輪形鑰匙 (Wheel Key)，對吧？它妥善藏在神殿地窖 (Temple Crypt) 裡。這麼說，安瑟姆覺得該打開席爾丹 (Cierdan) 的墓，用上他的武器了？看來情勢真的很不妙。"
+      "zh": "一定是安瑟姆 (Anselm) 派你們來的！你們來找轉輪鑰匙 (Wheel Key)，對吧？它妥善藏在神殿地窖 (Temple Crypt) 裡。這麼說，安瑟姆覺得該打開席爾丹 (Cierdan) 的墓，用上他的武器了？看來情勢真的很不妙。"
     },
     {
       "key": "NPC_BRAFFIT.NSF:162:0",
@@ -27713,7 +27713,7 @@
       "q": 87,
       "s": 0,
       "en": "I am the Rapax Queen... at least I was before the King turned on me.",
-      "zh": "我是拉帕克斯王后 (Rapax Queen)……至少在國王翻臉之前是。"
+      "zh": "我是拉帕克斯女王 (Rapax Queen)……至少在國王翻臉之前是。"
     },
     {
       "key": "NPC_QUEEN.NSF:89:0",
@@ -30129,7 +30129,7 @@
       "q": 87,
       "s": 0,
       "en": "RFS-81 Model Savant Trooper.",
-      "zh": "RFS-81，智者士兵機型。"
+      "zh": "RFS-81，智者機械兵機型。"
     },
     {
       "key": "NPC_RFS81B.NSF:89:0",
@@ -30361,7 +30361,7 @@
       "q": 123,
       "s": 0,
       "en": "Class A Savant Troopers. Battle ready.",
-      "zh": "A 級智者士兵 (Savant Troopers)。已就緒，可投入戰鬥。"
+      "zh": "A 級智者機械兵 (Savant Troopers)。已就緒，可投入戰鬥。"
     },
     {
       "key": "NPC_RFS81B.NSF:124:0",
@@ -31617,7 +31617,7 @@
       "q": 148,
       "s": 0,
       "en": "Now be careful with it. There's a firing range here for you to practice on. When you're finished fooling around, head out the door and to your right. Covert Ops. I'll meet you there.",
-      "zh": "現在小心操作。這裡有射擊場，給你們練習。玩夠了就出門右轉，去秘密行動訓練區 (Covert Ops)。我會在那兒等你們。"
+      "zh": "現在小心操作。這裡有射擊場，給你們練習。玩夠了就出門右轉，去機密潛行訓練區 (Covert Ops)。我會在那兒等你們。"
     },
     {
       "key": "NPC_RUBBLE.NSF:149:0",
@@ -41649,7 +41649,7 @@
       "q": 60,
       "s": 0,
       "en": "Lords, God, Deities, Uhrinna. It's all the same thing...",
-      "zh": "領主、神明、諸神、烏里娜 (Uhrinna)。說穿了全都是同一回事……"
+      "zh": "領主、神明、諸神、烏瑞納 (Uhrinna)。說穿了全都是同一回事……"
     },
     {
       "key": "NPC_YAMIR.NSF:61:0",
@@ -41913,7 +41913,7 @@
       "q": 105,
       "s": 0,
       "en": "Yamo... Uhrinna rest his soul...",
-      "zh": "亞莫 (Yamo)……願烏里娜 (Uhrinna) 庇佑他的靈魂安息……"
+      "zh": "亞莫 (Yamo)……願烏瑞納 (Uhrinna) 庇佑他的靈魂安息……"
     },
     {
       "key": "NPC_YAMIR.NSF:106:0",
@@ -47001,7 +47001,7 @@
       "q": 131,
       "s": 0,
       "en": "Guess old Al-Sedexus and I won't be having a second date! Thank goodness!",
-      "zh": "看來我跟阿爾賽德克蘇斯 (Al-Sedexus) 是不會有第二次約會了！謝天謝地！"
+      "zh": "看來我跟阿爾塞德克薩斯 (Al-Sedexus) 是不會有第二次約會了！謝天謝地！"
     },
     {
       "key": "RPC_MYLES.NSF:132:0",
@@ -51681,7 +51681,7 @@
       "q": 80,
       "s": 0,
       "en": "We ssshould be cautiousss. I have seen many Savant Troopers in thisss swamp.",
-      "zh": "我們應該小心。我看見沼澤裡有不少智者士兵 (Savant Troopers)。"
+      "zh": "我們應該小心。我看見沼澤裡有不少智者機械兵 (Savant Troopers)。"
     },
     {
       "key": "RPC_TANTRIS.NSF:81:0",
@@ -55393,7 +55393,7 @@
       "q": 3,
       "s": 0,
       "en": "So it is. And you wish entrance into this, her Temple of the Initiate. Al-Sedexus would welcome you. But first...",
-      "zh": "原來如此。你們想進入她的見習者神殿 (Temple of the Initiate)。阿爾塞德克薩斯 (Al-Sedexus) 會歡迎你們。不過首先……"
+      "zh": "原來如此。你們想進入她的入會者聖殿 (Temple of the Initiate)。阿爾塞德克薩斯 (Al-Sedexus) 會歡迎你們。不過首先……"
     },
     {
       "key": "VOC_SAYDIN.NSF:4:0",

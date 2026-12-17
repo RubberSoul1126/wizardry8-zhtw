@@ -28,7 +28,7 @@ cl /nologo /utf-8 /O2 /MT /EHsc /LD ^
     "%ROOT%\src\wiz8_zh_tw.cpp" ^
     /Fe:"%ROOT%\build\cfagent1.28.dll" ^
     /Fo:"%ROOT%\build\wiz8_zh_tw.obj" ^
-    user32.lib gdi32.lib
+    user32.lib gdi32.lib shell32.lib
 
 if errorlevel 1 exit /b 1
 echo Build succeeded: %ROOT%\build\cfagent1.28.dll

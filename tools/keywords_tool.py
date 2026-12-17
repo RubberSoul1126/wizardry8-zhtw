@@ -121,7 +121,7 @@ CURATED: dict[str, str] = {
     "Templar": "聖殿騎士",
     "Templars": "聖殿騎士",
     "Temple": "神殿",
-    "Temple of the Initiate": "初階者神殿",
+    "Temple of the Initiate": "入會者聖殿",
     "Tower": "高塔",
     "Tramain": "特拉曼",
     "Transfer to Base": "調派至主營地",

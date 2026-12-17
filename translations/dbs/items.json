@@ -330,7 +330,7 @@
       "id": 54,
       "max_len": 29,
       "en": "Flamberge",
-      "zh": "焰形巨劍"
+      "zh": "焰形大劍"
     },
     {
       "id": 55,
@@ -2214,31 +2214,31 @@
       "id": 368,
       "max_len": 29,
       "en": "Book of Resting",
-      "zh": "休憩之書"
+      "zh": "休憩法術書"
     },
     {
       "id": 369,
       "max_len": 29,
       "en": "Book of Barriers",
-      "zh": "屏障之書"
+      "zh": "屏障法術書"
     },
     {
       "id": 370,
       "max_len": 29,
       "en": "Book of Knocks",
-      "zh": "開鎖之書"
+      "zh": "開鎖法術書"
     },
     {
       "id": 371,
       "max_len": 29,
       "en": "Book of Detection",
-      "zh": "偵測之書"
+      "zh": "偵測法術書"
     },
     {
       "id": 372,
       "max_len": 29,
       "en": "Book of Haste",
-      "zh": "加速之書"
+      "zh": "加速法術書"
     },
     {
       "id": 373,
@@ -2250,13 +2250,13 @@
       "id": 374,
       "max_len": 29,
       "en": "Book of Blessings",
-      "zh": "祝福之書"
+      "zh": "祝福法術書"
     },
     {
       "id": 375,
       "max_len": 29,
       "en": "Book of Charming",
-      "zh": "魅惑之書"
+      "zh": "魅惑法術書"
     },
     {
       "id": 376,
@@ -2274,13 +2274,13 @@
       "id": 378,
       "max_len": 29,
       "en": "Book of Removal",
-      "zh": "驅咒之書"
+      "zh": "驅咒法術書"
     },
     {
       "id": 379,
       "max_len": 29,
       "en": "Book of Banishing",
-      "zh": "放逐之書"
+      "zh": "放逐法術書"
     },
     {
       "id": 380,
@@ -2298,7 +2298,7 @@
       "id": 382,
       "max_len": 29,
       "en": "Book of Relics",
-      "zh": "聖物之書"
+      "zh": "聖物法術書"
     },
     {
       "id": 383,
@@ -2340,7 +2340,7 @@
       "id": 389,
       "max_len": 29,
       "en": "Scroll of Knock Knock",
-      "zh": "敲門開鎖卷軸"
+      "zh": "開鎖術卷軸"
     },
     {
       "id": 390,
@@ -2556,7 +2556,7 @@
       "id": 426,
       "max_len": 29,
       "en": "Book of Traps",
-      "zh": "陷阱法書 (Traps)"
+      "zh": "陷阱法術書"
     },
     {
       "id": 427,
@@ -2622,55 +2622,55 @@
       "id": 437,
       "max_len": 29,
       "en": "Book of Light",
-      "zh": "照明法書 (Light)"
+      "zh": "照明法術書"
     },
     {
       "id": 438,
       "max_len": 29,
       "en": "Book of Lesser Cures",
-      "zh": "輕度治癒法書 (Lesser Cures)"
+      "zh": "解除輕微異常法術書"
     },
     {
       "id": 439,
       "max_len": 29,
       "en": "Book of Corrosion",
-      "zh": "腐蝕法書 (Corrosion)"
+      "zh": "腐蝕法術書"
     },
     {
       "id": 440,
       "max_len": 29,
       "en": "Book of Healing",
-      "zh": "治療法書 (Healing)"
+      "zh": "治療法術書"
     },
     {
       "id": 441,
       "max_len": 29,
       "en": "Book of Itching",
-      "zh": "搔癢法書 (Itching)"
+      "zh": "搔癢法術書"
     },
     {
       "id": 442,
       "max_len": 29,
       "en": "Book of Sleep",
-      "zh": "睡眠法書 (Sleep)"
+      "zh": "睡眠法術書"
     },
     {
       "id": 443,
       "max_len": 29,
       "en": "Book of Stamina",
-      "zh": "耐力法書 (Stamina)"
+      "zh": "耐力法術書"
     },
     {
       "id": 444,
       "max_len": 29,
       "en": "Book of Energy",
-      "zh": "能量法書 (Energy)"
+      "zh": "能量法術書"
     },
     {
       "id": 445,
       "max_len": 29,
       "en": "Book of Frost",
-      "zh": "冰霜法書 (Frost)"
+      "zh": "冰霜法術書"
     },
     {
       "id": 446,
@@ -2682,19 +2682,19 @@
       "id": 447,
       "max_len": 29,
       "en": "Book of Terror",
-      "zh": "恐懼法書 (Terror)"
+      "zh": "恐懼法術書"
     },
     {
       "id": 448,
       "max_len": 29,
       "en": "Book of Wounding",
-      "zh": "創傷法書 (Wounding)"
+      "zh": "創傷法術書"
     },
     {
       "id": 449,
       "max_len": 29,
       "en": "Book of Holding",
-      "zh": "定身法書 (Holding)"
+      "zh": "定身法術書"
     },
     {
       "id": 450,
@@ -2850,61 +2850,61 @@
       "id": 475,
       "max_len": 29,
       "en": "Book of Blinding",
-      "zh": "致盲法書 (Blinding)"
+      "zh": "致盲法術書"
     },
     {
       "id": 476,
       "max_len": 29,
       "en": "Book of Mind Stab",
-      "zh": "心靈突刺法書 (Mind Stab)"
+      "zh": "心靈刺擊法術書"
     },
     {
       "id": 477,
       "max_len": 29,
       "en": "Book of Breath",
-      "zh": "吐息法書 (Breath)"
+      "zh": "吐息法術書"
     },
     {
       "id": 478,
       "max_len": 29,
       "en": "Book of Enchantment",
-      "zh": "附魔法書 (Enchantment)"
+      "zh": "附魔法術書"
     },
     {
       "id": 479,
       "max_len": 29,
       "en": "Book of Angels",
-      "zh": "天使法書 (Angels)"
+      "zh": "天使法術書"
     },
     {
       "id": 480,
       "max_len": 29,
       "en": "Book of Holy Water",
-      "zh": "聖水法書 (Holy Water)"
+      "zh": "聖水法術書"
     },
     {
       "id": 481,
       "max_len": 29,
       "en": "Book of Insanity",
-      "zh": "瘋狂法書 (Insanity)"
+      "zh": "瘋狂法術書"
     },
     {
       "id": 482,
       "max_len": 29,
       "en": "Book of Missiles",
-      "zh": "飛彈法書 (Missiles)"
+      "zh": "飛彈法術書"
     },
     {
       "id": 483,
       "max_len": 29,
       "en": "Book of Razors",
-      "zh": "剃刀法書 (Razors)"
+      "zh": "剃刀法術書"
     },
     {
       "id": 484,
       "max_len": 29,
       "en": "Book of Sound",
-      "zh": "音波法書 (Sound)"
+      "zh": "音波法術書"
     },
     {
       "id": 485,
@@ -3090,265 +3090,265 @@
       "id": 515,
       "max_len": 29,
       "en": "Book of Slowness",
-      "zh": "遲緩法書 (Slowness)"
+      "zh": "遲緩法術書"
     },
     {
       "id": 516,
       "max_len": 29,
       "en": "Book of Booms",
-      "zh": "音爆法書 (Booms)"
+      "zh": "音爆法術書"
     },
     {
       "id": 517,
       "max_len": 29,
       "en": "Book of Webs",
-      "zh": "蛛網法書 (Webs)"
+      "zh": "蛛網法術書"
     },
     {
       "id": 518,
       "max_len": 29,
       "en": "Book of Armorplate",
-      "zh": "護甲板法書 (Armorplate)"
+      "zh": "魔法護甲法術書"
     },
     {
       "id": 519,
       "max_len": 29,
       "en": "Book of Chameleons",
-      "zh": "變色龍法書 (Chameleons)"
+      "zh": "變色龍法術書"
     },
     {
       "id": 520,
       "max_len": 29,
       "en": "Book of Paralysis Cures",
-      "zh": "解麻法書 (Paralysis Cures)"
+      "zh": "解除麻痺法術書"
     },
     {
       "id": 521,
       "max_len": 29,
       "en": "Book of Poison Cures",
-      "zh": "解毒法書 (Poison Cures)"
+      "zh": "解毒法術書"
     },
     {
       "id": 522,
       "max_len": 29,
       "en": "Book of Fireballs",
-      "zh": "火球法書 (Fireballs)"
+      "zh": "火球法術書"
     },
     {
       "id": 523,
       "max_len": 29,
       "en": "Book of Freezing",
-      "zh": "冰凍法書 (Freezing)"
+      "zh": "冰凍法術書"
     },
     {
       "id": 524,
       "max_len": 29,
       "en": "Book of Lures",
-      "zh": "誘惑法書 (Lures)"
+      "zh": "誘惑法術書"
     },
     {
       "id": 525,
       "max_len": 29,
       "en": "Book of Screens",
-      "zh": "護盾法書 (Screens)"
+      "zh": "護盾法術書"
     },
     {
       "id": 526,
       "max_len": 29,
       "en": "Book of Mindread",
-      "zh": "讀心法書 (Mindread)"
+      "zh": "讀心法術書"
     },
     {
       "id": 527,
       "max_len": 29,
       "en": "Book of Fumes",
-      "zh": "毒煙法書 (Fumes)"
+      "zh": "瘴氣法術書"
     },
     {
       "id": 528,
       "max_len": 29,
       "en": "Book of Burning Thoughts",
-      "zh": "灼念法書 (Burning Thoughts)"
+      "zh": "灼念法術書"
     },
     {
       "id": 529,
       "max_len": 29,
       "en": "Book of the Dark Hound",
-      "zh": "暗影獵犬法書 (Dark Hound)"
+      "zh": "暗影獵犬法術書"
     },
     {
       "id": 530,
       "max_len": 29,
       "en": "Book of Silence",
-      "zh": "沉默法書 (Silence)"
+      "zh": "沉默法術書"
     },
     {
       "id": 531,
       "max_len": 29,
       "en": "Book of Rocks",
-      "zh": "落石法書 (Rocks)"
+      "zh": "落石法術書"
     },
     {
       "id": 532,
       "max_len": 29,
       "en": "Book of Acid",
-      "zh": "強酸法書 (Acid)"
+      "zh": "強酸法術書"
     },
     {
       "id": 533,
       "max_len": 29,
       "en": "Book of Armormelt",
-      "zh": "融甲法書 (Armormelt)"
+      "zh": "融甲法術書"
     },
     {
       "id": 534,
       "max_len": 29,
       "en": "Book of Crushing",
-      "zh": "粉碎法書 (Crushing)"
+      "zh": "粉碎法術書"
     },
     {
       "id": 535,
       "max_len": 29,
       "en": "Book of Disease Cures",
-      "zh": "祛病法書 (Disease Cures)"
+      "zh": "治療疾病法術書"
     },
     {
       "id": 536,
       "max_len": 29,
       "en": "Book of Ego Whip",
-      "zh": "心靈長鞭法書 (Ego Whip)"
+      "zh": "心靈長鞭法術書"
     },
     {
       "id": 537,
       "max_len": 29,
       "en": "Book of Elements",
-      "zh": "元素法書 (Elements)"
+      "zh": "元素法術書"
     },
     {
       "id": 538,
       "max_len": 29,
       "en": "Book of Retaliation",
-      "zh": "反擊法書 (Retaliation)"
+      "zh": "反擊法術書"
     },
     {
       "id": 539,
       "max_len": 29,
       "en": "Book of Fire",
-      "zh": "烈焰法書 (Fire)"
+      "zh": "烈焰法術書"
     },
     {
       "id": 540,
       "max_len": 29,
       "en": "Book of Ice",
-      "zh": "寒冰法書 (Ice)"
+      "zh": "寒冰法術書"
     },
     {
       "id": 541,
       "max_len": 29,
       "en": "Book of Souls",
-      "zh": "靈魂法書 (Souls)"
+      "zh": "靈魂法術書"
     },
     {
       "id": 542,
       "max_len": 29,
       "en": "Book of Summoning",
-      "zh": "召喚法書 (Summoning)"
+      "zh": "召喚法術書"
     },
     {
       "id": 543,
       "max_len": 29,
       "en": "Book of Superman",
-      "zh": "超人法書 (Superman)"
+      "zh": "超人法術書"
     },
     {
       "id": 544,
       "max_len": 29,
       "en": "Book of Fiery Rings",
-      "zh": "火環法書 (Fiery Rings)"
+      "zh": "火環法術書"
     },
     {
       "id": 545,
       "max_len": 29,
       "en": "Book of Whirlwinds",
-      "zh": "旋風法書 (Whirlwinds)"
+      "zh": "旋風法術書"
     },
     {
       "id": 546,
       "max_len": 29,
       "en": "Book of Insight",
-      "zh": "洞察法書 (Insight)"
+      "zh": "洞察法術書"
     },
     {
       "id": 547,
       "max_len": 29,
       "en": "Book of Statues",
-      "zh": "石化法書 (Statues)"
+      "zh": "石化法術書"
     },
     {
       "id": 548,
       "max_len": 29,
       "en": "Book of Dessication",
-      "zh": "乾涸法書 (Dessication)"
+      "zh": "乾涸法術書"
     },
     {
       "id": 549,
       "max_len": 29,
       "en": "Book of Freeze All",
-      "zh": "全體冰凍法書 (Freeze All)"
+      "zh": "全體冰凍法術書"
     },
     {
       "id": 550,
       "max_len": 29,
       "en": "Book of Heal All",
-      "zh": "全體治療法書 (Heal All)"
+      "zh": "全體治療法術書"
     },
     {
       "id": 551,
       "max_len": 29,
       "en": "Book of Hexes",
-      "zh": "厄咒法書 (Hexes)"
+      "zh": "厄咒法術書"
     },
     {
       "id": 552,
       "max_len": 29,
       "en": "Book of Death",
-      "zh": "死亡法書 (Death)"
+      "zh": "死亡法術書"
     },
     {
       "id": 553,
       "max_len": 29,
       "en": "Book of Psionic Blast",
-      "zh": "靈能震爆法書 (Psionic Blast)"
+      "zh": "靈能爆破法術書"
     },
     {
       "id": 554,
       "max_len": 29,
       "en": "Book of Purification",
-      "zh": "淨化法書 (Purification)"
+      "zh": "淨化法術書"
     },
     {
       "id": 555,
       "max_len": 29,
       "en": "Book of Return",
-      "zh": "回歸法書 (Return)"
+      "zh": "回歸法術書"
     },
     {
       "id": 556,
       "max_len": 29,
       "en": "Book of Sanity",
-      "zh": "神智法書 (Sanity)"
+      "zh": "神智法術書"
     },
     {
       "id": 557,
       "max_len": 29,
       "en": "Book of Portals",
-      "zh": "傳送門法書 (Portals)"
+      "zh": "傳送門法術書"
     },
     {
       "id": 558,
       "max_len": 29,
       "en": "Book of Toxic Cloud",
-      "zh": "劇毒雲霧法書 (Toxic Cloud)"
+      "zh": "劇毒雲霧法術書"
     },
     {
       "id": 559,

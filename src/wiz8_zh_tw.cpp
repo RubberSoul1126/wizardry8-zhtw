@@ -6,6 +6,7 @@
 
 #define WIN32_LEAN_AND_MEAN
 #include <windows.h>
+#include <shellapi.h>
 #include <intrin.h>
 #include <cstdint>
 #include <cstdarg>
@@ -183,6 +184,25 @@ static constexpr uintptr_t ADDR_ghWindow                     = 0x00659AD4;
 static constexpr uintptr_t ADDR_g_fullscreen                 = 0x00604039;
 static constexpr uintptr_t ADDR_gfApplicationActive          = 0x006F0A50;
 static constexpr uintptr_t ADDR_fResizing                    = 0x006511BE;
+
+// Main Menu screen hooks & globals in Wiz8_v128.exe (build 6735)
+static constexpr uintptr_t ADDR_MainMenuEnter_CallUpdCur     = 0x005BCA32; // CALL 0x0055F0D0
+static constexpr uintptr_t ADDR_MainMenuFrame_CallRender     = 0x005BCFF1; // CALL 0x00422AA0
+static constexpr uintptr_t ADDR_MainMenuLeave_CallResetReg   = 0x005BD095; // CALL 0x004F1320
+static constexpr uintptr_t ADDR_UpdateHeldItemCursor         = 0x0055F0D0;
+static constexpr uintptr_t ADDR_RenderFrame                  = 0x00422AA0;
+static constexpr uintptr_t ADDR_ResetRegions                 = 0x004F1320;
+static constexpr uintptr_t ADDR_SGPMouseGetPos               = 0x004285D0;
+static constexpr uintptr_t ADDR_IsMessageBoxActive           = 0x00518C30;
+static constexpr uintptr_t ADDR_SetFont                      = 0x004072C0;
+static constexpr uintptr_t ADDR_SetFontObjectPalette16BPP    = 0x00406E70;
+static constexpr uintptr_t ADDR_g_main_menu_selected_item    = 0x0069C8BC;
+static constexpr uintptr_t ADDR_g_main_menu_has_save_games   = 0x0069C8C2;
+static constexpr uintptr_t ADDR_g_main_menu_dialog           = 0x0069C8C8;
+static constexpr uintptr_t ADDR_g_wiz_text_font_secondary    = 0x00683A68;
+static constexpr uintptr_t ADDR_g_font_palette_white         = 0x0068F244;
+static constexpr uintptr_t ADDR_g_font_palette_secondary     = 0x0068F210;
+static constexpr uint32_t  SURFACE_FRAME_BUFFER              = 0xFFFFFFF2u;
 
 // ---------------------------------------------------------------------------
 // Config & Logging
@@ -793,8 +813,84 @@ static void BlitGlyph16(
 // ---------------------------------------------------------------------------
 // Hooked SGP Font Functions
 // ---------------------------------------------------------------------------
+// Fan-Patch 1.28 In-Game Options Page 5 Localization
+// (Wiz8.dll passes hardcoded UTF-16 English strings directly to SGP text APIs)
+// ---------------------------------------------------------------------------
+static DWORD g_fpOptionsPage5Tick = 0;
+
+static const wchar_t* TranslateFanPatchOptionsText(const wchar_t* str) {
+    if (!str || !*str) return str;
+    // O(1) fast-path: skip strings already starting with non-ASCII (e.g. CJK)
+    uint16_t c0 = static_cast<uint16_t>(str[0]);
+    if (c0 < 0x20 || c0 >= 0x80) return str;
+
+    struct FpEntry { const wchar_t* en; const wchar_t* zh; };
+    static const FpEntry kUniqueEntries[] = {
+        { L"Inventory hotkeys",                             L"背包快捷鍵" },
+        { L"WASD (Orachin)",                                L"WASD 快捷鍵" },
+        { L"Portrait Selection",                            L"角色頭像選擇" },
+        { L"Depends on race and gender",                    L"依種族與性別限定" },
+        { L"Additional spellbook features",                 L"法術書輔助功能" },
+        { L"Hotkeys only",                                  L"僅啟用快捷鍵" },
+        { L"Auto select most frequently used power lvl",    L"自動選取最常用法術威力" },
+        { L"Auto select highest \"green\" power lvl",       L"自動選取最高「綠色」威力" },
+        { L"Auto select highest \"yellow\" power lvl",      L"自動選取最高「黃色」威力" },
+        { L"Auto select highest \"orange\" power lvl",      L"自動選取最高「橘色」威力" },
+        { L"Transparent radar and Party Formation",         L"透明雷達與隊伍陣型" },
+        { L"Monster animation speed",                       L"怪物動畫速度" },
+        { L"Additional acceleration combat speed",          L"額外戰鬥加速" },
+        { L"Very fast",                                     L"極速" },
+        { L"Very fast + no sound delay",                    L"極速＋無音效延遲" },
+        { L"Alternative colors in the store",               L"商店物品分類配色" },
+        { L"filter items by buttons on products",           L"依分類按鈕高亮" },
+        { L"Simplified (Orachin)",                          L"簡約配色" },
+        { L"Rainbow (improved)",                            L"彩虹配色（改良版）" },
+        { L"Dialogue with NPC",                             L"NPC 對話顯示" },
+        { L"Color differentiation of keywords",             L"關鍵字色彩區分" },
+        { L"Dont show non-existent keywords",               L"隱藏無效關鍵字" },
+        { L"Hotkeys for selecting spells",                  L"法術選擇快捷鍵" },
+        { L"W/S spell selection, A/D clockwise",            L"W/S 選法術，A/D 順時針" },
+        { L"E/C spell selection, DW\\W, A\\D, S\\DS",       L"E/C 選法術，DW\\W、A\\D、S\\DS" },
+        { L"Mouse wheel spell select.,F\\W,A\\E,S\\D",      L"滾輪選法術，F\\W、A\\E、S\\D" },
+        { L"W/S spell selection, Q\\E, A\\D, Z\\C",         L"W/S 選法術，Q\\E、A\\D、Z\\C" },
+        { L"Auto save battle",                              L"戰鬥自動存檔" },
+    };
+
+    for (const auto& e : kUniqueEntries) {
+        if (e.en[0] == str[0] && wcscmp(str, e.en) == 0) {
+            g_fpOptionsPage5Tick = GetTickCount();
+            return e.zh;
+        }
+    }
+
+    // Short/generic option values: only translate while Page 5 is actively being drawn
+    if (g_fpOptionsPage5Tick != 0 && (GetTickCount() - g_fpOptionsPage5Tick) < 2000u) {
+        static const FpEntry kContextEntries[] = {
+            { L"Original", L"原版" },
+            { L"Expanded", L"擴充版 WASD 快捷鍵" },
+            { L"Default",  L"預設（全部可選）" },
+            { L"No",       L"關閉" },
+            { L"Without",  L"關閉" },
+            { L"Rainbow",  L"彩虹配色" },
+        };
+        for (const auto& e : kContextEntries) {
+            if (e.en[0] == str[0] && wcscmp(str, e.en) == 0) {
+                return e.zh;
+            }
+        }
+    }
+
+    return str;
+}
+
+// ---------------------------------------------------------------------------
 static int16_t MeasureStringN(const wchar_t* str, uint32_t maxCount, int32_t useFont) {
     if (!str || useFont < 0 || useFont >= 25 || !FontObjs[useFont]) return 0;
+    const wchar_t* mapped = TranslateFanPatchOptionsText(str);
+    if (mapped != str) {
+        str = mapped;
+        maxCount = 0xFFFFFFFFu;
+    }
     SGPVObject* vobj = FontObjs[useFont];
     int fontH = GetNativeFontHeight(useFont);
     FontColorProfile prof = AnalyzeFontPalette(vobj);
@@ -885,6 +981,7 @@ static void RenderStringToBuffer(
     const wchar_t* str, bool isMono)
 {
     if (!pDestBuf || !str || fontIdx < 0 || fontIdx >= 25 || !FontObjs[fontIdx]) return;
+    str = TranslateFanPatchOptionsText(str);
     SGPVObject* vobj = FontObjs[fontIdx];
     int fontH = GetNativeFontHeight(fontIdx);
     FontColorProfile prof = AnalyzeFontPalette(vobj);
@@ -1534,6 +1631,7 @@ static int32_t __cdecl Hook_MeasureWrappedText(
     int32_t /*altFontUnused*/, const wchar_t* text, int32_t /*p8*/, int32_t /*p9*/, int32_t /*p10*/,
     uint32_t* outEdge)
 {
+    text = TranslateFanPatchOptionsText(text);
     return ProcessPortraitWrappedText(
         x, y, wrapWidth, lineSpacing, font, 0, text, 0, 0, 0, outEdge, false);
 }
@@ -1542,6 +1640,7 @@ static int32_t __cdecl Hook_DrawWrappedText(
     int32_t x, int32_t y, uint32_t wrapWidth, int32_t lineSpacing, int32_t font,
     uint8_t colour, const wchar_t* text, int32_t background, int32_t dirty, int32_t flags)
 {
+    text = TranslateFanPatchOptionsText(text);
     return ProcessPortraitWrappedText(
         x, y, wrapWidth, lineSpacing, font, colour, text, background, dirty, flags, nullptr, true);
 }
@@ -2236,6 +2335,339 @@ static void InstallQoLFixes() {
 }
 
 // ---------------------------------------------------------------------------
+// Main Menu Overlay:
+//   - Chinese hover / keyboard-focus tooltip for all 6 main menu buttons
+//   - Top-left patch version label ("繁體中文補丁 v1.0.3") + clickable "[回報問題]"
+//     opening GitHub Issues in the system default browser (handles fullscreen).
+// ---------------------------------------------------------------------------
+static constexpr const wchar_t* kPatchVersionBanner = L"繁體中文補丁 v1.0.3";
+static constexpr const wchar_t* kReportButtonLabel  = L"回報問題";
+static constexpr const wchar_t* kIssuesUrl          = L"https://github.com/RubberSoul1126/wizardry8-zhtw/issues";
+
+static bool     g_mmActive          = false;
+static bool     g_mmBgValid         = false;
+static uint16_t g_mmCleanBg[640 * 480];
+static int32_t  g_mmLastItem        = -2;
+static int32_t  g_mmLastReportHover = -1;
+static bool     g_mmLastDialogOpen  = false;
+static bool     g_mmReportPressed   = false;
+static bool     g_mmNeedRedraw      = false;
+static RECT     g_mmLastTipRect     = { 0, 0, 0, 0 };
+static RECT     g_mmReportRect      = { 0, 0, 0, 0 };
+static RECT     g_mmTopBarRect      = { 0, 0, 0, 0 };
+
+static const struct { int top; int bottom; int tipX; const wchar_t* tip; } kMainMenuItems[6] = {
+    { 0x08A, 0x0B1, 462, L"觀賞序章動畫" },
+    { 0x0BB, 0x0E1, 496, L"開始新遊戲 (S)" },
+    { 0x0EB, 0x112, 444, L"讀取存檔 (L)" },
+    { 0x11C, 0x145, 408, L"製作人員名單" },
+    { 0x14F, 0x193, 412, L"系統設定 (O)" },
+    { 0x1A7, 0x1D3, 374, L"離開遊戲 (Esc)" },
+};
+
+static void CaptureMainMenuCleanBg() {
+    uint32_t pitch = 0;
+    uint8_t* surf = GameLockSurface(SURFACE_FRAME_BUFFER, &pitch);
+    if (!surf) return;
+    for (int y = 0; y < 480; ++y) {
+        std::memcpy(g_mmCleanBg + y * 640, surf + y * pitch, 640 * sizeof(uint16_t));
+    }
+    GameUnlockSurface(SURFACE_FRAME_BUFFER);
+    g_mmBgValid = true;
+}
+
+static void RestoreMainMenuRect(const RECT& r) {
+    if (!g_mmBgValid || r.right <= r.left || r.bottom <= r.top) return;
+    int x0 = (r.left < 0) ? 0 : r.left;
+    int y0 = (r.top  < 0) ? 0 : r.top;
+    int x1 = (r.right  > 640) ? 640 : r.right;
+    int y1 = (r.bottom > 480) ? 480 : r.bottom;
+    if (x1 <= x0 || y1 <= y0) return;
+
+    uint32_t pitch = 0;
+    uint8_t* surf = GameLockSurface(SURFACE_FRAME_BUFFER, &pitch);
+    if (!surf) return;
+    for (int y = y0; y < y1; ++y) {
+        uint16_t* dst = reinterpret_cast<uint16_t*>(surf + y * pitch) + x0;
+        std::memcpy(dst, g_mmCleanBg + y * 640 + x0, static_cast<size_t>(x1 - x0) * sizeof(uint16_t));
+    }
+    GameUnlockSurface(SURFACE_FRAME_BUFFER);
+    GameInvalidate(x0, y0, x1, y1, 0);
+}
+
+static inline uint16_t BlendDark16(uint16_t bg, uint16_t fill) {
+    // 25% background + 75% dark fill (fast shift-blend, works for 565 & 555)
+    EnsurePixelFormat16();
+    if (g_pf16.is565) {
+        int r = (((bg >> 11) & 31) + 3 * ((fill >> 11) & 31)) >> 2;
+        int g = (((bg >>  5) & 63) + 3 * ((fill >>  5) & 63)) >> 2;
+        int b = (( bg        & 31) + 3 * ( fill        & 31)) >> 2;
+        return static_cast<uint16_t>((r << 11) | (g << 5) | b);
+    } else {
+        int r = (((bg >> 10) & 31) + 3 * ((fill >> 10) & 31)) >> 2;
+        int g = (((bg >>  5) & 31) + 3 * ((fill >>  5) & 31)) >> 2;
+        int b = (( bg        & 31) + 3 * ( fill        & 31)) >> 2;
+        return static_cast<uint16_t>((r << 10) | (g << 5) | b);
+    }
+}
+
+static constexpr int32_t kMainMenuOverlayFontIdx = 126;
+
+static FontColorProfile MainMenuFontProfile() {
+    FontColorProfile prof = {};
+    prof.inkedMinY = 0;
+    prof.inkedMaxY = 10;
+    prof.inkedHeight = 10;
+    prof.isDarkInkFont = false;
+    return prof;
+}
+
+static int MeasureMainMenuGdiText(const wchar_t* text, int px) {
+    FontColorProfile prof = MainMenuFontProfile();
+    int total = 0;
+    EnterCriticalSection(&g_cacheCS);
+    for (const wchar_t* p = text; *p; ++p) {
+        const CachedGlyph& g = GetCachedGlyph(kMainMenuOverlayFontIdx, px, prof, *p);
+        total += g.advance;
+    }
+    LeaveCriticalSection(&g_cacheCS);
+    return total;
+}
+
+static void DrawMainMenuBoxWithText(
+    const RECT& box, uint32_t fillRGB, uint32_t borderRGB, uint32_t textRGB,
+    int32_t fontIdx, const wchar_t* text, int32_t padX)
+{
+    (void)fontIdx;
+    int x0 = (box.left < 0) ? 0 : box.left;
+    int y0 = (box.top  < 0) ? 0 : box.top;
+    int x1 = (box.right  > 640) ? 640 : box.right;
+    int y1 = (box.bottom > 480) ? 480 : box.bottom;
+    if (x1 <= x0 || y1 <= y0) return;
+
+    uint16_t fill16   = GameGet16BPPColor(fillRGB);
+    uint16_t border16 = GameGet16BPPColor(borderRGB);
+    uint16_t text16   = GameGet16BPPColor(textRGB);
+
+    uint32_t pitch = 0;
+    uint8_t* surf = GameLockSurface(SURFACE_FRAME_BUFFER, &pitch);
+    if (!surf) return;
+
+    for (int y = y0; y < y1; ++y) {
+        uint16_t* row = reinterpret_cast<uint16_t*>(surf + y * pitch);
+        for (int x = x0; x < x1; ++x) {
+            bool isEdge = (x == x0 || x == x1 - 1 || y == y0 || y == y1 - 1);
+            row[x] = isEdge ? border16 : BlendDark16(row[x], fill16);
+        }
+    }
+
+    // Render all characters (CJK + ASCII like "v1.0.3" / "(L)") via uniform non-bold GDI glyphs
+    const int kMenuPx = 11;
+    FontColorProfile prof = MainMenuFontProfile();
+    int tx = x0 + padX;
+    int ty = y0 + ((y1 - y0) - kMenuPx) / 2;
+    if (ty < y0 + 1) ty = y0 + 1;
+
+    SGPRect clip = { x0 + 1, y0 + 1, x1 - 1, y1 - 1 };
+
+    EnterCriticalSection(&g_cacheCS);
+    for (const wchar_t* p = text; *p; ++p) {
+        const CachedGlyph& g = GetCachedGlyph(kMainMenuOverlayFontIdx, kMenuPx, prof, *p);
+        BlitGlyph16(reinterpret_cast<uint16_t*>(surf), pitch, tx, ty, g, &clip, text16, 0x0001, true);
+        tx += g.advance;
+    }
+    LeaveCriticalSection(&g_cacheCS);
+
+    GameUnlockSurface(SURFACE_FRAME_BUFFER);
+    GameInvalidate(x0, y0, x1, y1, 0);
+}
+
+static void RedrawMainMenuTopBar(bool reportHover) {
+    const int kMenuPx = 11;
+    int verW = MeasureMainMenuGdiText(kPatchVersionBanner, kMenuPx);
+    int btnW = MeasureMainMenuGdiText(kReportButtonLabel,  kMenuPx);
+    if (verW < 60) verW = 96;
+    if (btnW < 30) btnW = 48;
+
+    int btnBoxW = btnW + 12;
+    int verBoxW = verW + 10;
+    int y0 = 457;
+    int y1 = 475;
+
+    RECT btnRect = { 634 - btnBoxW, y0, 634, y1 };
+    RECT verRect = { btnRect.left - 6 - verBoxW, y0, btnRect.left - 6, y1 };
+    g_mmReportRect = btnRect;
+    g_mmTopBarRect = { verRect.left, verRect.top, btnRect.right, btnRect.bottom };
+
+    RestoreMainMenuRect(g_mmTopBarRect);
+    DrawMainMenuBoxWithText(
+        verRect,
+        RGB(18, 16, 14), RGB(115, 96, 62), RGB(228, 220, 198),
+        0, kPatchVersionBanner, 5);
+    DrawMainMenuBoxWithText(
+        btnRect,
+        reportHover ? RGB(54, 42, 20) : RGB(24, 20, 16),
+        reportHover ? RGB(255, 224, 120) : RGB(180, 145, 76),
+        reportHover ? RGB(255, 240, 165) : RGB(242, 212, 130),
+        0, kReportButtonLabel, 6);
+}
+
+static void RedrawMainMenuTooltip(int32_t item) {
+    RestoreMainMenuRect(g_mmLastTipRect);
+    g_mmLastTipRect = { 0, 0, 0, 0 };
+    if (item < 0 || item > 5) return;
+
+    const int kMenuPx = 11;
+    const wchar_t* tip = kMainMenuItems[item].tip;
+    if (item == 2 && *reinterpret_cast<uint8_t*>(ADDR_g_main_menu_has_save_games) == 0) {
+        tip = L"尚無存檔";
+    }
+
+    int textW = MeasureMainMenuGdiText(tip, kMenuPx);
+    int boxW  = textW + 14;
+    int boxH  = 21;
+    int x0    = kMainMenuItems[item].tipX;
+    if (x0 + boxW > 634) x0 = 634 - boxW;
+    int midY  = (kMainMenuItems[item].top + kMainMenuItems[item].bottom) / 2;
+    int y0    = midY - boxH / 2;
+    if (item == 5 && y0 + boxH > 455) y0 = 455 - boxH;
+    if (y0 < 24) y0 = 24;
+    if (y0 + boxH > 475) y0 = 475 - boxH;
+
+    RECT box = { x0, y0, x0 + boxW, y0 + boxH };
+    DrawMainMenuBoxWithText(
+        box,
+        RGB(18, 16, 14), RGB(210, 174, 96), RGB(252, 244, 216),
+        0, tip, 7);
+    g_mmLastTipRect = box;
+}
+
+static void OpenGitHubIssuesPage() {
+    HWND hwnd = *reinterpret_cast<HWND*>(ADDR_ghWindow);
+    uint8_t isFull = *reinterpret_cast<uint8_t*>(ADDR_g_fullscreen);
+    LogMsg("MainMenu: opening GitHub Issues URL (fullscreen=%u)", static_cast<unsigned>(isFull));
+    if (isFull && hwnd) {
+        ShowWindow(hwnd, SW_MINIMIZE);
+    }
+    ShellExecuteW(nullptr, L"open", kIssuesUrl, nullptr, nullptr, SW_SHOWNORMAL);
+}
+
+static void __cdecl Hook_MainMenuEnter_AfterInit() {
+    using VoidFn_t = void (__cdecl*)();
+    reinterpret_cast<VoidFn_t>(ADDR_UpdateHeldItemCursor)();
+
+    CaptureMainMenuCleanBg();
+    g_mmActive          = true;
+    g_mmLastItem        = -2;
+    g_mmLastReportHover = -1;
+    g_mmLastDialogOpen  = false;
+    g_mmReportPressed   = false;
+    g_mmNeedRedraw      = true;
+    g_mmLastTipRect     = { 0, 0, 0, 0 };
+
+    RedrawMainMenuTopBar(false);
+    uint16_t sel = *reinterpret_cast<uint16_t*>(ADDR_g_main_menu_selected_item);
+    int32_t item = (sel <= 5) ? static_cast<int32_t>(sel) : -1;
+    RedrawMainMenuTooltip(item);
+    g_mmLastItem        = item;
+    g_mmLastReportHover = 0;
+    g_mmNeedRedraw      = false;
+}
+
+static void __cdecl Hook_MainMenuFrame_RenderFrame() {
+    using VoidFn_t  = void (__cdecl*)();
+    using GetPos_t  = void (__cdecl*)(POINT*);
+    using MsgAct_t  = uint8_t (__cdecl*)();
+
+    if (g_mmActive) {
+        bool dialogOpen = (*reinterpret_cast<void**>(ADDR_g_main_menu_dialog) != nullptr) ||
+                          (reinterpret_cast<MsgAct_t>(ADDR_IsMessageBoxActive)() != 0);
+        if (dialogOpen) {
+            g_mmLastDialogOpen = true;
+            g_mmReportPressed  = false;
+        } else {
+            if (g_mmLastDialogOpen) {
+                // Modal dialog just closed and game redrew background + buttons; recapture clean bg
+                CaptureMainMenuCleanBg();
+                g_mmLastDialogOpen  = false;
+                g_mmNeedRedraw      = true;
+                g_mmLastTipRect     = { 0, 0, 0, 0 };
+            }
+
+            POINT pt = { -1, -1 };
+            reinterpret_cast<GetPos_t>(ADDR_SGPMouseGetPos)(&pt);
+            bool inReport = (pt.x >= g_mmReportRect.left && pt.x < g_mmReportRect.right &&
+                             pt.y >= g_mmReportRect.top  && pt.y < g_mmReportRect.bottom);
+
+            HWND hwnd = *reinterpret_cast<HWND*>(ADDR_ghWindow);
+            bool isFg = (hwnd && GetForegroundWindow() == hwnd);
+            bool lDown = isFg && ((GetAsyncKeyState(VK_LBUTTON) & 0x8000) != 0);
+            if (lDown && inReport && !g_mmReportPressed) {
+                g_mmReportPressed = true;
+            } else if (!lDown && g_mmReportPressed) {
+                g_mmReportPressed = false;
+                if (inReport) {
+                    OpenGitHubIssuesPage();
+                }
+            } else if (!isFg) {
+                g_mmReportPressed = false;
+            }
+
+            uint16_t sel = *reinterpret_cast<uint16_t*>(ADDR_g_main_menu_selected_item);
+            int32_t item = (sel <= 5) ? static_cast<int32_t>(sel) : -1;
+
+            bool itemChanged = (item != g_mmLastItem);
+            if (g_mmNeedRedraw || itemChanged) {
+                RedrawMainMenuTooltip(item);
+                g_mmLastItem = item;
+            }
+            // Redraw bottom-right bar whenever menu selection changes too, because
+            // the game's wide EXIT button sprite overlaps the left edge of the version badge.
+            if (g_mmNeedRedraw || itemChanged || static_cast<int32_t>(inReport) != g_mmLastReportHover) {
+                RedrawMainMenuTopBar(inReport);
+                g_mmLastReportHover = static_cast<int32_t>(inReport);
+            }
+            g_mmNeedRedraw = false;
+        }
+    }
+
+    reinterpret_cast<VoidFn_t>(ADDR_RenderFrame)();
+}
+
+static void __cdecl Hook_MainMenuLeave_ResetRegions() {
+    using VoidFn_t = void (__cdecl*)();
+    g_mmActive        = false;
+    g_mmReportPressed = false;
+    g_mmLastTipRect   = { 0, 0, 0, 0 };
+    reinterpret_cast<VoidFn_t>(ADDR_ResetRegions)();
+}
+
+static void InstallMainMenuHooks() {
+    const uint8_t* s1 = reinterpret_cast<const uint8_t*>(ADDR_MainMenuEnter_CallUpdCur);
+    const uint8_t* s2 = reinterpret_cast<const uint8_t*>(ADDR_MainMenuFrame_CallRender);
+    const uint8_t* s3 = reinterpret_cast<const uint8_t*>(ADDR_MainMenuLeave_CallResetReg);
+    if (s1[0] != 0xE8 || s2[0] != 0xE8 || s3[0] != 0xE8) {
+        LogMsg("WARNING: MainMenu CALL signature mismatch (%02X %02X %02X); skipping MainMenu hooks.",
+               s1[0], s2[0], s3[0]);
+        return;
+    }
+    auto patchCall = [](uintptr_t site, void* target, const char* label) {
+        DWORD oldP = 0;
+        if (VirtualProtect(reinterpret_cast<void*>(site), 5, PAGE_EXECUTE_READWRITE, &oldP)) {
+            uint8_t* p = reinterpret_cast<uint8_t*>(site);
+            int32_t rel = static_cast<int32_t>(reinterpret_cast<uintptr_t>(target) - (site + 5));
+            std::memcpy(p + 1, &rel, 4);
+            VirtualProtect(reinterpret_cast<void*>(site), 5, oldP, &oldP);
+            FlushInstructionCache(GetCurrentProcess(), p, 5);
+            LogMsg("Hooked %s CALL at 0x%08X -> %p", label, site, target);
+        }
+    };
+    patchCall(ADDR_MainMenuEnter_CallUpdCur,   &Hook_MainMenuEnter_AfterInit,   "MainMenuEnter::UpdateHeldItemCursor");
+    patchCall(ADDR_MainMenuFrame_CallRender,   &Hook_MainMenuFrame_RenderFrame, "MainMenuFrame::RenderFrame");
+    patchCall(ADDR_MainMenuLeave_CallResetReg, &Hook_MainMenuLeave_ResetRegions,"MainMenuLeave::ResetRegions");
+}
+
+// ---------------------------------------------------------------------------
 // Detour Installer (5-byte relative JMP)
 // ---------------------------------------------------------------------------
 static bool WriteJmpHook(uintptr_t targetAddr, void* hookFunc, const char* name) {
@@ -2367,7 +2799,8 @@ static void InstallFontHooks() {
     }
 
     InstallQoLFixes();
-    LogMsg("All Font + CJK wrap + NSF UTF-8 + QoL hooks installed! FontFace=%ls JournalFace=%ls", g_fontFace, g_journalFace);
+    InstallMainMenuHooks();
+    LogMsg("All Font + CJK wrap + NSF UTF-8 + QoL + MainMenu hooks installed! FontFace=%ls JournalFace=%ls", g_fontFace, g_journalFace);
 }
 
 // ---------------------------------------------------------------------------

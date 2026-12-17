@@ -86,7 +86,7 @@
       - ✅ **勾選**＝視窗模式（可隨時切出來查攻略）
       - ⬜ **不勾**＝傳統全螢幕模式
     - *(以下僅「視窗模式」需要設定，玩全螢幕可略過)*
-    - **`Full screen mode video`**：⬜ **建議不勾**
+    - **`Full screen mode video`**：✅ **建議勾選**（視窗模式下若不勾，播放開場或過場動畫時容易因舊版 `BINKW32.DLL` 相容性而閃退）
     - **`Save Window proportions`**：✅ **建議勾選**（依比例開啟視窗且可直接用滑鼠拖拉大小；`Centre` 與 `Set XYWH` 保持不勾即可）
     - **`Keep running when window is inactive`**：⬜ **視個人習慣**（不勾＝切去別的視窗時遊戲暫停；勾選＝切出去遊戲照跑）
     - **`Remember`**（記住視窗位置與大小）：
