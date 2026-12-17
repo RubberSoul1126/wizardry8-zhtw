@@ -7,6 +7,7 @@
 #define WIN32_LEAN_AND_MEAN
 #include <windows.h>
 #include <shellapi.h>
+#include <winhttp.h>
 #include <intrin.h>
 #include <cstdint>
 #include <cstdarg>
@@ -219,6 +220,8 @@ static bool    g_debugLog               = true;
 static bool    g_diagTrace              = false;
 static bool    g_fixExitBeep            = true;
 static bool    g_fixMouseScale          = true;
+static bool    g_checkUpdate            = true;
+static wchar_t g_simCurrentVer[32]      = L"";
 static FILE*   g_logFile                = nullptr;
 static HANDLE  g_hPrivateFontMain       = nullptr;
 static HANDLE  g_hPrivateFontJournal    = nullptr;
@@ -314,6 +317,8 @@ static void LoadConfig(HMODULE hMod) {
     g_diagTrace     = GetPrivateProfileIntW(L"Debug", L"DiagTrace", 0, iniPath) != 0;
     g_fixExitBeep   = GetPrivateProfileIntW(L"Fixes", L"SuppressExitErrorBeep", 1, iniPath) != 0;
     g_fixMouseScale = GetPrivateProfileIntW(L"Fixes", L"ScaleMouseCursor", 1, iniPath) != 0;
+    g_checkUpdate   = GetPrivateProfileIntW(L"Update", L"CheckUpdate", 1, iniPath) != 0;
+    GetPrivateProfileStringW(L"Debug", L"SimulateCurrentVersion", L"", g_simCurrentVer, 32, iniPath);
 
     if (g_fontFile[0]) {
         g_hPrivateFontMain = LoadPrivateFontFromFile(hMod, g_fontFile);
@@ -2340,21 +2345,189 @@ static void InstallQoLFixes() {
 //   - Top-left patch version label ("繁體中文補丁 v1.0.3") + clickable "[回報問題]"
 //     opening GitHub Issues in the system default browser (handles fullscreen).
 // ---------------------------------------------------------------------------
+static constexpr const wchar_t* kPatchVersionNum    = L"1.0.3";
 static constexpr const wchar_t* kPatchVersionBanner = L"繁體中文補丁 v1.0.3";
 static constexpr const wchar_t* kReportButtonLabel  = L"回報問題";
 static constexpr const wchar_t* kIssuesUrl          = L"https://github.com/RubberSoul1126/wizardry8-zhtw/issues";
+static constexpr const wchar_t* kReleasesLatestUrl  = L"https://github.com/RubberSoul1126/wizardry8-zhtw/releases/latest";
 
-static bool     g_mmActive          = false;
-static bool     g_mmBgValid         = false;
+// Background GitHub Release version check (runs at most once per process via WinHTTP)
+// Reads 302 Location header from /releases/latest (no GitHub API rate limit, no JSON needed).
+static volatile LONG g_updateCheckStarted = 0;
+static volatile LONG g_updateState        = 0; // 0 = idle/checking, 1 = done (no update / error), 2 = update available
+static bool          g_updateResultLogged = false;
+static wchar_t       g_updateButtonLabel[48] = L"";
+static char          g_updateLogLine[192]    = "";
+
+static bool ParseVersionTuple(const wchar_t* s, int out[4]) {
+    out[0] = out[1] = out[2] = out[3] = 0;
+    if (!s) return false;
+    while (*s == L' ' || *s == L'\t' || *s == L'v' || *s == L'V') ++s;
+    if (*s < L'0' || *s > L'9') return false;
+    int idx = 0;
+    while (*s && idx < 4) {
+        if (*s < L'0' || *s > L'9') break;
+        int val = 0;
+        while (*s >= L'0' && *s <= L'9') {
+            val = val * 10 + (*s - L'0');
+            ++s;
+        }
+        out[idx++] = val;
+        if (*s == L'.') ++s;
+        else break;
+    }
+    return idx > 0;
+}
+
+static bool IsVersionNewer(const wchar_t* remoteVer, const wchar_t* localVer) {
+    int r[4], l[4];
+    if (!ParseVersionTuple(remoteVer, r) || !ParseVersionTuple(localVer, l)) return false;
+    for (int i = 0; i < 4; ++i) {
+        if (r[i] != l[i]) return r[i] > l[i];
+    }
+    return false;
+}
+
+static DWORD WINAPI UpdateCheckThreadProc(LPVOID) {
+    LONG finalState = 1;
+    std::snprintf(g_updateLogLine, sizeof(g_updateLogLine), "UpdateCheck: skipped or failed");
+
+    HINTERNET hSession = WinHttpOpen(
+        L"Wizardry8-zhtw/1.0.3",
+        WINHTTP_ACCESS_TYPE_AUTOMATIC_PROXY,
+        WINHTTP_NO_PROXY_NAME,
+        WINHTTP_NO_PROXY_BYPASS,
+        0);
+    if (!hSession) {
+        hSession = WinHttpOpen(
+            L"Wizardry8-zhtw/1.0.3",
+            WINHTTP_ACCESS_TYPE_DEFAULT_PROXY,
+            WINHTTP_NO_PROXY_NAME,
+            WINHTTP_NO_PROXY_BYPASS,
+            0);
+    }
+
+    if (hSession) {
+        WinHttpSetTimeouts(hSession, 4000, 4000, 4000, 4000);
+        HINTERNET hConnect = WinHttpConnect(hSession, L"github.com", INTERNET_DEFAULT_HTTPS_PORT, 0);
+        if (hConnect) {
+            HINTERNET hRequest = WinHttpOpenRequest(
+                hConnect,
+                L"GET",
+                L"/RubberSoul1126/wizardry8-zhtw/releases/latest",
+                nullptr,
+                WINHTTP_NO_REFERER,
+                WINHTTP_DEFAULT_ACCEPT_TYPES,
+                WINHTTP_FLAG_SECURE);
+            if (hRequest) {
+                DWORD redirPolicy = WINHTTP_OPTION_REDIRECT_POLICY_NEVER;
+                WinHttpSetOption(hRequest, WINHTTP_OPTION_REDIRECT_POLICY, &redirPolicy, sizeof(redirPolicy));
+
+                if (WinHttpSendRequest(hRequest, WINHTTP_NO_ADDITIONAL_HEADERS, 0,
+                                       WINHTTP_NO_REQUEST_DATA, 0, 0, 0) &&
+                    WinHttpReceiveResponse(hRequest, nullptr))
+                {
+                    DWORD statusCode = 0;
+                    DWORD statusSize = sizeof(statusCode);
+                    WinHttpQueryHeaders(
+                        hRequest,
+                        WINHTTP_QUERY_STATUS_CODE | WINHTTP_QUERY_FLAG_NUMBER,
+                        WINHTTP_HEADER_NAME_BY_INDEX,
+                        &statusCode, &statusSize, WINHTTP_NO_HEADER_INDEX);
+
+                    wchar_t locBuf[512] = {};
+                    DWORD locSize = sizeof(locBuf);
+                    if ((statusCode >= 300 && statusCode < 400) &&
+                        WinHttpQueryHeaders(
+                            hRequest,
+                            WINHTTP_QUERY_LOCATION,
+                            WINHTTP_HEADER_NAME_BY_INDEX,
+                            locBuf, &locSize, WINHTTP_NO_HEADER_INDEX))
+                    {
+                        const wchar_t* tagPos = wcsstr(locBuf, L"/releases/tag/");
+                        if (tagPos) {
+                            tagPos += 14; // length of "/releases/tag/"
+                            wchar_t remoteTag[32] = {};
+                            size_t ti = 0;
+                            while (tagPos[ti] && tagPos[ti] != L'?' && tagPos[ti] != L'#' &&
+                                   tagPos[ti] != L'/' && ti + 1 < _countof(remoteTag))
+                            {
+                                remoteTag[ti] = tagPos[ti];
+                                ++ti;
+                            }
+                            remoteTag[ti] = L'\0';
+
+                            const wchar_t* localVer = g_simCurrentVer[0] ? g_simCurrentVer : kPatchVersionNum;
+                            if (IsVersionNewer(remoteTag, localVer)) {
+                                if (remoteTag[0] == L'v' || remoteTag[0] == L'V') {
+                                    swprintf_s(g_updateButtonLabel, L"有更新版 %ls", remoteTag);
+                                } else {
+                                    swprintf_s(g_updateButtonLabel, L"有更新版 v%ls", remoteTag);
+                                }
+                                finalState = 2;
+                                std::snprintf(g_updateLogLine, sizeof(g_updateLogLine),
+                                              "UpdateCheck: local=%ls remote=%ls -> UPDATE AVAILABLE",
+                                              localVer, remoteTag);
+                            } else {
+                                std::snprintf(g_updateLogLine, sizeof(g_updateLogLine),
+                                              "UpdateCheck: local=%ls remote=%ls -> up-to-date",
+                                              localVer, remoteTag);
+                            }
+                        } else {
+                            std::snprintf(g_updateLogLine, sizeof(g_updateLogLine),
+                                          "UpdateCheck: redirect location has no /releases/tag/ (status=%lu)",
+                                          statusCode);
+                        }
+                    } else {
+                        std::snprintf(g_updateLogLine, sizeof(g_updateLogLine),
+                                      "UpdateCheck: unexpected HTTP status=%lu", statusCode);
+                    }
+                } else {
+                    std::snprintf(g_updateLogLine, sizeof(g_updateLogLine),
+                                  "UpdateCheck: network request failed/timed out (err=%lu)", GetLastError());
+                }
+                WinHttpCloseHandle(hRequest);
+            }
+            WinHttpCloseHandle(hConnect);
+        }
+        WinHttpCloseHandle(hSession);
+    }
+
+    InterlockedExchange(&g_updateState, finalState);
+    return 0;
+}
+
+static void StartUpdateCheckOnce() {
+    if (!g_checkUpdate) {
+        if (!g_updateResultLogged) {
+            g_updateResultLogged = true;
+            LogMsg("UpdateCheck: disabled via wiz8_zh_tw.ini (CheckUpdate=0)");
+        }
+        return;
+    }
+    if (InterlockedCompareExchange(&g_updateCheckStarted, 1, 0) == 0) {
+        HANDLE hThread = CreateThread(nullptr, 0, UpdateCheckThreadProc, nullptr, 0, nullptr);
+        if (hThread) {
+            CloseHandle(hThread);
+        }
+    }
+}
+
+static bool     g_mmActive            = false;
+static bool     g_mmBgValid           = false;
 static uint16_t g_mmCleanBg[640 * 480];
-static int32_t  g_mmLastItem        = -2;
-static int32_t  g_mmLastReportHover = -1;
-static bool     g_mmLastDialogOpen  = false;
-static bool     g_mmReportPressed   = false;
-static bool     g_mmNeedRedraw      = false;
-static RECT     g_mmLastTipRect     = { 0, 0, 0, 0 };
-static RECT     g_mmReportRect      = { 0, 0, 0, 0 };
-static RECT     g_mmTopBarRect      = { 0, 0, 0, 0 };
+static int32_t  g_mmLastItem          = -2;
+static int32_t  g_mmLastReportHover   = -1;
+static int32_t  g_mmLastUpdateHover   = -1;
+static int32_t  g_mmLastUpdateVisible = -1;
+static bool     g_mmLastDialogOpen    = false;
+static bool     g_mmReportPressed     = false;
+static bool     g_mmUpdatePressed     = false;
+static bool     g_mmNeedRedraw        = false;
+static RECT     g_mmLastTipRect       = { 0, 0, 0, 0 };
+static RECT     g_mmReportRect        = { 0, 0, 0, 0 };
+static RECT     g_mmUpdateRect        = { 0, 0, 0, 0 };
+static RECT     g_mmTopBarRect        = { 0, 0, 0, 0 };
 
 static const struct { int top; int bottom; int tipX; const wchar_t* tip; } kMainMenuItems[6] = {
     { 0x08A, 0x0B1, 462, L"觀賞序章動畫" },
@@ -2482,7 +2655,7 @@ static void DrawMainMenuBoxWithText(
     GameInvalidate(x0, y0, x1, y1, 0);
 }
 
-static void RedrawMainMenuTopBar(bool reportHover) {
+static void RedrawMainMenuTopBar(bool reportHover, bool updateVisible, bool updateHover) {
     const int kMenuPx = 11;
     int verW = MeasureMainMenuGdiText(kPatchVersionBanner, kMenuPx);
     int btnW = MeasureMainMenuGdiText(kReportButtonLabel,  kMenuPx);
@@ -2510,6 +2683,25 @@ static void RedrawMainMenuTopBar(bool reportHover) {
         reportHover ? RGB(255, 224, 120) : RGB(180, 145, 76),
         reportHover ? RGB(255, 240, 165) : RGB(242, 212, 130),
         0, kReportButtonLabel, 6);
+
+    // Optional update notification button directly above "[回報問題]"
+    RestoreMainMenuRect(g_mmUpdateRect);
+    if (updateVisible && g_updateButtonLabel[0]) {
+        int updW    = MeasureMainMenuGdiText(g_updateButtonLabel, kMenuPx);
+        if (updW < 44) updW = 64;
+        int updBoxW = updW + 12;
+        RECT updRect = { 634 - updBoxW, y0 - 22, 634, y0 - 4 }; // y = 435..453
+        g_mmUpdateRect = updRect;
+        RestoreMainMenuRect(g_mmUpdateRect);
+        DrawMainMenuBoxWithText(
+            updRect,
+            updateHover ? RGB(88, 54, 18) : RGB(54, 34, 14),
+            updateHover ? RGB(255, 232, 130) : RGB(255, 196, 72),
+            updateHover ? RGB(255, 250, 214) : RGB(255, 236, 158),
+            0, g_updateButtonLabel, 6);
+    } else {
+        g_mmUpdateRect = { 0, 0, 0, 0 };
+    }
 }
 
 static void RedrawMainMenuTooltip(int32_t item) {
@@ -2542,36 +2734,45 @@ static void RedrawMainMenuTooltip(int32_t item) {
     g_mmLastTipRect = box;
 }
 
-static void OpenGitHubIssuesPage() {
+static void OpenUrlInDefaultBrowser(const wchar_t* url, const char* tag) {
     HWND hwnd = *reinterpret_cast<HWND*>(ADDR_ghWindow);
     uint8_t isFull = *reinterpret_cast<uint8_t*>(ADDR_g_fullscreen);
-    LogMsg("MainMenu: opening GitHub Issues URL (fullscreen=%u)", static_cast<unsigned>(isFull));
+    LogMsg("MainMenu: opening %s URL (fullscreen=%u)", tag, static_cast<unsigned>(isFull));
     if (isFull && hwnd) {
         ShowWindow(hwnd, SW_MINIMIZE);
     }
-    ShellExecuteW(nullptr, L"open", kIssuesUrl, nullptr, nullptr, SW_SHOWNORMAL);
+    ShellExecuteW(nullptr, L"open", url, nullptr, nullptr, SW_SHOWNORMAL);
 }
 
 static void __cdecl Hook_MainMenuEnter_AfterInit() {
     using VoidFn_t = void (__cdecl*)();
     reinterpret_cast<VoidFn_t>(ADDR_UpdateHeldItemCursor)();
 
-    CaptureMainMenuCleanBg();
-    g_mmActive          = true;
-    g_mmLastItem        = -2;
-    g_mmLastReportHover = -1;
-    g_mmLastDialogOpen  = false;
-    g_mmReportPressed   = false;
-    g_mmNeedRedraw      = true;
-    g_mmLastTipRect     = { 0, 0, 0, 0 };
+    StartUpdateCheckOnce();
 
-    RedrawMainMenuTopBar(false);
+    CaptureMainMenuCleanBg();
+    g_mmActive            = true;
+    g_mmLastItem          = -2;
+    g_mmLastReportHover   = -1;
+    g_mmLastUpdateHover   = -1;
+    g_mmLastUpdateVisible = -1;
+    g_mmLastDialogOpen    = false;
+    g_mmReportPressed     = false;
+    g_mmUpdatePressed     = false;
+    g_mmNeedRedraw        = true;
+    g_mmLastTipRect       = { 0, 0, 0, 0 };
+    g_mmUpdateRect        = { 0, 0, 0, 0 };
+
+    bool updVis = (InterlockedCompareExchange(&g_updateState, 0, 0) == 2);
     uint16_t sel = *reinterpret_cast<uint16_t*>(ADDR_g_main_menu_selected_item);
     int32_t item = (sel <= 5) ? static_cast<int32_t>(sel) : -1;
     RedrawMainMenuTooltip(item);
-    g_mmLastItem        = item;
-    g_mmLastReportHover = 0;
-    g_mmNeedRedraw      = false;
+    RedrawMainMenuTopBar(false, updVis, false);
+    g_mmLastItem          = item;
+    g_mmLastReportHover   = 0;
+    g_mmLastUpdateHover   = 0;
+    g_mmLastUpdateVisible = updVis ? 1 : 0;
+    g_mmNeedRedraw        = false;
 }
 
 static void __cdecl Hook_MainMenuFrame_RenderFrame() {
@@ -2580,11 +2781,19 @@ static void __cdecl Hook_MainMenuFrame_RenderFrame() {
     using MsgAct_t  = uint8_t (__cdecl*)();
 
     if (g_mmActive) {
+        LONG updState = InterlockedCompareExchange(&g_updateState, 0, 0);
+        if (updState != 0 && !g_updateResultLogged) {
+            g_updateResultLogged = true;
+            LogMsg("%s", g_updateLogLine);
+        }
+        bool updVis = (updState == 2);
+
         bool dialogOpen = (*reinterpret_cast<void**>(ADDR_g_main_menu_dialog) != nullptr) ||
                           (reinterpret_cast<MsgAct_t>(ADDR_IsMessageBoxActive)() != 0);
         if (dialogOpen) {
             g_mmLastDialogOpen = true;
             g_mmReportPressed  = false;
+            g_mmUpdatePressed  = false;
         } else {
             if (g_mmLastDialogOpen) {
                 // Modal dialog just closed and game redrew background + buttons; recapture clean bg
@@ -2598,6 +2807,9 @@ static void __cdecl Hook_MainMenuFrame_RenderFrame() {
             reinterpret_cast<GetPos_t>(ADDR_SGPMouseGetPos)(&pt);
             bool inReport = (pt.x >= g_mmReportRect.left && pt.x < g_mmReportRect.right &&
                              pt.y >= g_mmReportRect.top  && pt.y < g_mmReportRect.bottom);
+            bool inUpdate = updVis &&
+                            (pt.x >= g_mmUpdateRect.left && pt.x < g_mmUpdateRect.right &&
+                             pt.y >= g_mmUpdateRect.top  && pt.y < g_mmUpdateRect.bottom);
 
             HWND hwnd = *reinterpret_cast<HWND*>(ADDR_ghWindow);
             bool isFg = (hwnd && GetForegroundWindow() == hwnd);
@@ -2607,10 +2819,21 @@ static void __cdecl Hook_MainMenuFrame_RenderFrame() {
             } else if (!lDown && g_mmReportPressed) {
                 g_mmReportPressed = false;
                 if (inReport) {
-                    OpenGitHubIssuesPage();
+                    OpenUrlInDefaultBrowser(kIssuesUrl, "GitHub Issues");
                 }
             } else if (!isFg) {
                 g_mmReportPressed = false;
+            }
+
+            if (lDown && inUpdate && !g_mmUpdatePressed) {
+                g_mmUpdatePressed = true;
+            } else if (!lDown && g_mmUpdatePressed) {
+                g_mmUpdatePressed = false;
+                if (inUpdate) {
+                    OpenUrlInDefaultBrowser(kReleasesLatestUrl, "GitHub Releases");
+                }
+            } else if (!isFg || !updVis) {
+                g_mmUpdatePressed = false;
             }
 
             uint16_t sel = *reinterpret_cast<uint16_t*>(ADDR_g_main_menu_selected_item);
@@ -2623,9 +2846,15 @@ static void __cdecl Hook_MainMenuFrame_RenderFrame() {
             }
             // Redraw bottom-right bar whenever menu selection changes too, because
             // the game's wide EXIT button sprite overlaps the left edge of the version badge.
-            if (g_mmNeedRedraw || itemChanged || static_cast<int32_t>(inReport) != g_mmLastReportHover) {
-                RedrawMainMenuTopBar(inReport);
-                g_mmLastReportHover = static_cast<int32_t>(inReport);
+            bool barChanged = g_mmNeedRedraw || itemChanged ||
+                              static_cast<int32_t>(inReport) != g_mmLastReportHover ||
+                              static_cast<int32_t>(inUpdate) != g_mmLastUpdateHover ||
+                              static_cast<int32_t>(updVis)   != g_mmLastUpdateVisible;
+            if (barChanged) {
+                RedrawMainMenuTopBar(inReport, updVis, inUpdate);
+                g_mmLastReportHover   = static_cast<int32_t>(inReport);
+                g_mmLastUpdateHover   = static_cast<int32_t>(inUpdate);
+                g_mmLastUpdateVisible = updVis ? 1 : 0;
             }
             g_mmNeedRedraw = false;
         }
@@ -2638,6 +2867,7 @@ static void __cdecl Hook_MainMenuLeave_ResetRegions() {
     using VoidFn_t = void (__cdecl*)();
     g_mmActive        = false;
     g_mmReportPressed = false;
+    g_mmUpdatePressed = false;
     g_mmLastTipRect   = { 0, 0, 0, 0 };
     reinterpret_cast<VoidFn_t>(ADDR_ResetRegions)();
 }
