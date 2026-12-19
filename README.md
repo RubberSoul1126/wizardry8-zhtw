@@ -154,6 +154,6 @@ python tools\make_release_zip.py --version 1.0 --game-dir "C:\GOG Games\Wizardry
 - 感謝以下社群專案讓本中文化成為可能：
   - **Wizardry 8 Fan-Patch 1.28**
   - [munument1/Wizardry8-KR](https://github.com/munument1/Wizardry8-KR)（DLL 掛鉤與字型渲染架構啟發）
-  - [agluszak/wizardry-8-decomp](https://github.com/agluszak/wizardry-8-decomp)（反編譯原始碼參考，協助精準修正斷行、對話關鍵字與高解析滑鼠縮放）
+  - [agluszak/wizardry-8-decomp](https://github.com/agluszak/wizardry-8-decomp)（反編譯原始碼參考，協助精準修正斷行、對話關鍵字雙語修改顯示等功能）
 - *Wizardry 8* 原版遊戲與資產版權皆屬原權利人所有，本專案僅提供中文化補丁與開源工具，不含任何原版遊戲執行檔或封裝資產，請支持正版遊戲。
 - 本專案原創原始碼與工具以 [MIT License](LICENSE) 釋出。
