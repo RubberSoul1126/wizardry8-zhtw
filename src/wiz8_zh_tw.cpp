@@ -2338,11 +2338,11 @@ static void InstallQoLFixes() {
 // ---------------------------------------------------------------------------
 // Main Menu Overlay:
 //   - Chinese hover / keyboard-focus tooltip for all 6 main menu buttons
-//   - Top-left patch version label ("繁體中文補丁 v1.0.3") + clickable "[回報問題]"
+//   - Top-left patch version label ("繁體中文補丁 v1.0.4") + clickable "[回報問題]"
 //     opening GitHub Issues in the system default browser (handles fullscreen).
 // ---------------------------------------------------------------------------
-static constexpr const wchar_t* kPatchVersionNum    = L"1.0.3";
-static constexpr const wchar_t* kPatchVersionBanner = L"繁體中文補丁 v1.0.3";
+static constexpr const wchar_t* kPatchVersionNum    = L"1.0.4";
+static constexpr const wchar_t* kPatchVersionBanner = L"繁體中文補丁 v1.0.4";
 static constexpr const wchar_t* kReportButtonLabel  = L"回報問題";
 static constexpr const wchar_t* kIssuesUrl          = L"https://github.com/RubberSoul1126/wizardry8-zhtw/issues";
 static constexpr const wchar_t* kReleasesLatestUrl  = L"https://github.com/RubberSoul1126/wizardry8-zhtw/releases/latest";
@@ -2389,14 +2389,14 @@ static DWORD WINAPI UpdateCheckThreadProc(LPVOID) {
     std::snprintf(g_updateLogLine, sizeof(g_updateLogLine), "UpdateCheck: skipped or failed");
 
     HINTERNET hSession = WinHttpOpen(
-        L"Wizardry8-zhtw/1.0.3",
+        L"Wizardry8-zhtw/1.0.4",
         WINHTTP_ACCESS_TYPE_AUTOMATIC_PROXY,
         WINHTTP_NO_PROXY_NAME,
         WINHTTP_NO_PROXY_BYPASS,
         0);
     if (!hSession) {
         hSession = WinHttpOpen(
-            L"Wizardry8-zhtw/1.0.3",
+            L"Wizardry8-zhtw/1.0.4",
             WINHTTP_ACCESS_TYPE_DEFAULT_PROXY,
             WINHTTP_NO_PROXY_NAME,
             WINHTTP_NO_PROXY_BYPASS,
