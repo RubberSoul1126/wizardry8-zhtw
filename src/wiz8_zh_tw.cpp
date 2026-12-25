@@ -219,7 +219,7 @@ static bool    g_enableShadow           = true;
 static bool    g_debugLog               = true;
 static bool    g_diagTrace              = false;
 static bool    g_fixExitBeep            = true;
-static bool    g_fixMouseScale          = true;
+static bool    g_fixMouseScale          = false;
 static bool    g_checkUpdate            = true;
 static wchar_t g_simCurrentVer[32]      = L"";
 static FILE*   g_logFile                = nullptr;
@@ -316,7 +316,7 @@ static void LoadConfig(HMODULE hMod) {
     g_debugLog      = GetPrivateProfileIntW(L"Debug", L"Log", 1, iniPath) != 0;
     g_diagTrace     = GetPrivateProfileIntW(L"Debug", L"DiagTrace", 0, iniPath) != 0;
     g_fixExitBeep   = GetPrivateProfileIntW(L"Fixes", L"SuppressExitErrorBeep", 1, iniPath) != 0;
-    g_fixMouseScale = GetPrivateProfileIntW(L"Fixes", L"ScaleMouseCursor", 1, iniPath) != 0;
+    g_fixMouseScale = GetPrivateProfileIntW(L"Fixes", L"ScaleMouseCursor", 0, iniPath) != 0;
     g_checkUpdate   = GetPrivateProfileIntW(L"Update", L"CheckUpdate", 1, iniPath) != 0;
     GetPrivateProfileStringW(L"Debug", L"SimulateCurrentVersion", L"", g_simCurrentVer, 32, iniPath);
 
@@ -2175,21 +2175,18 @@ static inline int ScaleCoordToGame(int rel, int span, int gameSpan) {
 
 static BOOL WINAPI Hook_GameGetCursorPos(LPPOINT pt) {
     if (!g_origGameGetCursorPos || !g_origGameGetCursorPos(pt) || !pt) return FALSE;
+    // Fullscreen natively clamps OS cursor to 640x480; only scale in high-res windowed mode
+    if (*reinterpret_cast<uint8_t*>(ADDR_g_fullscreen) != 0) return TRUE;
     HWND hwnd = *reinterpret_cast<HWND*>(ADDR_ghWindow);
-    uint8_t isFull = *reinterpret_cast<uint8_t*>(ADDR_g_fullscreen);
     RECT cr = {};
     if (hwnd && GetWindowClientScreenRect(hwnd, &cr)) {
         int W = cr.right - cr.left;
         int H = cr.bottom - cr.top;
-        if (W > 640 || H > 480) {
-            if (isFull) {
-                pt->x = ScaleCoordToGame(pt->x - cr.left, W, 640);
-                pt->y = ScaleCoordToGame(pt->y - cr.top,  H, 480);
-            } else if (pt->x >= cr.left && pt->x < cr.right &&
-                       pt->y >= cr.top  && pt->y < cr.bottom) {
-                pt->x = cr.left + ScaleCoordToGame(pt->x - cr.left, W, 640);
-                pt->y = cr.top  + ScaleCoordToGame(pt->y - cr.top,  H, 480);
-            }
+        if ((W > 640 || H > 480) &&
+            pt->x >= cr.left && pt->x < cr.right &&
+            pt->y >= cr.top  && pt->y < cr.bottom) {
+            pt->x = cr.left + ScaleCoordToGame(pt->x - cr.left, W, 640);
+            pt->y = cr.top  + ScaleCoordToGame(pt->y - cr.top,  H, 480);
         }
     }
     return TRUE;
@@ -2197,23 +2194,24 @@ static BOOL WINAPI Hook_GameGetCursorPos(LPPOINT pt) {
 
 static BOOL WINAPI Hook_GameSetCursorPos(int x, int y) {
     if (!g_origGameSetCursorPos) return FALSE;
+    if (*reinterpret_cast<uint8_t*>(ADDR_g_fullscreen) != 0) {
+        return g_origGameSetCursorPos(x, y);
+    }
     HWND hwnd = *reinterpret_cast<HWND*>(ADDR_ghWindow);
-    uint8_t isFull = *reinterpret_cast<uint8_t*>(ADDR_g_fullscreen);
     RECT cr = {};
     if (hwnd && GetWindowClientScreenRect(hwnd, &cr)) {
         int W = cr.right - cr.left;
         int H = cr.bottom - cr.top;
         if (W > 640 || H > 480) {
-            int gx = isFull ? x : (x - cr.left);
-            int gy = isFull ? y : (y - cr.top);
+            int gx = x - cr.left;
+            int gy = y - cr.top;
             if (gx < 0) gx = 0; else if (gx > 639) gx = 639;
             if (gy < 0) gy = 0; else if (gy > 479) gy = 479;
             // If the real OS cursor already maps to (gx, gy), avoid fighting/quantizing movement
             POINT cur = {};
             if (g_origGameGetCursorPos && g_origGameGetCursorPos(&cur)) {
-                bool inBounds = isFull || (cur.x >= cr.left && cur.x < cr.right &&
-                                           cur.y >= cr.top  && cur.y < cr.bottom);
-                if (inBounds) {
+                if (cur.x >= cr.left && cur.x < cr.right &&
+                    cur.y >= cr.top  && cur.y < cr.bottom) {
                     int curGx = ScaleCoordToGame(cur.x - cr.left, W, 640);
                     int curGy = ScaleCoordToGame(cur.y - cr.top,  H, 480);
                     if (curGx == gx && curGy == gy) {
@@ -2221,9 +2219,12 @@ static BOOL WINAPI Hook_GameSetCursorPos(int x, int y) {
                     }
                 }
             }
-            int sx = cr.left + (gx * W + W / 2) / 640;
-            int sy = cr.top  + (gy * H + H / 2) / 480;
-            return g_origGameSetCursorPos(sx, sy);
+            // Ceiling division guarantees ScaleCoordToGame(rel, W, 640) == gx for all W >= 640
+            int rx = (gx * W + 639) / 640;
+            int ry = (gy * H + 479) / 480;
+            if (rx >= W) rx = W - 1;
+            if (ry >= H) ry = H - 1;
+            return g_origGameSetCursorPos(cr.left + rx, cr.top + ry);
         }
     }
     return g_origGameSetCursorPos(x, y);
@@ -2231,23 +2232,18 @@ static BOOL WINAPI Hook_GameSetCursorPos(int x, int y) {
 
 static LRESULT CALLBACK Hook_MouseHandler(int code, WPARAM wParam, LPARAM lParam) {
     if (code >= 0 && lParam && wParam != WM_MOUSEWHEEL &&
+        *reinterpret_cast<uint8_t*>(ADDR_g_fullscreen) == 0 &&
         *reinterpret_cast<uint8_t*>(ADDR_gfApplicationActive) != 0 &&
         *reinterpret_cast<uint8_t*>(ADDR_fResizing) == 0) {
         HWND hwnd = *reinterpret_cast<HWND*>(ADDR_ghWindow);
-        uint8_t isFull = *reinterpret_cast<uint8_t*>(ADDR_g_fullscreen);
         RECT cr = {};
         if (hwnd && GetWindowClientScreenRect(hwnd, &cr)) {
             int W = cr.right - cr.left;
             int H = cr.bottom - cr.top;
             if (W > 640 || H > 480) {
                 const MOUSEHOOKSTRUCT* mhs = reinterpret_cast<const MOUSEHOOKSTRUCT*>(lParam);
-                if (isFull) {
-                    MOUSEHOOKSTRUCT scaled = *mhs;
-                    scaled.pt.x = ScaleCoordToGame(mhs->pt.x - cr.left, W, 640);
-                    scaled.pt.y = ScaleCoordToGame(mhs->pt.y - cr.top,  H, 480);
-                    return g_origMouseHandler(code, wParam, reinterpret_cast<LPARAM>(&scaled));
-                } else if (mhs->pt.x >= cr.left && mhs->pt.x < cr.right &&
-                           mhs->pt.y >= cr.top  && mhs->pt.y < cr.bottom) {
+                if (mhs->pt.x >= cr.left && mhs->pt.x < cr.right &&
+                    mhs->pt.y >= cr.top  && mhs->pt.y < cr.bottom) {
                     MOUSEHOOKSTRUCT scaled = *mhs;
                     scaled.pt.x = cr.left + ScaleCoordToGame(mhs->pt.x - cr.left, W, 640);
                     scaled.pt.y = cr.top  + ScaleCoordToGame(mhs->pt.y - cr.top,  H, 480);
