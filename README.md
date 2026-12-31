@@ -1,6 +1,6 @@
 # 《巫術 8》（Wizardry 8）繁體中文補丁
 
-本專案為經典角色扮演遊戲《巫術 8》（*Wizardry 8*）**Fan-Patch 1.28 (build 6735)** 的**繁體中文（台灣慣用語）中文化補丁**。
+本專案為經典角色扮演遊戲《巫術 8》（*Wizardry 8*）**Fan-Patch 1.28（支援最新 build 6850 與 build 6735）** 的**繁體中文（台灣慣用語）中文化補丁**。
 
 安裝過程不修改任何原版遊戲封裝檔（`DATA.SLF`／`ENG.SLF`），提供一鍵安裝與一鍵還原工具，並完全相容原本的英文存檔。
 
@@ -25,12 +25,12 @@
 
 1. **安裝正版《巫術 8》（Wizardry 8）**
    - GOG 版或 Steam 版皆可。
-2. **下載並安裝「Wizardry 8 Fan-Patch 1.28 (build 6735)」**
+2. **下載並安裝「Wizardry 8 Fan-Patch 1.28」**
    - 可至 ModDB 下載 Fan-Patch 1.28：
-     - [ModDB - Wizardry 8 Fan-Patch v1.28 (build 6709)](https://www.moddb.com/games/wizardry-8/downloads/wizardry-8-fan-patch-v128-build-6709)（安裝後再用啟動器更新至 build 6735）
+     - [ModDB - Wizardry 8 Fan-Patch v1.28 (build 6709)](https://www.moddb.com/games/wizardry-8/downloads/wizardry-8-fan-patch-v128-build-6709)（安裝後再用啟動器更新至最新 **`build 6850`**）
      - 或至 [ModDB - Wizardry 8 下載專區](https://www.moddb.com/games/wizardry-8/downloads) 搜尋最新版的 Fan-Patch 1.28。
    - 將下載的 Fan-Patch 1.28 壓縮檔**解壓縮並直接覆蓋**到你的 `Wizardry 8` 遊戲資料夾（也就是有 `Wiz8.exe` 的那一層），確認資料夾內出現 **`Wiz8_v128.exe`** 與 **`Wiz8.dll`**。
-   - **建議先檢查更新到 build 6735**：執行一次 `Wiz8_v128.exe`，若啟動器標題顯示的版本低於 `build 6735`，可按右上角 **Check for updates** 更新到最新版；詳細的畫面與啟動器勾選建議，請看 **[Fan-Patch 1.28 建議設定指南](docs/fanpatch-setup.md)**。
+   - **建議先更新至最新 `build 6850`**：執行一次 `Wiz8_v128.exe`，點選右側 **Check for updates** 升級到 **`build 6850`**（`build 6850` 已官方修正 Win11 啟動亂碼視窗、離開提示音與高 FPS 移動延遲，且與本補丁完全相容；原 `build 6735` 亦可正常運作）。詳細的畫面與啟動器勾選建議，請看 **[Fan-Patch 1.28 建議設定指南](docs/fanpatch-setup.md)**。
 
 ---
 
@@ -42,7 +42,7 @@
    - 把 ZIP 檔解壓縮到**桌面**或**遊戲資料夾**都可以。
    - 打開解壓後的資料夾，點兩下執行 **`install_zhtw.bat`**。
    - 安裝程式會自動偵測（或跳出視窗讓你點選）你的 `Wizardry 8` 遊戲資料夾，自動備份原檔並把所有繁中檔案放到對應位置。
-   - 過程中若你是 **Windows 11**，系統會詢問是否一併修正「啟動時跳出俄文亂碼視窗」的問題，直接輸入 `Y` 即可自動修好。
+   - 若你仍使用舊版 `build 6735` 且為 **Windows 11**，系統會詢問是否一併修正「啟動時跳出俄文亂碼視窗」，輸入 `Y` 即可自動修好（若已升級至 **`build 6850`**，官方已修正故會自動略過）。
 3. **啟動遊戲**
    - 打開遊戲資料夾裡的 **`Wiz8_v128.exe`**。
    - 在啟動器裡選好你要的**全螢幕**或**視窗模式**，按下 **Play**，就可以直接玩繁體中文版了！
@@ -57,10 +57,10 @@
 - **全部訊息與語音字幕**：探索提示、戰鬥紀錄、全 36 組隊員個性語音字幕。
 - **全 165 位 NPC 對話與關鍵字清單**：完整翻譯 6,968 句 NPC 對話，右側對話關鍵字清單以「**中文 原英文**」並列顯示並自動換行（種族、陣營與純音譯地名亦採中英對照），方便搭配網路英文攻略查詢，且不影響原版關鍵字判定與存檔。
 
-### 順手修好的 3 個 Fan-Patch 1.28 在中文環境下的小毛病
-- **視窗模式滑鼠游標立刻出現**：修正 Fan-Patch 1.28 下高解析度視窗模式進遊戲後，滑鼠游標常要等很久才出現的問題。
-- **離開遊戲不再出現莫名錯誤音效**：修正 Fan-Patch 1.28 啟動器殘留數值導致每次正常關遊戲都會發出 Windows 錯誤提示音的 bug。
-- **Windows 11 啟動不跳亂碼視窗**：安裝程式可一鍵修正 Fan-Patch 1.28 在中文環境下 Windows 11 誤報俄文亂碼彈窗的問題。
+### 貼心整合與相容性修正
+- **主選單版本提醒與一鍵回報**：進入主選單時於背景靜默檢查 GitHub 是否有新版補丁（可在 `wiz8_zh_tw.ini` 關閉），右下角亦可直接點選「回報問題」開啟 GitHub Issues。
+- **高解析視窗滑鼠縮放（選用）**：若在 OpenGLa 高解析**視窗模式**下遇到滑鼠無法移至視窗右下角死區，可在 `wiz8_zh_tw.ini` 將 `ScaleMouseCursor` 設為 `1` 開啟（預設 `0`，全螢幕不需開啟）。
+- **舊版 `build 6735` 相容修補**：仍保留自動消除離開遊戲錯誤提示音，以及 Windows 11 啟動俄文亂碼視窗一鍵修補（升級至 **`build 6850`** 後官方皆已內建修正，本補丁亦無縫相容）。
 
 ---
 
@@ -79,16 +79,17 @@
 - 任務日誌的已完成／進行中顏色（`DoneColor` / `ActiveColor`）也可直接在 `wiz8_zh_tw.ini` 裡調整。
 
 **Q：安裝完啟動還是英文，怎麼辦？**
-請確認兩件事：
+請確認三件事：
 1. 你啟動的是 **`Wiz8_v128.exe`**（不是舊版的 `Wiz8.exe`）。
 2. 在 Fan-Patch 啟動器左側有勾選 **On CFAgent**（預設即為勾選）。
+3. 啟動器左下角語言下拉選單維持選擇 **`English`**（本補丁在英文基底下運作，若不小心切到其他語系請切回 `English`）。
 
 **Q：遇到當機、閃退、亂碼或翻譯錯誤該怎麼回報？**
 歡迎直接到本專案的 **[Issues 頁面](https://github.com/RubberSoul1126/wizardry8-zhtw/issues)** 點選 **New issue**，並附上以下資料（可直接把圖片或檔案拖進輸入框上傳）：
 1. **遊戲版本與情境**：例如 GOG / Steam 版、Windows 10 / 11、在什麼地點或操作時發生。
 2. **畫面截圖**：若跳出 `Wizardry 8 Fan-Patch 1.28 Crash Log` 錯誤視窗，請務必截圖。
 3. **紀錄檔（`wiz8_zh_tw.log`）**：位於遊戲資料夾內（與 `Wiz8_v128.exe` 同層），每次啟動會自動產生。
-4. **進階閃退追蹤（僅在找不到原因時需要）**：用記事本打開遊戲資料夾內的 `wiz8_zh_tw.ini`，將 `[Debug]` 底下的 `DiagTrace=0` 改成 `DiagTrace=1`（或自行新增 `[Debug]` 與 `DiagTrace=1`），重現一次問題後，把新產生的 **`wiz8_zh_tw_diag.log`** 一併附上（測試完記得改回 `0`）。
+4. **進階閃退／卡頓追蹤（僅在找不到原因時需要）**：用記事本打開遊戲資料夾內的 `wiz8_zh_tw.ini`，將 `[Debug]` 底下的 `DiagTrace=0` 改成 `DiagTrace=1`（或自行新增 `[Debug]` 與 `DiagTrace=1`），重現一次問題後，把新產生的 **`wiz8_zh_tw_diag.log`** 一併附上（測試完記得改回 `0`）。
 
 ---
 
@@ -132,7 +133,7 @@ wizardry8-zhtw/
 
 ### 從原始碼自行編譯與打包
 
-需求：Visual Studio 2022（C++ x86 工具組）、Python 3.10+、本機正版 Wizardry 8 + Fan-Patch 1.28 build 6735。
+需求：Visual Studio 2022（C++ x86 工具組）、Python 3.10+、本機正版 Wizardry 8 + Fan-Patch 1.28（build 6850 或 6735）。
 
 ```powershell
 # 直接編譯並安裝到本機遊戲目錄
