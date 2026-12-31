@@ -18,6 +18,10 @@
 #include <string>
 #include <vector>
 
+#ifdef WIZ8_TARGET_VANILLA124
+#include "winmm_proxy.h"
+#endif
+
 // ---------------------------------------------------------------------------
 // SGP / Wizardry 8 (Fan-Patch 1.28 build 6735) exact memory layout
 // ---------------------------------------------------------------------------
@@ -77,7 +81,22 @@ static_assert(offsetof(SGPVObject, pShadeCurrent) == 0xE0, "pShadeCurrent offset
 static_assert(offsetof(FontTranslationTable, DynamicArrayOf16BitValues) == 0x04, "DynamicArray offset");
 static_assert(offsetof(FontManager, pTranslationTable) == 0x04, "pTranslationTable offset");
 
-// Globals in Wiz8_v128.exe (build 6735)
+#ifdef WIZ8_TARGET_VANILLA124
+// Globals in official vanilla Wiz8.exe (GOG/Steam 1.2.4)
+static auto& gbPixelDepth     = *reinterpret_cast<uint8_t*>(0x005FF450);
+static auto& FontDefault      = *reinterpret_cast<int32_t*>(0x005FF5F0);
+static auto& FontDestBuffer   = *reinterpret_cast<uint32_t*>(0x005FF5F4);
+static auto& FontDestRegion   = *reinterpret_cast<SGPRect*>(0x005FF600);
+static auto& FontShadow16     = *reinterpret_cast<uint16_t*>(0x005FF610);
+static auto& FontDestWrap     = *reinterpret_cast<uint8_t*>(0x00650E38);
+static auto& FontForeground16 = *reinterpret_cast<uint16_t*>(0x00650E3A);
+static auto& FontBackground16 = *reinterpret_cast<uint16_t*>(0x00650E3C);
+static auto& FontForeground8  = *reinterpret_cast<uint8_t*>(0x00650E3E);
+static auto& FontBackground8  = *reinterpret_cast<uint8_t*>(0x00650E3F);
+static auto* FontObjs         =  reinterpret_cast<SGPVObject**>(0x006EB6A0);
+static auto& pFManager        = *reinterpret_cast<FontManager**>(0x006EB704);
+#else
+// Globals in Wiz8_v128.exe (Fan-Patch 1.28 build 6735/6850)
 static auto& gbPixelDepth     = *reinterpret_cast<uint8_t*>(0x005FF450);
 static auto& FontDefault      = *reinterpret_cast<int32_t*>(0x005FF5F0);
 static auto& FontDestBuffer   = *reinterpret_cast<uint32_t*>(0x005FF5F4);
@@ -90,6 +109,7 @@ static auto& FontForeground8  = *reinterpret_cast<uint8_t*>(0x00651242);
 static auto& FontBackground8  = *reinterpret_cast<uint8_t*>(0x00651243);
 static auto* FontObjs         =  reinterpret_cast<SGPVObject**>(0x006EBAC0);
 static auto& pFManager        = *reinterpret_cast<FontManager**>(0x006EBB24);
+#endif
 
 // Engine helper functions in Wiz8_v128.exe (build 6735)
 using vswprintf_t    = int (__cdecl*)(wchar_t*, const wchar_t*, va_list);
@@ -119,6 +139,96 @@ using AreaSelectEntry_t = uint8_t (__thiscall*)(void*, int32_t);
 using AreaClearSelection_t = uint8_t (__thiscall*)(void*);
 using AreaConfigure_t = void (__thiscall*)(void*, const SGPRect*, int32_t, uint32_t);
 
+#ifdef WIZ8_TARGET_VANILLA124
+static inline vswprintf_t  GameVswprintf() { return *reinterpret_cast<vswprintf_t*>(0x005EB1F0); }
+static inline Malloc_t     GameMalloc()    { return *reinterpret_cast<Malloc_t*>(0x005EB1A0); }
+static auto& GameFont12Point1         = *reinterpret_cast<int32_t*>(0x00683648);
+static auto GameFileRead              = reinterpret_cast<FileRead_t>(0x00404EA0);
+static auto GameLockSurface           = reinterpret_cast<LockSurf_t>(0x00402B90);
+static auto GameUnlockSurface         = reinterpret_cast<UnlockSurf_t>(0x00402C30);
+static auto GameSetFontShadow         = reinterpret_cast<SetFontShadow_t>(0x00406C90);
+static auto GameGetFontHeight         = reinterpret_cast<GetFontHeight_t>(0x004071F0);
+static auto GameGet16BPPColor         = reinterpret_cast<Get16BPP_t>(0x004104B0);
+static auto GameBltIsClipped          = reinterpret_cast<BltClipped_t>(0x004120B0);
+static auto GameBlt8Mono              = reinterpret_cast<Blt8Mono_t>(0x00410750);
+static auto GameBlt8Trans             = reinterpret_cast<Blt8Trans_t>(0x004109F0);
+static auto GameBlt16Mono             = reinterpret_cast<Blt16Mono_t>(0x00411190);
+static auto GameBlt16Trans            = reinterpret_cast<Blt16Trans_t>(0x00411DE0);
+static auto GameInvalidate            = reinterpret_cast<Invalidate_t>(0x00422D50);
+static auto GameW8TextBufferDtor      = reinterpret_cast<TextBufferDtor_t>(0x004F3480);
+static auto GameDrawWrappedTextLine   = reinterpret_cast<DrawWrappedTextLine_t>(0x005D0590);
+static auto GameDialogTextEntryCtor   = reinterpret_cast<DialogTextEntryCtor_t>(0x005D1050);
+static auto GameAreaConfigure         = reinterpret_cast<AreaConfigure_t>(0x005D1640);
+static auto GameAreaSelectEntry       = reinterpret_cast<AreaSelectEntry_t>(0x005D1E80);
+static auto GameAreaClearSelection    = reinterpret_cast<AreaClearSelection_t>(0x005D1ED0);
+static auto GameOpDelete              = reinterpret_cast<OpDelete_t>(0x005E1C10);
+static auto GameOpNew                 = reinterpret_cast<OpNew_t>(0x005E1CE0);
+
+// Target addresses to hook in official vanilla Wiz8.exe (GOG/Steam 1.2.4)
+static constexpr uintptr_t ADDR_InitializeFontManager        = 0x00407D30;
+static constexpr uintptr_t ADDR_StringPixLengthArg           = 0x00406EA0;
+static constexpr uintptr_t ADDR_StringNPixLength             = 0x00406F90;
+static constexpr uintptr_t ADDR_StringPixLength              = 0x00407010;
+static constexpr uintptr_t ADDR_mprintf                      = 0x00407260;
+static constexpr uintptr_t ADDR_VarFindFontRightCoordinates  = 0x00407420;
+static constexpr uintptr_t ADDR_VarFindFontCenterCoordinates = 0x00407530;
+static constexpr uintptr_t ADDR_gprintf                      = 0x00407650;
+static constexpr uintptr_t ADDR_gprintfDirty                 = 0x004077D0;
+static constexpr uintptr_t ADDR_gprintf_buffer               = 0x00407A10;
+static constexpr uintptr_t ADDR_mprintf_buffer               = 0x00407B80;
+static constexpr uintptr_t ADDR_W8TextBuffer_UpdateLayout    = 0x004F35B0;
+static constexpr uintptr_t ADDR_W8TextBuffer_CopyTextTo      = 0x004F3990;
+static constexpr uintptr_t ADDR_ReadNpcSubquote              = 0x0055A1E3;
+static constexpr uintptr_t ADDR_ReadNpcSubquote_Ok           = 0x0055A24B;
+static constexpr uintptr_t ADDR_ReadNpcSubquote_Fail         = 0x0055A178;
+static constexpr uintptr_t ADDR_NpcCtrl_CallCfgCtor          = 0x00000000; // handled by wiz8hy.dll
+static constexpr uintptr_t ADDR_NpcCtrl_CallCfgExpand        = 0x00000000;
+static constexpr uintptr_t ADDR_NpcCtrl_CallCfgCollapse      = 0x00000000;
+static constexpr uintptr_t ADDR_IAT_swprintf                 = 0x005EB188;
+static constexpr uintptr_t ADDR_ShowNotice_WordBreak         = 0x0058AE17;
+static constexpr uintptr_t ADDR_ShowNotice_BreakYes          = 0x0058AE39;
+static constexpr uintptr_t ADDR_ShowNotice_BreakNo           = 0x0058AE2E;
+static constexpr uintptr_t ADDR_MeasureWrappedText           = 0x005D0050;
+static constexpr uintptr_t ADDR_DrawWrappedText              = 0x005D0770;
+static constexpr uintptr_t ADDR_W8DialogTextEntry_Dtor       = 0x005D1020;
+static constexpr uint32_t  ADDR_W8DialogTextEntry_Vtable     = 0x005EF894u;
+static constexpr uintptr_t ADDR_DialogTextArea_CallEntryCtor = 0x005D1771;
+static constexpr uintptr_t ADDR_DialogTextArea_ScrollDown    = 0x005D1AE0;
+static constexpr uintptr_t ADDR_DialogTextArea_HitTestEntry  = 0x005D1DD0;
+static constexpr uintptr_t ADDR_DialogTextArea_UpdateSelPt   = 0x005D1F20;
+static constexpr uintptr_t ADDR_ConfirmDialog_WrapText       = 0x005D2A50;
+static constexpr uintptr_t ADDR_g_confirm_dialog_font        = 0x0064FDE8;
+static constexpr uintptr_t ADDR_SGPExit_CheckErrorMsg        = 0x00000000;
+static constexpr uintptr_t ADDR_SGPExit_CheckErrorMsg_Resume = 0x00000000;
+static constexpr uintptr_t ADDR_WndProc_CallQueueWheel       = 0x00000000;
+static constexpr uintptr_t ADDR_QueueEvent                   = 0x00401F90;
+static constexpr uintptr_t ADDR_MouseHandler                 = 0x00401C70;
+static constexpr uintptr_t ADDR_IAT_GetCursorPos             = 0x005EB250;
+static constexpr uintptr_t ADDR_IAT_SetCursorPos             = 0x005EB254;
+static constexpr uintptr_t ADDR_gzErrorMsg                   = 0x006505AC;
+static constexpr uintptr_t ADDR_ghWindow                     = 0x006596CC;
+static constexpr uintptr_t ADDR_g_fullscreen                 = 0x00604039;
+static constexpr uintptr_t ADDR_gfApplicationActive          = 0x006F0630;
+static constexpr uintptr_t ADDR_fResizing                    = 0x00650DBA;
+
+// Main Menu screen hooks & globals in official vanilla Wiz8.exe (1.2.4)
+static constexpr uintptr_t ADDR_MainMenuEnter_CallUpdCur     = 0x00000000; // wiz8hy.dll replaces MainMenuScreenEnter
+static constexpr uintptr_t ADDR_MainMenuFrame_CallRender     = 0x005BCF71; // CALL 0x004229C0
+static constexpr uintptr_t ADDR_MainMenuLeave_CallResetReg   = 0x00000000; // wiz8hy.dll replaces MainMenuScreenLeave
+static constexpr uintptr_t ADDR_UpdateHeldItemCursor         = 0x0055EF90;
+static constexpr uintptr_t ADDR_RenderFrame                  = 0x004229C0;
+static constexpr uintptr_t ADDR_ResetRegions                 = 0x004F1240;
+static constexpr uintptr_t ADDR_SGPMouseGetPos               = 0x004284F0;
+static constexpr uintptr_t ADDR_IsMessageBoxActive           = 0x00518B20;
+static constexpr uintptr_t ADDR_SetFont                      = 0x00407210;
+static constexpr uintptr_t ADDR_SetFontObjectPalette16BPP    = 0x00406DC0;
+static constexpr uintptr_t ADDR_g_main_menu_selected_item    = 0x0069C4B4;
+static constexpr uintptr_t ADDR_g_main_menu_has_save_games   = 0x0069C4BA;
+static constexpr uintptr_t ADDR_g_main_menu_dialog           = 0x0069C4C0;
+static constexpr uintptr_t ADDR_g_wiz_text_font_secondary    = 0x00683660;
+static constexpr uintptr_t ADDR_g_font_palette_white         = 0x0068EE3C;
+static constexpr uintptr_t ADDR_g_font_palette_secondary     = 0x0068EE08;
+#else
 static inline vswprintf_t  GameVswprintf() { return *reinterpret_cast<vswprintf_t*>(0x005EB1F0); }
 static inline Malloc_t     GameMalloc()    { return *reinterpret_cast<Malloc_t*>(0x005EB1A0); }
 static auto& GameFont12Point1         = *reinterpret_cast<int32_t*>(0x00683A50);
@@ -143,7 +253,7 @@ static auto GameAreaClearSelection    = reinterpret_cast<AreaClearSelection_t>(0
 static auto GameOpDelete              = reinterpret_cast<OpDelete_t>(0x005E1CB0);
 static auto GameOpNew                 = reinterpret_cast<OpNew_t>(0x005E1D80);
 
-// Target addresses to hook in Wiz8_v128.exe (build 6735)
+// Target addresses to hook in Wiz8_v128.exe (build 6735/6850)
 static constexpr uintptr_t ADDR_StringPixLengthArg           = 0x00406F50;
 static constexpr uintptr_t ADDR_StringNPixLength             = 0x00407040;
 static constexpr uintptr_t ADDR_StringPixLength              = 0x004070C0;
@@ -169,6 +279,7 @@ static constexpr uintptr_t ADDR_ShowNotice_BreakNo           = 0x0058AF3E;
 static constexpr uintptr_t ADDR_MeasureWrappedText           = 0x005D00F0;
 static constexpr uintptr_t ADDR_DrawWrappedText              = 0x005D0810;
 static constexpr uintptr_t ADDR_W8DialogTextEntry_Dtor       = 0x005D10C0;
+static constexpr uint32_t  ADDR_W8DialogTextEntry_Vtable     = 0x005EF7E4u;
 static constexpr uintptr_t ADDR_DialogTextArea_CallEntryCtor = 0x005D1811;
 static constexpr uintptr_t ADDR_DialogTextArea_ScrollDown    = 0x005D1B80;
 static constexpr uintptr_t ADDR_DialogTextArea_HitTestEntry  = 0x005D1E70;
@@ -188,7 +299,7 @@ static constexpr uintptr_t ADDR_g_fullscreen                 = 0x00604039;
 static constexpr uintptr_t ADDR_gfApplicationActive          = 0x006F0A50;
 static constexpr uintptr_t ADDR_fResizing                    = 0x006511BE;
 
-// Main Menu screen hooks & globals in Wiz8_v128.exe (build 6735)
+// Main Menu screen hooks & globals in Wiz8_v128.exe (build 6735/6850)
 static constexpr uintptr_t ADDR_MainMenuEnter_CallUpdCur     = 0x005BCA32; // CALL 0x0055F0D0
 static constexpr uintptr_t ADDR_MainMenuFrame_CallRender     = 0x005BCFF1; // CALL 0x00422AA0
 static constexpr uintptr_t ADDR_MainMenuLeave_CallResetReg   = 0x005BD095; // CALL 0x004F1320
@@ -205,6 +316,7 @@ static constexpr uintptr_t ADDR_g_main_menu_dialog           = 0x0069C8C8;
 static constexpr uintptr_t ADDR_g_wiz_text_font_secondary    = 0x00683A68;
 static constexpr uintptr_t ADDR_g_font_palette_white         = 0x0068F244;
 static constexpr uintptr_t ADDR_g_font_palette_secondary     = 0x0068F210;
+#endif
 static constexpr uint32_t  SURFACE_FRAME_BUFFER              = 0xFFFFFFF2u;
 
 // ---------------------------------------------------------------------------
@@ -885,6 +997,25 @@ static const wchar_t* TranslateFanPatchOptionsText(const wchar_t* str) {
         { L"Mouse wheel spell select.,F\\W,A\\E,S\\D",      L"滾輪選法術，F\\W、A\\E、S\\D" },
         { L"W/S spell selection, Q\\E, A\\D, Z\\C",         L"W/S 選法術，Q\\E、A\\D、Z\\C" },
         { L"Auto save battle",                              L"戰鬥自動存檔" },
+        // wiz8-widescreen added Video & Experimental options
+        { L"View distance",                                 L"視距" },
+        { L"Unlimited",                                     L"無上限" },
+        { L"Display mode",                                  L"顯示模式" },
+        { L"Borderless window",                             L"無邊框視窗" },
+        { L"Fullscreen",                                    L"全螢幕" },
+        { L"Resolution",                                    L"解析度" },
+        { L"Not supported by the monitor.",                 L"螢幕不支援此解析度。" },
+        { L"Frame rate limit",                              L"幀率上限" },
+        { L"HUD width",                                     L"介面寬度" },
+        { L"Experimental",                                  L"實驗功能" },
+        { L"Animated Main Menu",                            L"主選單動態背景" },
+        { L"Map Mouse Controls",                            L"現代化地圖滑鼠操作" },
+        { L"Original Bug Fixes",                            L"原版錯誤修正" },
+        { L"Alternative Game Tick",                         L"幀率解耦（修正高幀數爬坡／移動）" },
+        { L"Restore Missing Skies",                         L"補齊缺失天空" },
+        { L"Skip Exit Advertisement",                       L"跳過離開廣告畫面" },
+        { L"These features are off by default, may change, and may be removed in a later version.",
+          L"這些功能預設關閉，未來版本可能變動或移除。" },
     };
 
     for (const auto& e : kUniqueEntries) {
@@ -894,7 +1025,21 @@ static const wchar_t* TranslateFanPatchOptionsText(const wchar_t* str) {
         }
     }
 
-    // Short/generic option values: only translate while Page 5 is actively being drawn
+    // Resolution list items ending with " (Desktop)" or " (desktop)" (e.g. "1920 x 1080 (Desktop)")
+    if (c0 >= L'1' && c0 <= L'9') {
+        size_t len = wcslen(str);
+        if (len > 10 && len < 110 &&
+            (wcscmp(str + len - 10, L" (Desktop)") == 0 ||
+             wcscmp(str + len - 10, L" (desktop)") == 0)) {
+            thread_local wchar_t s_resDesktopBuf[128];
+            std::wmemcpy(s_resDesktopBuf, str, len - 10);
+            wcscpy_s(s_resDesktopBuf + (len - 10), 128 - (len - 10), L" (桌面)");
+            g_fpOptionsPage5Tick = GetTickCount();
+            return s_resDesktopBuf;
+        }
+    }
+
+    // Short/generic option values: only translate while custom Options pages are actively being drawn
     if (g_fpOptionsPage5Tick != 0 && (GetTickCount() - g_fpOptionsPage5Tick) < 2000u) {
         static const FpEntry kContextEntries[] = {
             { L"Original", L"原版" },
@@ -903,6 +1048,9 @@ static const wchar_t* TranslateFanPatchOptionsText(const wchar_t* str) {
             { L"No",       L"關閉" },
             { L"Without",  L"關閉" },
             { L"Rainbow",  L"彩虹配色" },
+            { L"Window",   L"視窗模式" },
+            { L"Other",    L"其他" },
+            { L"Auto",     L"自動" },
         };
         for (const auto& e : kContextEntries) {
             if (e.en[0] == str[0] && wcscmp(str, e.en) == 0) {
@@ -1344,9 +1492,12 @@ static void __fastcall Hook_W8TextBuffer_UpdateLayout(W8TextBufferRaw* self, voi
     if (availWidth <= 0) availWidth = 1;
     int32_t font = self->m_font;
 
+    // Translate known mod/widescreen multi-line option text BEFORE wrapping
+    const wchar_t* srcPtr = TranslateFanPatchOptionsText(self->m_buffer);
+
     // Check if string contains any Unicode char >= 0x0100
     bool hasCjk = false;
-    for (const wchar_t* p = self->m_buffer; *p; ++p) {
+    for (const wchar_t* p = srcPtr; *p; ++p) {
         if (IsCustomUnicodeChar(static_cast<uint16_t>(*p))) {
             hasCjk = true;
             break;
@@ -1356,7 +1507,7 @@ static void __fastcall Hook_W8TextBuffer_UpdateLayout(W8TextBufferRaw* self, voi
     // Standard English / mixed CJK token-based wrapping
     // For English-only text, preserve spaces and exact width logic;
     // for CJK/mixed text, break cleanly between CJK glyphs while keeping Latin words intact.
-    std::wstring src(self->m_buffer);
+    std::wstring src(srcPtr);
     std::wstring out;
     out.reserve(src.size() + 32);
 
@@ -1979,7 +2130,7 @@ static void __fastcall Hook_W8DialogTextEntry_Dtor(void* self, void*) {
         EnterCriticalSection(&g_kwCS);
         g_keywordOrigMap.erase(self);
         LeaveCriticalSection(&g_kwCS);
-        *reinterpret_cast<uint32_t*>(self) = 0x005EF7E4u;
+        *reinterpret_cast<uint32_t*>(self) = ADDR_W8DialogTextEntry_Vtable;
         GameW8TextBufferDtor(self);
     }
 }
@@ -2480,18 +2631,24 @@ static void InstallQoLFixes() {
 //   - Top-left patch version label ("繁體中文補丁 v1.0.5") + clickable "[回報問題]"
 //     opening GitHub Issues in the system default browser (handles fullscreen).
 // ---------------------------------------------------------------------------
+#ifdef WIZ8_TARGET_VANILLA124
+static constexpr const wchar_t* kPatchVersionNum    = L"1.0.0";
+static constexpr const wchar_t* kPatchVersionBanner = L"繁體中文寬螢幕版 v1.0";
+#else
 static constexpr const wchar_t* kPatchVersionNum    = L"1.0.5";
 static constexpr const wchar_t* kPatchVersionBanner = L"繁體中文補丁 v1.0.5";
+#endif
 static constexpr const wchar_t* kReportButtonLabel  = L"回報問題";
 static constexpr const wchar_t* kIssuesUrl          = L"https://github.com/RubberSoul1126/wizardry8-zhtw/issues";
 static constexpr const wchar_t* kReleasesLatestUrl  = L"https://github.com/RubberSoul1126/wizardry8-zhtw/releases/latest";
 
 // Background GitHub Release version check (runs at most once per process via WinHTTP)
-// Reads 302 Location header from /releases/latest (no GitHub API rate limit, no JSON needed).
+// Widescreen track parses /releases.atom for "wide-v*" tags (independent of Fan-Patch v1.x).
 static volatile LONG g_updateCheckStarted = 0;
 static volatile LONG g_updateState        = 0; // 0 = idle/checking, 1 = done (no update / error), 2 = update available
 static bool          g_updateResultLogged = false;
 static wchar_t       g_updateButtonLabel[48] = L"";
+static wchar_t       g_updateTargetUrl[256]  = L"";
 static char          g_updateLogLine[192]    = "";
 
 static bool ParseVersionTuple(const wchar_t* s, int out[4]) {
@@ -2546,6 +2703,92 @@ static DWORD WINAPI UpdateCheckThreadProc(LPVOID) {
         WinHttpSetTimeouts(hSession, 4000, 4000, 4000, 4000);
         HINTERNET hConnect = WinHttpConnect(hSession, L"github.com", INTERNET_DEFAULT_HTTPS_PORT, 0);
         if (hConnect) {
+#ifdef WIZ8_TARGET_VANILLA124
+            // Independent Widescreen track: scan /releases.atom for "wide-v*" tags only
+            // so Fan-Patch v1.x releases never cross-notify the Widescreen track.
+            HINTERNET hRequest = WinHttpOpenRequest(
+                hConnect,
+                L"GET",
+                L"/RubberSoul1126/wizardry8-zhtw/releases.atom",
+                nullptr,
+                WINHTTP_NO_REFERER,
+                WINHTTP_DEFAULT_ACCEPT_TYPES,
+                WINHTTP_FLAG_SECURE);
+            if (hRequest) {
+                if (WinHttpSendRequest(hRequest, WINHTTP_NO_ADDITIONAL_HEADERS, 0,
+                                       WINHTTP_NO_REQUEST_DATA, 0, 0, 0) &&
+                    WinHttpReceiveResponse(hRequest, nullptr))
+                {
+                    DWORD statusCode = 0;
+                    DWORD statusSize = sizeof(statusCode);
+                    WinHttpQueryHeaders(
+                        hRequest,
+                        WINHTTP_QUERY_STATUS_CODE | WINHTTP_QUERY_FLAG_NUMBER,
+                        WINHTTP_HEADER_NAME_BY_INDEX,
+                        &statusCode, &statusSize, WINHTTP_NO_HEADER_INDEX);
+                    if (statusCode == 200) {
+                        std::string body;
+                        body.reserve(16384);
+                        char chunk[2048];
+                        DWORD avail = 0;
+                        while (body.size() < 65536 &&
+                               WinHttpQueryDataAvailable(hRequest, &avail) && avail > 0)
+                        {
+                            DWORD toRead = (avail < sizeof(chunk)) ? avail : static_cast<DWORD>(sizeof(chunk));
+                            DWORD got = 0;
+                            if (!WinHttpReadData(hRequest, chunk, toRead, &got) || got == 0) break;
+                            body.append(chunk, got);
+                        }
+
+                        const char* needle = "/releases/tag/wide-v";
+                        size_t needleLen = std::strlen(needle);
+                        wchar_t bestVer[32] = {};
+                        size_t pos = 0;
+                        while ((pos = body.find(needle, pos)) != std::string::npos) {
+                            pos += needleLen;
+                            wchar_t cand[32] = {};
+                            size_t ci = 0;
+                            while (pos + ci < body.size() && ci + 1 < _countof(cand)) {
+                                char c = body[pos + ci];
+                                if ((c >= '0' && c <= '9') || c == '.') {
+                                    cand[ci] = static_cast<wchar_t>(c);
+                                    ++ci;
+                                } else {
+                                    break;
+                                }
+                            }
+                            cand[ci] = L'\0';
+                            if (cand[0] && (!bestVer[0] || IsVersionNewer(cand, bestVer))) {
+                                wcscpy_s(bestVer, cand);
+                            }
+                        }
+
+                        const wchar_t* localVer = g_simCurrentVer[0] ? g_simCurrentVer : kPatchVersionNum;
+                        if (bestVer[0] && IsVersionNewer(bestVer, localVer)) {
+                            swprintf_s(g_updateButtonLabel, L"有更新版 v%ls", bestVer);
+                            swprintf_s(g_updateTargetUrl,
+                                       L"https://github.com/RubberSoul1126/wizardry8-zhtw/releases/tag/wide-v%ls",
+                                       bestVer);
+                            finalState = 2;
+                            std::snprintf(g_updateLogLine, sizeof(g_updateLogLine),
+                                          "UpdateCheck (wide-v*): local=%ls remote=wide-v%ls -> UPDATE AVAILABLE",
+                                          localVer, bestVer);
+                        } else {
+                            std::snprintf(g_updateLogLine, sizeof(g_updateLogLine),
+                                          "UpdateCheck (wide-v*): local=%ls remote=%ls -> up-to-date",
+                                          localVer, bestVer[0] ? bestVer : L"(none)");
+                        }
+                    } else {
+                        std::snprintf(g_updateLogLine, sizeof(g_updateLogLine),
+                                      "UpdateCheck (wide-v*): unexpected HTTP status=%lu", statusCode);
+                    }
+                } else {
+                    std::snprintf(g_updateLogLine, sizeof(g_updateLogLine),
+                                  "UpdateCheck (wide-v*): network request failed/timed out (err=%lu)", GetLastError());
+                }
+                WinHttpCloseHandle(hRequest);
+            }
+#else
             HINTERNET hRequest = WinHttpOpenRequest(
                 hConnect,
                 L"GET",
@@ -2623,6 +2866,7 @@ static DWORD WINAPI UpdateCheckThreadProc(LPVOID) {
                 }
                 WinHttpCloseHandle(hRequest);
             }
+#endif
             WinHttpCloseHandle(hConnect);
         }
         WinHttpCloseHandle(hSession);
@@ -2870,6 +3114,10 @@ static void RedrawMainMenuTooltip(int32_t item) {
 }
 
 static void OpenUrlInDefaultBrowser(const wchar_t* url, const char* tag) {
+#ifdef WIZ8_TARGET_VANILLA124
+    LogMsg("MainMenu: opening %s URL (vanilla/widescreen)", tag);
+    ShellExecuteW(nullptr, L"open", url, nullptr, nullptr, SW_SHOWNORMAL);
+#else
     HWND hwnd = *reinterpret_cast<HWND*>(ADDR_ghWindow);
     uint8_t isFull = *reinterpret_cast<uint8_t*>(ADDR_g_fullscreen);
     LogMsg("MainMenu: opening %s URL (fullscreen=%u)", tag, static_cast<unsigned>(isFull));
@@ -2877,6 +3125,7 @@ static void OpenUrlInDefaultBrowser(const wchar_t* url, const char* tag) {
         ShowWindow(hwnd, SW_MINIMIZE);
     }
     ShellExecuteW(nullptr, L"open", url, nullptr, nullptr, SW_SHOWNORMAL);
+#endif
 }
 
 static void __cdecl Hook_MainMenuEnter_AfterInit() {
@@ -2914,6 +3163,29 @@ static void __cdecl Hook_MainMenuFrame_RenderFrame() {
     using VoidFn_t  = void (__cdecl*)();
     using GetPos_t  = void (__cdecl*)(POINT*);
     using MsgAct_t  = uint8_t (__cdecl*)();
+
+#ifdef WIZ8_TARGET_VANILLA124
+    // Under wiz8-widescreen, wiz8hy.dll replaces MainMenuScreenEnter/Leave, so we
+    // lazily initialize on entry / re-entry (frame gap > 350 ms).
+    static DWORD s_mmLastFrameTick = 0;
+    DWORD nowTick = GetTickCount();
+    if (!g_mmActive || (nowTick - s_mmLastFrameTick) > 350) {
+        StartUpdateCheckOnce();
+        CaptureMainMenuCleanBg();
+        g_mmActive            = true;
+        g_mmLastItem          = -2;
+        g_mmLastReportHover   = -1;
+        g_mmLastUpdateHover   = -1;
+        g_mmLastUpdateVisible = -1;
+        g_mmLastDialogOpen    = false;
+        g_mmReportPressed     = false;
+        g_mmUpdatePressed     = false;
+        g_mmNeedRedraw        = true;
+        g_mmLastTipRect       = { 0, 0, 0, 0 };
+        g_mmUpdateRect        = { 0, 0, 0, 0 };
+    }
+    s_mmLastFrameTick = nowTick;
+#endif
 
     if (g_mmActive) {
         LONG updState = InterlockedCompareExchange(&g_updateState, 0, 0);
@@ -2965,7 +3237,8 @@ static void __cdecl Hook_MainMenuFrame_RenderFrame() {
             } else if (!lDown && g_mmUpdatePressed) {
                 g_mmUpdatePressed = false;
                 if (inUpdate) {
-                    OpenUrlInDefaultBrowser(kReleasesLatestUrl, "GitHub Releases");
+                    const wchar_t* targetUrl = g_updateTargetUrl[0] ? g_updateTargetUrl : kReleasesLatestUrl;
+                    OpenUrlInDefaultBrowser(targetUrl, "GitHub Releases");
                 }
             } else if (!isFg || !updVis) {
                 g_mmUpdatePressed = false;
@@ -3008,14 +3281,6 @@ static void __cdecl Hook_MainMenuLeave_ResetRegions() {
 }
 
 static void InstallMainMenuHooks() {
-    const uint8_t* s1 = reinterpret_cast<const uint8_t*>(ADDR_MainMenuEnter_CallUpdCur);
-    const uint8_t* s2 = reinterpret_cast<const uint8_t*>(ADDR_MainMenuFrame_CallRender);
-    const uint8_t* s3 = reinterpret_cast<const uint8_t*>(ADDR_MainMenuLeave_CallResetReg);
-    if (s1[0] != 0xE8 || s2[0] != 0xE8 || s3[0] != 0xE8) {
-        LogMsg("WARNING: MainMenu CALL signature mismatch (%02X %02X %02X); skipping MainMenu hooks.",
-               s1[0], s2[0], s3[0]);
-        return;
-    }
     auto patchCall = [](uintptr_t site, void* target, const char* label) {
         DWORD oldP = 0;
         if (VirtualProtect(reinterpret_cast<void*>(site), 5, PAGE_EXECUTE_READWRITE, &oldP)) {
@@ -3027,9 +3292,26 @@ static void InstallMainMenuHooks() {
             LogMsg("Hooked %s CALL at 0x%08X -> %p", label, site, target);
         }
     };
+#ifdef WIZ8_TARGET_VANILLA124
+    const uint8_t* s2 = reinterpret_cast<const uint8_t*>(ADDR_MainMenuFrame_CallRender);
+    if (s2[0] != 0xE8) {
+        LogMsg("WARNING: MainMenuFrame CALL signature mismatch (%02X); skipping MainMenu hook.", s2[0]);
+        return;
+    }
+    patchCall(ADDR_MainMenuFrame_CallRender, &Hook_MainMenuFrame_RenderFrame, "MainMenuFrame::RenderFrame");
+#else
+    const uint8_t* s1 = reinterpret_cast<const uint8_t*>(ADDR_MainMenuEnter_CallUpdCur);
+    const uint8_t* s2 = reinterpret_cast<const uint8_t*>(ADDR_MainMenuFrame_CallRender);
+    const uint8_t* s3 = reinterpret_cast<const uint8_t*>(ADDR_MainMenuLeave_CallResetReg);
+    if (s1[0] != 0xE8 || s2[0] != 0xE8 || s3[0] != 0xE8) {
+        LogMsg("WARNING: MainMenu CALL signature mismatch (%02X %02X %02X); skipping MainMenu hooks.",
+               s1[0], s2[0], s3[0]);
+        return;
+    }
     patchCall(ADDR_MainMenuEnter_CallUpdCur,   &Hook_MainMenuEnter_AfterInit,   "MainMenuEnter::UpdateHeldItemCursor");
     patchCall(ADDR_MainMenuFrame_CallRender,   &Hook_MainMenuFrame_RenderFrame, "MainMenuFrame::RenderFrame");
     patchCall(ADDR_MainMenuLeave_CallResetReg, &Hook_MainMenuLeave_ResetRegions,"MainMenuLeave::ResetRegions");
+#endif
 }
 
 // ---------------------------------------------------------------------------
@@ -3066,6 +3348,24 @@ static void InstallFontHooks() {
     WriteJmpHook(ADDR_mprintf,                      &Hook_mprintf,                      "mprintf");
     WriteJmpHook(ADDR_VarFindFontRightCoordinates,  &Hook_VarFindFontRightCoordinates,  "VarFindFontRightCoordinates");
     WriteJmpHook(ADDR_VarFindFontCenterCoordinates, &Hook_VarFindFontCenterCoordinates, "VarFindFontCenterCoordinates");
+#ifdef WIZ8_TARGET_VANILLA124
+    // Under wiz8-widescreen, wiz8hy.dll transplants gprintf (0x00407650) at WinMain
+    // and internal wiz8hy.dll callers (portraits, journal, dialog buttons, options)
+    // call wiz8hy.dll!gprintf directly. Follow the E9 jump at 0x00407650 and hook
+    // wiz8hy.dll!gprintf too so every caller renders CJK!
+    {
+        const uint8_t* gp = reinterpret_cast<const uint8_t*>(ADDR_gprintf);
+        if (gp[0] == 0xE9) {
+            int32_t rel = 0;
+            std::memcpy(&rel, gp + 1, 4);
+            uintptr_t hyGprintf = ADDR_gprintf + 5 + rel;
+            if (hyGprintf != reinterpret_cast<uintptr_t>(&Hook_gprintf)) {
+                LogMsg("Detected wiz8hy.dll transplanted gprintf at 0x%08X; hooking it too.", hyGprintf);
+                WriteJmpHook(hyGprintf, &Hook_gprintf, "wiz8hy::gprintf");
+            }
+        }
+    }
+#endif
     WriteJmpHook(ADDR_gprintf,                      &Hook_gprintf,                      "gprintf");
     WriteJmpHook(ADDR_gprintfDirty,                 &Hook_gprintfDirty,                 "gprintfDirty");
     WriteJmpHook(ADDR_gprintf_buffer,               &Hook_gprintf_buffer,               "gprintf_buffer");
@@ -3112,7 +3412,9 @@ static void InstallFontHooks() {
     const uint8_t* htSig       = reinterpret_cast<const uint8_t*>(ADDR_DialogTextArea_HitTestEntry);
     const uint8_t* usSig       = reinterpret_cast<const uint8_t*>(ADDR_DialogTextArea_UpdateSelPt);
     if (callCtorSig[0] == 0xE8 && callCtorSig[1] == 0xDA && callCtorSig[2] == 0xF8 &&
-        dtorSig[0] == 0xC7 && dtorSig[1] == 0x01 && dtorSig[2] == 0xE4 && dtorSig[3] == 0xF7 &&
+        dtorSig[0] == 0xC7 && dtorSig[1] == 0x01 &&
+        dtorSig[2] == static_cast<uint8_t>(ADDR_W8DialogTextEntry_Vtable & 0xFF) &&
+        dtorSig[3] == static_cast<uint8_t>((ADDR_W8DialogTextEntry_Vtable >> 8) & 0xFF) &&
         copySig[0] == 0x8B && copySig[1] == 0x41 && copySig[2] == 0x34 && copySig[3] == 0x8B) {
         DWORD oldProt = 0;
         if (VirtualProtect(reinterpret_cast<void*>(ADDR_DialogTextArea_CallEntryCtor), 5, PAGE_EXECUTE_READWRITE, &oldProt)) {
@@ -3142,9 +3444,11 @@ static void InstallFontHooks() {
                 LogMsg("Hooked %s CALL at 0x%08X -> %p", label, site, target);
             }
         };
+#ifndef WIZ8_TARGET_VANILLA124
         patchCall5(ADDR_NpcCtrl_CallCfgCtor,     &Hook_NpcKeywordArea_Configure, "NpcCtrl::ctor->Configure");
         patchCall5(ADDR_NpcCtrl_CallCfgExpand,   &Hook_NpcKeywordArea_Configure, "NpcCtrl::Expand->Configure");
         patchCall5(ADDR_NpcCtrl_CallCfgCollapse, &Hook_NpcKeywordArea_Configure, "NpcCtrl::Collapse->Configure");
+#endif
         if (sdSig[0] == 0x83 && sdSig[1] == 0xEC && sdSig[2] == 0x0C &&
             htSig[0] == 0x51 && htSig[1] == 0x53 && htSig[2] == 0x55 &&
             usSig[0] == 0x83 && usSig[1] == 0xEC && usSig[2] == 0x0C) {
@@ -3170,9 +3474,11 @@ static void InstallFontHooks() {
         LogMsg("WARNING: ReadNpcScriptQuote signature mismatch; skipping NSF UTF-8 hook.");
     }
 
+#ifndef WIZ8_TARGET_VANILLA124
     InstallQoLFixes();
+#endif
     InstallMainMenuHooks();
-    LogMsg("All Font + CJK wrap + NSF UTF-8 + QoL + MainMenu hooks installed! FontFace=%ls JournalFace=%ls", g_fontFace, g_journalFace);
+    LogMsg("All Font + CJK wrap + NSF UTF-8 + MainMenu hooks installed! FontFace=%ls JournalFace=%ls", g_fontFace, g_journalFace);
 }
 
 // ---------------------------------------------------------------------------
@@ -3677,6 +3983,42 @@ static void StartDiagTrace() {
     if (hTh) CloseHandle(hTh);
 }
 
+#ifdef WIZ8_TARGET_VANILLA124
+// Deferred 1-shot hook on InitializeFontManager (0x00407D30) so our font/CJK
+// hooks install AFTER wiz8-widescreen's version.dll runs HybridInstall() in WinMain.
+static uint8_t g_origInitFontMgrBytes[5] = {};
+static bool    g_deferredHooksInstalled  = false;
+
+using InitFontMgr_t = uint8_t (__cdecl*)(uint16_t, FontTranslationTable*);
+
+static uint8_t __cdecl Hook_InitializeFontManager_Bootstrap(
+    uint16_t usDefaultPixelDepth, FontTranslationTable* pTransTable)
+{
+    DWORD oldProt = 0;
+    if (VirtualProtect(reinterpret_cast<void*>(ADDR_InitializeFontManager), 5, PAGE_EXECUTE_READWRITE, &oldProt)) {
+        std::memcpy(reinterpret_cast<void*>(ADDR_InitializeFontManager), g_origInitFontMgrBytes, 5);
+        VirtualProtect(reinterpret_cast<void*>(ADDR_InitializeFontManager), 5, oldProt, &oldProt);
+        FlushInstructionCache(GetCurrentProcess(), reinterpret_cast<void*>(ADDR_InitializeFontManager), 5);
+    }
+    if (!g_deferredHooksInstalled) {
+        g_deferredHooksInstalled = true;
+        LogMsg("InitializeFontManager reached (post-HybridInstall); installing CJK hooks...");
+        InstallFontHooks();
+    }
+    return reinterpret_cast<InitFontMgr_t>(ADDR_InitializeFontManager)(usDefaultPixelDepth, pTransTable);
+}
+
+static void InstallDeferredVanillaBootstrap() {
+    const uint8_t* sig = reinterpret_cast<const uint8_t*>(ADDR_InitializeFontManager);
+    if (sig[0] != 0x83 || sig[1] != 0xEC || sig[2] != 0x0C || sig[3] != 0x8D) {
+        LogMsg("WARNING: Wiz8.exe 1.2.4 InitializeFontManager signature mismatch at 0x%08X (%02X %02X %02X %02X); skipping hooks.",
+               ADDR_InitializeFontManager, sig[0], sig[1], sig[2], sig[3]);
+        return;
+    }
+    std::memcpy(g_origInitFontMgrBytes, sig, 5);
+    WriteJmpHook(ADDR_InitializeFontManager, &Hook_InitializeFontManager_Bootstrap, "InitializeFontManager(bootstrap)");
+}
+#else
 // ---------------------------------------------------------------------------
 // cfagent1.28.dll Proxy Forwarding
 // ---------------------------------------------------------------------------
@@ -3691,13 +4033,24 @@ __declspec(dllexport) int __cdecl ExportedFunctionToGenerateLibFile() {
     }
     return 0;
 }
+#endif
 
 BOOL WINAPI DllMain(HINSTANCE hinst, DWORD reason, LPVOID lpvReserved) {
     if (reason == DLL_PROCESS_ATTACH) {
         DisableThreadLibraryCalls(hinst);
+#ifdef WIZ8_TARGET_VANILLA124
+        if (!InitWinmmProxy()) {
+            return FALSE;
+        }
+#endif
         InitializeCriticalSection(&g_cacheCS);
         InitializeCriticalSection(&g_kwCS);
         LoadConfig(hinst);
+#ifdef WIZ8_TARGET_VANILLA124
+        LogMsg("=== wiz8_zh_tw (winmm.dll proxy for vanilla 1.2.4 / wiz8-widescreen) attached ===");
+        LoadKeywordDisplayMap(hinst);
+        InstallDeferredVanillaBootstrap();
+#else
         LogMsg("=== wiz8_zh_tw.dll attached ===");
         LoadKeywordDisplayMap(hinst);
 
@@ -3707,6 +4060,7 @@ BOOL WINAPI DllMain(HINSTANCE hinst, DWORD reason, LPVOID lpvReserved) {
 
         InstallFontHooks();
         StartDiagTrace();
+#endif
     } else if (reason == DLL_PROCESS_DETACH) {
         if (g_diagTrace) {
             InterlockedExchange(&g_diagStop, 1);
