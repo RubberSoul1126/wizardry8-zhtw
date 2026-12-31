@@ -173,6 +173,8 @@ static constexpr uintptr_t ADDR_DialogTextArea_CallEntryCtor = 0x005D1811;
 static constexpr uintptr_t ADDR_DialogTextArea_ScrollDown    = 0x005D1B80;
 static constexpr uintptr_t ADDR_DialogTextArea_HitTestEntry  = 0x005D1E70;
 static constexpr uintptr_t ADDR_DialogTextArea_UpdateSelPt   = 0x005D1FC0;
+static constexpr uintptr_t ADDR_ConfirmDialog_WrapText       = 0x005D2AF0;
+static constexpr uintptr_t ADDR_g_confirm_dialog_font        = 0x006501E8;
 static constexpr uintptr_t ADDR_SGPExit_CheckErrorMsg        = 0x00401890;
 static constexpr uintptr_t ADDR_SGPExit_CheckErrorMsg_Resume = 0x00401895;
 static constexpr uintptr_t ADDR_WndProc_CallQueueWheel       = 0x0040151B;
@@ -218,6 +220,18 @@ static uint32_t g_journalActiveRGB      = RGB(165, 18, 18);  // Crimson red ink 
 static bool    g_enableShadow           = true;
 static bool    g_debugLog               = true;
 static bool    g_diagTrace              = false;
+static LARGE_INTEGER g_diagQpcFreq      = {};
+static volatile LONG g_diagGdiCount     = 0;
+static double        g_diagGdiMaxMs     = 0.0;
+static volatile LONG g_diagFontCalls    = 0;
+static double        g_diagFontMaxMs    = 0.0;
+static void DiagLog(const char* fmt, ...);
+
+static inline double DiagQpcToMs(LONGLONG delta) {
+    return (g_diagQpcFreq.QuadPart > 0)
+        ? (static_cast<double>(delta) * 1000.0 / static_cast<double>(g_diagQpcFreq.QuadPart))
+        : 0.0;
+}
 static bool    g_fixExitBeep            = true;
 static bool    g_fixMouseScale          = false;
 static bool    g_checkUpdate            = true;
@@ -655,10 +669,22 @@ static const CachedGlyph& GetCachedGlyph(int32_t fontIdx, int fontHeight, const 
     }
 
     std::memset(g_dibBits, 0, DIB_SIZE * DIB_SIZE * 4);
+    LARGE_INTEGER gdiT0 = {};
+    if (g_diagTrace) QueryPerformanceCounter(&gdiT0);
     SIZE sz = {};
     GetTextExtentPoint32W(g_memDC, &ch, 1, &sz);
     TextOutW(g_memDC, 0, 0, &ch, 1);
     GdiFlush();
+    if (g_diagTrace) {
+        LARGE_INTEGER gdiT1 = {};
+        QueryPerformanceCounter(&gdiT1);
+        double ms = DiagQpcToMs(gdiT1.QuadPart - gdiT0.QuadPart);
+        InterlockedIncrement(&g_diagGdiCount);
+        if (ms > g_diagGdiMaxMs) g_diagGdiMaxMs = ms;
+        if (ms >= 5.0) {
+            DiagLog("GDI_SLOW ch=U+%04X px=%d dt=%.2fms", static_cast<unsigned int>(ch), px, ms);
+        }
+    }
     SelectObject(g_memDC, oldFont);
 
     int w = sz.cx;
@@ -986,6 +1012,8 @@ static void RenderStringToBuffer(
     const wchar_t* str, bool isMono)
 {
     if (!pDestBuf || !str || fontIdx < 0 || fontIdx >= 25 || !FontObjs[fontIdx]) return;
+    LARGE_INTEGER fontT0 = {};
+    if (g_diagTrace) QueryPerformanceCounter(&fontT0);
     str = TranslateFanPatchOptionsText(str);
     SGPVObject* vobj = FontObjs[fontIdx];
     int fontH = GetNativeFontHeight(fontIdx);
@@ -1125,6 +1153,16 @@ static void RenderStringToBuffer(
         }
     }
     LeaveCriticalSection(&g_cacheCS);
+    if (g_diagTrace) {
+        LARGE_INTEGER fontT1 = {};
+        QueryPerformanceCounter(&fontT1);
+        double ms = DiagQpcToMs(fontT1.QuadPart - fontT0.QuadPart);
+        InterlockedIncrement(&g_diagFontCalls);
+        if (ms > g_diagFontMaxMs) g_diagFontMaxMs = ms;
+        if (ms >= 10.0) {
+            DiagLog("FONT_SLOW font=%d dt=%.2fms", fontIdx, ms);
+        }
+    }
 }
 
 static uint32_t __cdecl Hook_mprintf(int32_t x, int32_t y, wchar_t* fmt, ...) {
@@ -1397,6 +1435,107 @@ static void __fastcall Hook_W8TextBuffer_UpdateLayout(W8TextBufferRaw* self, voi
             self->m_buffer = newBuf;
         }
     }
+}
+
+// ---------------------------------------------------------------------------
+// Confirm/Warning Popup Dialog CJK Wrapping (W8ConfirmDialog::WrapText @ 0x005D2AF0)
+// Original only splits on ASCII spaces via wcscspn(L" "), stretching CJK-only
+// confirmation messages (e.g. Assemble Party <6 members) wider than 640px and
+// pushing the modal dialog + Yes/No buttons off-screen.
+// ---------------------------------------------------------------------------
+static uint32_t __fastcall Hook_ConfirmDialog_WrapText(uint8_t* self, void*, const wchar_t* text) {
+    if (!self) return 0;
+    int32_t font = *reinterpret_cast<int32_t*>(ADDR_g_confirm_dialog_font);
+    int32_t boxW = *reinterpret_cast<int32_t*>(self + 0x30);
+    int32_t maxW = (boxW > 40) ? boxW : 250;
+    if (maxW > 380) maxW = 380; // Keep auto-resized dialog (1.25x) comfortably inside 640px
+
+    std::wstring src = text ? text : L"";
+    bool hasCjk = false;
+    for (wchar_t c : src) {
+        if (IsCustomUnicodeChar(static_cast<uint16_t>(c))) {
+            hasCjk = true;
+            break;
+        }
+    }
+
+    std::vector<std::wstring> lines;
+    std::wstring curLine;
+    int32_t curW = 0;
+
+    auto flushLine = [&]() {
+        while (!curLine.empty() && curLine.back() == L' ') curLine.pop_back();
+        lines.push_back(std::move(curLine));
+        curLine.clear();
+        curW = 0;
+    };
+
+    size_t i = 0;
+    size_t n = src.size();
+    while (i < n) {
+        wchar_t ch = src[i];
+        if (ch == L'\r') { ++i; continue; }
+        if (ch == L'\n') {
+            flushLine();
+            ++i;
+            continue;
+        }
+
+        size_t tokStart = i;
+        if (ch == L' ') {
+            ++i;
+        } else if (hasCjk && IsCjkBreakable(static_cast<uint16_t>(ch))) {
+            ++i;
+            while (i < n && IsNoLineEndPunct(static_cast<uint16_t>(src[i - 1])) && src[i] != L'\n') {
+                ++i;
+            }
+            while (i < n && IsNoLineStartPunct(static_cast<uint16_t>(src[i]))) {
+                ++i;
+            }
+        } else {
+            while (i < n && src[i] != L' ' && src[i] != L'\n' && src[i] != L'\r' &&
+                   !(hasCjk && IsCjkBreakable(static_cast<uint16_t>(src[i])))) {
+                ++i;
+            }
+            while (i < n && IsNoLineStartPunct(static_cast<uint16_t>(src[i]))) {
+                ++i;
+            }
+        }
+
+        std::wstring tok = src.substr(tokStart, i - tokStart);
+        int32_t tokW = MeasureStringN(tok.c_str(), static_cast<uint32_t>(tok.size()), font);
+
+        if (curW > 0 && curW + tokW > maxW) {
+            flushLine();
+            if (tok == L" ") continue;
+        }
+
+        if (curLine.empty() && tok == L" ") continue;
+        curLine += tok;
+        curW += tokW;
+    }
+
+    if (!curLine.empty() || lines.empty()) {
+        flushLine();
+    }
+
+    Malloc_t gm = GameMalloc();
+    uint32_t count = static_cast<uint32_t>(lines.size());
+    wchar_t** arr = static_cast<wchar_t**>(gm(count * sizeof(wchar_t*)));
+    if (!arr) {
+        *reinterpret_cast<wchar_t***>(self + 0x8C) = nullptr;
+        return 0;
+    }
+    for (uint32_t k = 0; k < count; ++k) {
+        size_t bytes = (lines[k].size() + 1) * sizeof(wchar_t);
+        wchar_t* buf = static_cast<wchar_t*>(gm(bytes));
+        if (buf) {
+            std::memcpy(buf, lines[k].c_str(), bytes);
+        }
+        arr[k] = buf;
+    }
+    *reinterpret_cast<wchar_t***>(self + 0x8C) = arr;
+    return count;
 }
 
 // ---------------------------------------------------------------------------
@@ -2338,11 +2477,11 @@ static void InstallQoLFixes() {
 // ---------------------------------------------------------------------------
 // Main Menu Overlay:
 //   - Chinese hover / keyboard-focus tooltip for all 6 main menu buttons
-//   - Top-left patch version label ("繁體中文補丁 v1.0.4") + clickable "[回報問題]"
+//   - Top-left patch version label ("繁體中文補丁 v1.0.5") + clickable "[回報問題]"
 //     opening GitHub Issues in the system default browser (handles fullscreen).
 // ---------------------------------------------------------------------------
-static constexpr const wchar_t* kPatchVersionNum    = L"1.0.4";
-static constexpr const wchar_t* kPatchVersionBanner = L"繁體中文補丁 v1.0.4";
+static constexpr const wchar_t* kPatchVersionNum    = L"1.0.5";
+static constexpr const wchar_t* kPatchVersionBanner = L"繁體中文補丁 v1.0.5";
 static constexpr const wchar_t* kReportButtonLabel  = L"回報問題";
 static constexpr const wchar_t* kIssuesUrl          = L"https://github.com/RubberSoul1126/wizardry8-zhtw/issues";
 static constexpr const wchar_t* kReleasesLatestUrl  = L"https://github.com/RubberSoul1126/wizardry8-zhtw/releases/latest";
@@ -2389,14 +2528,14 @@ static DWORD WINAPI UpdateCheckThreadProc(LPVOID) {
     std::snprintf(g_updateLogLine, sizeof(g_updateLogLine), "UpdateCheck: skipped or failed");
 
     HINTERNET hSession = WinHttpOpen(
-        L"Wizardry8-zhtw/1.0.4",
+        L"Wizardry8-zhtw/1.0.5",
         WINHTTP_ACCESS_TYPE_AUTOMATIC_PROXY,
         WINHTTP_NO_PROXY_NAME,
         WINHTTP_NO_PROXY_BYPASS,
         0);
     if (!hSession) {
         hSession = WinHttpOpen(
-            L"Wizardry8-zhtw/1.0.4",
+            L"Wizardry8-zhtw/1.0.5",
             WINHTTP_ACCESS_TYPE_DEFAULT_PROXY,
             WINHTTP_NO_PROXY_NAME,
             WINHTTP_NO_PROXY_BYPASS,
@@ -2947,6 +3086,13 @@ static void InstallFontHooks() {
         LogMsg("WARNING: ShowNotice::WordBreak signature mismatch; skipping wrap hook.");
     }
 
+    const uint8_t* cdSig = reinterpret_cast<const uint8_t*>(ADDR_ConfirmDialog_WrapText);
+    if (cdSig[0] == 0xB8 && cdSig[1] == 0x18 && cdSig[2] == 0x40 && cdSig[3] == 0x00 && cdSig[4] == 0x00) {
+        WriteJmpHook(ADDR_ConfirmDialog_WrapText, &Hook_ConfirmDialog_WrapText, "ConfirmDialog::WrapText");
+    } else {
+        LogMsg("WARNING: ConfirmDialog::WrapText signature mismatch; skipping confirm dialog wrap hook.");
+    }
+
     const uint8_t* mwtSig = reinterpret_cast<const uint8_t*>(ADDR_MeasureWrappedText);
     const uint8_t* dwtSig = reinterpret_cast<const uint8_t*>(ADDR_DrawWrappedText);
     if (mwtSig[0] == 0x81 && mwtSig[1] == 0xEC && mwtSig[2] == 0x1C && mwtSig[3] == 0x0A &&
@@ -3380,12 +3526,132 @@ static DWORD WINAPI DiagMonitorThread(LPVOID) {
     return 0;
 }
 
+static void* InstallExeDiagTrampoline(uintptr_t addr, const uint8_t* expected, size_t len, void* detour, const char* label) {
+    uint8_t* target = reinterpret_cast<uint8_t*>(addr);
+    if (std::memcmp(target, expected, len) != 0) {
+        DiagLog("DIAG exe hook skip %s @ 0x%08X: signature mismatch", label, addr);
+        return nullptr;
+    }
+    if (!g_diagTrampPool) {
+        g_diagTrampPool = reinterpret_cast<uint8_t*>(
+            VirtualAlloc(nullptr, 4096, MEM_COMMIT | MEM_RESERVE, PAGE_EXECUTE_READWRITE));
+        g_diagTrampOff = 0;
+    }
+    if (!g_diagTrampPool || g_diagTrampOff + 32 > 4096) return nullptr;
+    uint8_t* tramp = g_diagTrampPool + g_diagTrampOff;
+    g_diagTrampOff += 32;
+    std::memcpy(tramp, target, len);
+    tramp[len] = 0xE9;
+    int32_t backRel = static_cast<int32_t>((target + len) - (tramp + len + 5));
+    std::memcpy(tramp + len + 1, &backRel, 4);
+
+    DWORD oldProt = 0;
+    if (!VirtualProtect(target, len, PAGE_EXECUTE_READWRITE, &oldProt)) return nullptr;
+    target[0] = 0xE9;
+    int32_t fwdRel = static_cast<int32_t>(reinterpret_cast<uint8_t*>(detour) - (target + 5));
+    std::memcpy(target + 1, &fwdRel, 4);
+    for (size_t k = 5; k < len; ++k) target[k] = 0x90;
+    VirtualProtect(target, len, oldProt, &oldProt);
+    FlushInstructionCache(GetCurrentProcess(), target, len);
+    FlushInstructionCache(GetCurrentProcess(), tramp, len + 5);
+    DiagLog("DIAG exe hooked %s @ 0x%08X -> %p", label, addr, detour);
+    return tramp;
+}
+
+using KeyDownUp_t       = void (__cdecl*)(uint32_t, uint32_t, uint8_t);
+using RenderFrameImpl_t = void (__cdecl*)();
+static KeyDownUp_t       g_origDiagKeyDownUp       = nullptr;
+static RenderFrameImpl_t g_origDiagRenderFrameImpl = nullptr;
+static LONGLONG          g_diagLastKeyDownQpc      = 0;
+static uint32_t          g_diagLastKeyVk           = 0;
+static uint32_t          g_diagKeyRepeatCount      = 0;
+static LONGLONG          g_diagPrevFrameEndQpc     = 0;
+static LONGLONG          g_diagPerfWindowStartQpc  = 0;
+static uint32_t          g_diagPerfFrames          = 0;
+static double            g_diagPerfMaxGapMs        = 0.0;
+static double            g_diagPerfMaxRenderMs     = 0.0;
+
+static void __cdecl Diag_KeyDownUp(uint32_t vk, uint32_t lParam, uint8_t isDown) {
+    LARGE_INTEGER t0 = {}, t1 = {};
+    QueryPerformanceCounter(&t0);
+    if (isDown) {
+        if (g_diagLastKeyDownQpc == 0) {
+            g_diagLastKeyDownQpc = t0.QuadPart;
+            g_diagLastKeyVk      = vk;
+            g_diagKeyRepeatCount = 0;
+        } else {
+            ++g_diagKeyRepeatCount;
+        }
+    }
+    g_origDiagKeyDownUp(vk, lParam, isDown);
+    QueryPerformanceCounter(&t1);
+    double ms = DiagQpcToMs(t1.QuadPart - t0.QuadPart);
+    if (ms >= 5.0) {
+        DiagLog("KEY_SLOW vk=0x%02X down=%u dt=%.2fms", vk, isDown, ms);
+    }
+}
+
+static void __cdecl Diag_RenderFrameImpl() {
+    LARGE_INTEGER t0 = {}, t1 = {};
+    QueryPerformanceCounter(&t0);
+    double gapMs = 0.0;
+    if (g_diagPrevFrameEndQpc != 0) {
+        gapMs = DiagQpcToMs(t0.QuadPart - g_diagPrevFrameEndQpc);
+        if (gapMs > g_diagPerfMaxGapMs) g_diagPerfMaxGapMs = gapMs;
+        if (gapMs >= 80.0) {
+            DiagLog("HITCH_GAP gap=%.1fms (between frames)", gapMs);
+        }
+    }
+
+    g_origDiagRenderFrameImpl();
+
+    QueryPerformanceCounter(&t1);
+    double renderMs = DiagQpcToMs(t1.QuadPart - t0.QuadPart);
+    g_diagPrevFrameEndQpc = t1.QuadPart;
+    ++g_diagPerfFrames;
+    if (renderMs > g_diagPerfMaxRenderMs) g_diagPerfMaxRenderMs = renderMs;
+    if (renderMs >= 50.0) {
+        DiagLog("HITCH_RENDER dt=%.1fms", renderMs);
+    }
+
+    if (g_diagLastKeyDownQpc != 0) {
+        double keyMs = DiagQpcToMs(t1.QuadPart - g_diagLastKeyDownQpc);
+        if (keyMs >= 50.0) {
+            DiagLog("KEY_LAG vk=0x%02X keyToFrame=%.1fms gap=%.1fms render=%.1fms repeats=%u",
+                    g_diagLastKeyVk, keyMs, gapMs, renderMs, g_diagKeyRepeatCount);
+        }
+        g_diagLastKeyDownQpc = 0;
+        g_diagKeyRepeatCount = 0;
+    }
+
+    if (g_diagPerfWindowStartQpc == 0) {
+        g_diagPerfWindowStartQpc = t1.QuadPart;
+    } else {
+        double winMs = DiagQpcToMs(t1.QuadPart - g_diagPerfWindowStartQpc);
+        if (winMs >= 5000.0) {
+            double fps = (g_diagPerfFrames * 1000.0) / winMs;
+            LONG gdiCnt  = InterlockedExchange(&g_diagGdiCount, 0);
+            LONG fontCnt = InterlockedExchange(&g_diagFontCalls, 0);
+            DiagLog("PERF 5s: fps=%.1f maxGap=%.1fms maxRender=%.1fms gdi=%ld(max=%.2fms) font=%ld(max=%.2fms)",
+                    fps, g_diagPerfMaxGapMs, g_diagPerfMaxRenderMs,
+                    gdiCnt, g_diagGdiMaxMs, fontCnt, g_diagFontMaxMs);
+            g_diagPerfWindowStartQpc = t1.QuadPart;
+            g_diagPerfFrames         = 0;
+            g_diagPerfMaxGapMs       = 0.0;
+            g_diagPerfMaxRenderMs    = 0.0;
+            g_diagGdiMaxMs           = 0.0;
+            g_diagFontMaxMs          = 0.0;
+        }
+    }
+}
+
 static void StartDiagTrace() {
     if (!g_diagTrace) return;
+    QueryPerformanceFrequency(&g_diagQpcFreq);
     InitializeCriticalSection(&g_diagCS);
     g_diagCSInit = true;
     g_diagStartTick = GetTickCount();
-    DiagLog("=== DiagTrace started (PID=%lu) ===", GetCurrentProcessId());
+    DiagLog("=== DiagTrace started (PID=%lu, ver=%ls) ===", GetCurrentProcessId(), kPatchVersionNum);
 
     g_diagVehHandle = AddVectoredExceptionHandler(1, DiagVehHandler);
 
@@ -3399,6 +3665,13 @@ static void StartDiagTrace() {
     g_origCreateProcessW      = reinterpret_cast<CreateProcessW_t>(InstallStdApiHook("kernel32.dll", "CreateProcessW", &Diag_CreateProcessW));
     g_origExitProcess         = reinterpret_cast<ExitProcess_t>(InstallStdApiHook("kernel32.dll", "ExitProcess", &Diag_ExitProcess));
     TryInstallLateDiagHooks();
+
+    static const uint8_t kKeyDownUpSig[5]       = { 0x83, 0xEC, 0x08, 0x53, 0x56 };
+    static const uint8_t kRenderFrameImplSig[7] = { 0x83, 0xEC, 0x3C, 0x8D, 0x4C, 0x24, 0x10 };
+    g_origDiagKeyDownUp = reinterpret_cast<KeyDownUp_t>(
+        InstallExeDiagTrampoline(0x00402290, kKeyDownUpSig, sizeof(kKeyDownUpSig), &Diag_KeyDownUp, "KeyDownUp"));
+    g_origDiagRenderFrameImpl = reinterpret_cast<RenderFrameImpl_t>(
+        InstallExeDiagTrampoline(0x00426870, kRenderFrameImplSig, sizeof(kRenderFrameImplSig), &Diag_RenderFrameImpl, "RenderFrameImpl"));
 
     HANDLE hTh = CreateThread(nullptr, 0, DiagMonitorThread, nullptr, 0, nullptr);
     if (hTh) CloseHandle(hTh);
