@@ -233,7 +233,7 @@ static inline double DiagQpcToMs(LONGLONG delta) {
         : 0.0;
 }
 static bool    g_fixExitBeep            = true;
-static bool    g_fixMouseScale          = false;
+static bool    g_fixMouseScale          = true;
 static bool    g_checkUpdate            = true;
 static wchar_t g_simCurrentVer[32]      = L"";
 static FILE*   g_logFile                = nullptr;
@@ -330,7 +330,7 @@ static void LoadConfig(HMODULE hMod) {
     g_debugLog      = GetPrivateProfileIntW(L"Debug", L"Log", 1, iniPath) != 0;
     g_diagTrace     = GetPrivateProfileIntW(L"Debug", L"DiagTrace", 0, iniPath) != 0;
     g_fixExitBeep   = GetPrivateProfileIntW(L"Fixes", L"SuppressExitErrorBeep", 1, iniPath) != 0;
-    g_fixMouseScale = GetPrivateProfileIntW(L"Fixes", L"ScaleMouseCursor", 0, iniPath) != 0;
+    g_fixMouseScale = GetPrivateProfileIntW(L"Fixes", L"ScaleMouseCursor", 1, iniPath) != 0;
     g_checkUpdate   = GetPrivateProfileIntW(L"Update", L"CheckUpdate", 1, iniPath) != 0;
     GetPrivateProfileStringW(L"Debug", L"SimulateCurrentVersion", L"", g_simCurrentVer, 32, iniPath);
 
